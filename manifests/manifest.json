@@ -10,12 +10,30 @@
       "upstream": []
     },
     ".github/workflows/ci.yml": {
-      "bytes": 9275,
-      "created_utc": "2026-12-13T08:34:59+00:00",
-      "git_commit": null,
+      "bytes": 8213,
+      "created_utc": "2026-12-13T09:16:11+00:00",
+      "git_commit": "b3d96f8627d52b9aef6ad68fbe5b1cbf3545c0a7",
       "producer": "notebook",
-      "role": "container, lock and CI recipe (12.7)",
-      "sha256": "19ef593b207ddfcae16687b9a1b142c7cb4b0161579e74378ca84ba476ae808e",
+      "role": "ci workflow",
+      "sha256": "ed9bfd8ad50605d553a973a5c51ce5e0fafbd8caf9704f332f7cdf063243ba81",
+      "upstream": []
+    },
+    ".gitignore": {
+      "bytes": 586,
+      "created_utc": "2026-12-13T09:16:11+00:00",
+      "git_commit": "b3d96f8627d52b9aef6ad68fbe5b1cbf3545c0a7",
+      "producer": "notebook",
+      "role": "repository config",
+      "sha256": "470b56f663e776fcc03696a6acab413a42ed42e2e0221638ff78a8a746b8bd3d",
+      "upstream": []
+    },
+    ".gitleaks.toml": {
+      "bytes": 442,
+      "created_utc": "2026-12-13T09:16:11+00:00",
+      "git_commit": "b3d96f8627d52b9aef6ad68fbe5b1cbf3545c0a7",
+      "producer": "notebook",
+      "role": "repository config",
+      "sha256": "f26b68367e6a1076119a7c574bedd167af828a3468cc6c0801e25dae0ad215b3",
       "upstream": []
     },
     "Dockerfile": {
@@ -991,12 +1009,12 @@
       ]
     },
     "tests/test_docker_recipe.py": {
-      "bytes": 12390,
-      "created_utc": "2026-12-13T08:34:59+00:00",
-      "git_commit": null,
+      "bytes": 12382,
+      "created_utc": "2026-12-13T09:16:11+00:00",
+      "git_commit": "b3d96f8627d52b9aef6ad68fbe5b1cbf3545c0a7",
       "producer": "notebook",
-      "role": "container, lock and CI recipe (12.7)",
-      "sha256": "08821722cb8d20d5a32f9d764d6d28e256055fbbc72c7085ffdc248d5f5fbab7",
+      "role": "test",
+      "sha256": "bf9f9e24922e19dfe1784401d0db7fe201b199629f734b07f34ed710febcd878",
       "upstream": []
     }
   },
