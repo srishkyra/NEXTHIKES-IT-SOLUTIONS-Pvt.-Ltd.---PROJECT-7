@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "check": "the app is served over HTTPS",
+      "detail": "https://nexthikes-disaster-tweets.streamlit.app/",
+      "passed": true
+    },
+    {
+      "check": "the first load (a cold start if the app was asleep) and a warm reload finish in time",
+      "detail": "first 12.5 s, warm 12.1 s",
+      "passed": true
+    },
+    {
+      "check": "single-user latency: p95 below 10 s over 30 tweets",
+      "detail": "median 0.83 s, p95 0.98 s",
+      "passed": true
+    },
+    {
+      "check": "edge input handled without a crash: empty text",
+      "detail": "HTTP 422 (an error is expected)",
+      "passed": true
+    },
+    {
+      "check": "edge input handled without a crash: very long text (5,000 characters)",
+      "detail": "HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "edge input handled without a crash: emoji only",
+      "detail": "HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "edge input handled without a crash: link only",
+      "detail": "HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "edge input handled without a crash: non-English text",
+      "detail": "HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "HTML in a tweet is shown as text, never run (XSS)",
+      "detail": "HTTP 200, script ran: False",
+      "passed": true
+    },
+    {
+      "check": "upload of the wrong file type is refused",
+      "detail": "refused by the uploader",
+      "passed": true
+    },
+    {
+      "check": "upload handled without a crash: an empty file",
+      "detail": "HTTP 422",
+      "passed": true
+    },
+    {
+      "check": "upload handled without a crash: a file without a text column",
+      "detail": "HTTP 422",
+      "passed": true
+    },
+    {
+      "check": "upload handled without a crash: a file that is not UTF-8",
+      "detail": "HTTP 422",
+      "passed": true
+    },
+    {
+      "check": "upload handled without a crash: 25,000 rows",
+      "detail": "HTTP 422",
+      "passed": true
+    },
+    {
+      "check": "upload handled without a crash: about 5 MB",
+      "detail": "HTTP 413",
+      "passed": true
+    },
+    {
+      "check": "mobile layout (390 px wide): the page fits the screen and the verdict shows",
+      "detail": "no horizontal overflow",
+      "passed": true
+    },
+    {
+      "check": "20 users at once: every one gets an answer",
+      "detail": "20 of 20 answered, p95 10.91 s after the shared start",
+      "passed": true
+    }
+  ],
+  "commit_local": "088edc0345a191d8e7c42d988fd629a972d0747d",
+  "commit_remote": "088edc0345a191d8e7c42d988fd629a972d0747d",
+  "passed": true,
+  "rollback": "If a release breaks the live app: revert the faulty commit on main (git revert <sha> && git push). Streamlit Community Cloud redeploys main by itself; if it does not, use Manage app > Reboot. The commit verified by this report is 088edc0345a1.",
+  "screenshots": [
+    "reports/smoke/desktop_about.png",
+    "reports/smoke/desktop_batch.png",
+    "reports/smoke/desktop_verdict.png",
+    "reports/smoke/mobile_verdict.png"
+  ],
+  "timestamp_utc": "2026-12-13T15:17:34+00:00",
+  "timings": {
+    "concurrent_answered": 20,
+    "concurrent_p95_s": 10.91,
+    "concurrent_users": 20,
+    "first_load_s": 12.5,
+    "single_median_s": 0.83,
+    "single_p95_s": 0.98,
+    "valid_batch_status": 200,
+    "warm_load_s": 12.1
+  },
+  "url": "https://nexthikes-disaster-tweets.streamlit.app"
+}
