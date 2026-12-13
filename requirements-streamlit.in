@@ -1,0 +1,5 @@
+# The public Streamlit app (12.9): the service packages plus Streamlit.
+# Compiled with hashes into requirements.txt, which Streamlit Community Cloud installs:
+#   uv pip compile requirements-streamlit.in -c constraints-model.txt --universal --generate-hashes --python-version 3.13 -o requirements.txt
+-r requirements-app.txt
+streamlit

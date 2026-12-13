@@ -1,0 +1,60 @@
+{
+  "about": {
+    "confusion": {
+      "fn": 131,
+      "fp": 173,
+      "tn": 635,
+      "tp": 421
+    },
+    "decision": {
+      "band_high": 0.7366666666666667,
+      "band_low": 0.10666666666666667,
+      "threshold": 0.42
+    },
+    "kind": "about",
+    "results_sha256": "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
+  },
+  "batch": {
+    "http_status": 200,
+    "labels_equal": true,
+    "rows": 50
+  },
+  "checks": [
+    {
+      "check": "the sidebar reports the reference model and the pinned model file",
+      "detail": "model a0a9c6c396eb, file 2906ef6ff775",
+      "passed": true
+    },
+    {
+      "check": "the 50 golden tweets typed into the page give the same answers",
+      "detail": "0 labels differ, largest probability difference 0.00e+00 (tolerance 1e-09)",
+      "passed": true
+    },
+    {
+      "check": "a CSV batch of the golden tweets gives the same labels",
+      "detail": "50 rows, labels equal: True",
+      "passed": true
+    },
+    {
+      "check": "the About view shows the confusion matrix of results.json",
+      "detail": "shown {'fn': 131, 'fp': 173, 'tn': 635, 'tp': 421}",
+      "passed": true
+    }
+  ],
+  "golden": {
+    "labels_differ": 0,
+    "max_abs_diff": 0.0,
+    "n": 50
+  },
+  "health": {
+    "artifact_sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+    "kind": "health",
+    "model_matches_results": true,
+    "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+    "status": "ok"
+  },
+  "load_seconds": 46.6,
+  "passed": true,
+  "tolerance": 1e-09,
+  "url": "http://127.0.0.1:8501"
+}
