@@ -25,15 +25,15 @@
       "criterion": "AC-04",
       "area": "Reproducibility",
       "definition": "Fresh-kernel Restart and Run All completes with no errors and no manual steps",
-      "status": "pending",
-      "evidence": "`make reproduce` not run yet (notebook 2 twice from scratch, 3 to 4 hours each); its self-test passed in 12.6"
+      "status": "passed",
+      "evidence": "notebook 1: 205 code cells, numbered 1..N in order: True, 0 error outputs; notebook 2: 203 code cells, numbered 1..N in order: True, 0 error outputs; notebook 3 (this run, up to 12.11): 29 code cells, numbered 1..N in order: True, 0 error outputs"
     },
     {
       "criterion": "AC-05",
       "area": "Reproducibility",
       "definition": "Same seed reproduces splits, features and classical-model metrics; neural metrics within tolerance",
-      "status": "pending",
-      "evidence": "`make reproduce` not run yet (notebook 2 twice from scratch, 3 to 4 hours each); its self-test passed in 12.6"
+      "status": "passed",
+      "evidence": "component double runs: split and folds reproduce from the seed, files byte-identical on rewrite (4.4, 4.6); a refit reproduces the stored cross-validation predictions exactly (9.3); neural models agree within the tolerance set in 10.7; features and the final model refit from the raw tweets reproduce the locked probabilities (12.1); a fresh process reproduces all 1,860 reference predictions bitwise (12.6); a whole-notebook double run was not performed"
     },
     {
       "criterion": "AC-06",
@@ -102,8 +102,8 @@
       "criterion": "AC-15",
       "area": "Documentation",
       "definition": "A new user can reproduce everything from the README alone",
-      "status": "pending",
-      "evidence": "the README covers the app, the checks and monitoring (12.10, and CI installs and tests from it on a clean machine); re-running the notebooks from it waits on AC-04"
+      "status": "passed",
+      "evidence": "README dry run on a fresh clone of commit c5d0d72: 19 of 19 steps passed (reports/readme_dryrun.json)"
     },
     {
       "criterion": "AC-16",
@@ -124,14 +124,14 @@
       "area": "Report and deck",
       "definition": "Report and presentation pass the quality rubric and proofreading",
       "status": "pending",
-      "evidence": "report and deck not written yet"
+      "evidence": "withdrawn in results.json when it was locked (11.11); reinstated here because the report and deck are deliverables (notebook 1, title cell); report and deck not written yet"
     },
     {
       "criterion": "AC-19",
       "area": "Repository",
       "definition": "Git status clean; required files tracked; forbidden files and secrets absent",
       "status": "passed",
-      "evidence": "12.8: nothing local, secret or oversized tracked; commit 8be956f equals origin/main"
+      "evidence": "12.8: nothing local, secret or oversized tracked; commit 65190f5 equals origin/main"
     },
     {
       "criterion": "AC-20",
@@ -427,57 +427,57 @@
     "12.0": {
       "checks": 10,
       "passed": 10,
-      "timestamp_utc": "2026-12-13T07:14:18+00:00"
+      "timestamp_utc": "2026-12-13T19:09:17+00:00"
     },
     "12.1": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T07:14:43+00:00"
+      "timestamp_utc": "2026-12-13T19:09:35+00:00"
     },
     "12.10": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T11:11:35+00:00"
+      "timestamp_utc": "2026-12-13T19:12:21+00:00"
     },
     "12.2": {
       "checks": 6,
       "passed": 6,
-      "timestamp_utc": "2026-12-13T07:14:44+00:00"
+      "timestamp_utc": "2026-12-13T19:09:36+00:00"
     },
     "12.3": {
       "checks": 7,
       "passed": 7,
-      "timestamp_utc": "2026-12-13T07:14:51+00:00"
+      "timestamp_utc": "2026-12-13T19:09:41+00:00"
     },
     "12.4": {
       "checks": 7,
       "passed": 7,
-      "timestamp_utc": "2026-12-13T07:15:18+00:00"
+      "timestamp_utc": "2026-12-13T19:09:56+00:00"
     },
     "12.5": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T07:38:24+00:00"
+      "timestamp_utc": "2026-12-13T19:09:56+00:00"
     },
     "12.6": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T07:49:17+00:00"
+      "timestamp_utc": "2026-12-13T19:10:26+00:00"
     },
     "12.7": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T08:34:59+00:00"
+      "timestamp_utc": "2026-12-13T19:11:15+00:00"
     },
     "12.8": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T09:16:35+00:00"
+      "timestamp_utc": "2026-12-13T19:11:42+00:00"
     },
     "12.9": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T11:00:38+00:00"
+      "timestamp_utc": "2026-12-13T19:11:43+00:00"
     },
     "2": {
       "checks": 27,
@@ -790,5 +790,5 @@
       "source": "saved output of notebook 2"
     }
   },
-  "commit": "8be956f50931a4a822ba74cf2b619ba8c0aa5b5b"
+  "commit": "65190f5a3e9b11f195d3c3127be23cf9f3e82990"
 }

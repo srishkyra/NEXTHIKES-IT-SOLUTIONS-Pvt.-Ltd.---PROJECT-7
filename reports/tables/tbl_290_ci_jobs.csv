@@ -6,5 +6,3 @@ reload,reload in a fresh process and over HTTP,-
 notebook,"the notebook, twice, in fresh copies",-
 docker,build and verify the container,-
 consistency,locks and recipe tests,-
-deploy,"after everything is green, main only","lint, security, test, reload, notebook, docker, consistency"
-smoke,live check with the reload reference,deploy

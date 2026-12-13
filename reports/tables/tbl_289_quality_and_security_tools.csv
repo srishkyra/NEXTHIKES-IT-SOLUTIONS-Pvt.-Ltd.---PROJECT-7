@@ -1,7 +1,7 @@
 tool,status,detail
 ruff,passed,[1;32mAll checks passed![0m
-black,passed,45 files would be left unchanged.
-mypy,passed,[1m[32mSuccess: no issues found in 22 source files[m
+black,passed,53 files would be left unchanged.
+mypy,passed,[1m[32mSuccess: no issues found in 23 source files[m
 import-linter,passed,"Contracts: 4 kept, 0 broken."
 bandit,passed,
 pip-audit,passed,[1A[2KNo known vulnerabilities found
