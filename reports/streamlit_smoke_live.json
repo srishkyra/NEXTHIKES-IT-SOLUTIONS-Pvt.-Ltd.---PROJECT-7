@@ -23,7 +23,7 @@
     {
       "check": "the sidebar reports the reference model and the pinned model file",
       "detail": "model a0a9c6c396eb, file 2906ef6ff775",
-      "passed": false
+      "passed": true
     },
     {
       "check": "the 50 golden tweets typed into the page give the same answers",
@@ -53,8 +53,8 @@
     "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
     "status": "ok"
   },
-  "load_seconds": 12.3,
-  "passed": false,
+  "load_seconds": 12.7,
+  "passed": true,
   "tolerance": 1e-09,
   "url": "https://nexthikes-disaster-tweets.streamlit.app"
 }
