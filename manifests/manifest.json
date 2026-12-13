@@ -417,22 +417,22 @@
     },
     "models/serving/metadata.json": {
       "bytes": 4183,
-      "created_utc": "2026-12-13T11:27:08+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:14:21+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "serving model metadata",
-      "sha256": "0d27745323ad58dc98e83e8b386066dac6e9c0921fa3d8241a8bf264dec96f32",
+      "sha256": "c2690a2074b71f8492edad99e9550bf2ef80ac915ddeea7420c6fd70bacab33a",
       "upstream": [
-        "7bfa5fe42b41f659414e0e70ed43c59a1ac1fbd3431988bab9ea8dccdfea3f72"
+        "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3"
       ]
     },
     "models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib": {
       "bytes": 2480276,
-      "created_utc": "2026-12-13T11:27:08+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:14:21+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "serving model (joblib)",
-      "sha256": "7bfa5fe42b41f659414e0e70ed43c59a1ac1fbd3431988bab9ea8dccdfea3f72",
+      "sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
       "upstream": [
         "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e",
         "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
@@ -870,8 +870,8 @@
     },
     "reports/ui/about_desktop.png": {
       "bytes": 235696,
-      "created_utc": "2026-12-13T11:28:07+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
       "sha256": "249b47bb3a9e5b2d70506854471ae531e3289f99ff46b1d2767056a93e172bdd",
@@ -883,8 +883,8 @@
     },
     "reports/ui/batch_desktop.png": {
       "bytes": 87882,
-      "created_utc": "2026-12-13T11:28:07+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
       "sha256": "c911d7e96d17ba5891eef84fe60254bfb35d260762853c5be1cefe2587820625",
@@ -895,12 +895,12 @@
       ]
     },
     "reports/ui/single_calm_desktop.png": {
-      "bytes": 165501,
-      "created_utc": "2026-12-13T11:28:07+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "bytes": 165413,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
-      "sha256": "7175949011513a59eaed5d9eadb13e21304e79b350d6e8f8e670777e424073bd",
+      "sha256": "4ccc306515ee2e405c7c8d5cb68ec617de5c2fdc90185ae554e7024637c3ad8e",
       "upstream": [
         "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
         "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
@@ -909,8 +909,8 @@
     },
     "reports/ui/single_disaster_desktop.png": {
       "bytes": 165752,
-      "created_utc": "2026-12-13T11:28:07+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
       "sha256": "1349e1514ff109383d5bdb3d94e9662f71d8ed466b4d1b230522538230afcacc",
@@ -921,12 +921,12 @@
       ]
     },
     "reports/ui/single_metaphor_desktop.png": {
-      "bytes": 171345,
-      "created_utc": "2026-12-13T11:28:07+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "bytes": 171314,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
-      "sha256": "3cffef8c998f7c2d0471f0b3bcaaebd38050903adb34fe93f5e9b731c334869d",
+      "sha256": "1ffda360d8c782b493f952a378b57381b2976ea73e8a780fff49f9929ad451cd",
       "upstream": [
         "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
         "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
@@ -935,8 +935,8 @@
     },
     "reports/ui/single_metaphor_phone.png": {
       "bytes": 171692,
-      "created_utc": "2026-12-13T11:28:08+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
       "sha256": "aae1298003e6ac9b7d31012bc75391ee9fa1bc90220e7c926edf2aeb21c5a3a8",
@@ -948,8 +948,8 @@
     },
     "reports/ui/ui_check.json": {
       "bytes": 3353,
-      "created_utc": "2026-12-13T11:28:08+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
       "producer": "notebook",
       "role": "UI evidence (screenshot or check record)",
       "sha256": "977c497752f97b88006654baf82251904e91bf5c64eb6c40dadc37b797f150c1",
@@ -1231,13 +1231,24 @@
     },
     "tests/data/golden.json": {
       "bytes": 22936,
-      "created_utc": "2026-12-13T11:28:09+00:00",
-      "git_commit": "936a8c131a230c7e0b0f951e3e7ee1e60352e27a",
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
       "producer": "notebook",
-      "role": "golden data for the regression tests",
+      "role": "test evidence (12.5)",
       "sha256": "c2294d529dd55d8253bb5aec44054fb0317b6f83f893ab3910ab02592c7e2967",
       "upstream": [
-        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
       ]
     },
     "tests/test_docker_recipe.py": {
