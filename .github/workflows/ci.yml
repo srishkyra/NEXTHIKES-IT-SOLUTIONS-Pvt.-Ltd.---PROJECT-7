@@ -58,6 +58,8 @@ jobs:
       - uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_VERSION: 8.30.1          # same version as locally: older ones ignore the [[allowlists]] of .gitleaks.toml
+          GITLEAKS_CONFIG: .gitleaks.toml
 
   test:
     runs-on: ubuntu-24.04
@@ -83,6 +85,8 @@ jobs:
         with: { persist-credentials: false }
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: the service packages (hash-locked), needed to start the HTTP service
+        run: python -m pip install --require-hashes --no-deps -r requirements.lock
       - name: lean environment with exactly the libraries of the reference run
         run: |
           python -m venv .venv-lean
@@ -92,6 +96,7 @@ jobs:
         run: python scripts/reload_check.py --python .venv-lean/bin/python --tolerance 1e-9 --report reports/reload_report.json
       - name: reload through the HTTP service
         run: python scripts/reload_check.py --mode http --start-server --tolerance 1e-9 --report reports/reload_report_http.json
+        env: { PYTHONPATH: src }
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with: { name: reload-reports, path: "reports/reload_report*.json" }
