@@ -524,6 +524,24 @@
         "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
       ]
     },
+    "reports/streamlit_smoke_live.json": {
+      "bytes": 182,
+      "created_utc": "2026-12-13T09:57:57+00:00",
+      "git_commit": "940887195c850349424641aaa4f91ea8f61be813",
+      "producer": "notebook",
+      "role": "report",
+      "sha256": "134e16db86742b20430e10ae0eff5906cb85a2cddb9965042948c08cba452df5",
+      "upstream": []
+    },
+    "reports/streamlit_smoke_local.json": {
+      "bytes": 1622,
+      "created_utc": "2026-12-13T09:57:57+00:00",
+      "git_commit": "940887195c850349424641aaa4f91ea8f61be813",
+      "producer": "notebook",
+      "role": "report",
+      "sha256": "5f0085b3eb5627d07933b897b721491d796c82c2705b3e85df91116837b9e85a",
+      "upstream": []
+    },
     "reports/tables/artifact_registry.json": {
       "bytes": 60135,
       "created_utc": "2026-12-09T17:12:05+00:00",
@@ -914,6 +932,15 @@
       "sha256": "5062de8f932ef749ef945c3dd0688d061fbee63182b0437f56cab406234666ec",
       "upstream": []
     },
+    "requirements-streamlit.in": {
+      "bytes": 336,
+      "created_utc": "2026-12-13T09:57:57+00:00",
+      "git_commit": "940887195c850349424641aaa4f91ea8f61be813",
+      "producer": "notebook",
+      "role": "requirements input",
+      "sha256": "92ce6e5538dff41f4121fc9210f3d467006ebd3178fccbf02b7119a195d8aaf3",
+      "upstream": []
+    },
     "requirements.lock": {
       "bytes": 30269,
       "created_utc": "2026-12-13T08:34:59+00:00",
@@ -921,6 +948,15 @@
       "producer": "notebook",
       "role": "container, lock and CI recipe (12.7)",
       "sha256": "b17ce9c79ae9d0998728f50e92650a98fe85ec3cfab0b30e727b0b6520a9a322",
+      "upstream": []
+    },
+    "requirements.txt": {
+      "bytes": 94430,
+      "created_utc": "2026-12-13T09:57:57+00:00",
+      "git_commit": "940887195c850349424641aaa4f91ea8f61be813",
+      "producer": "notebook",
+      "role": "streamlit lock",
+      "sha256": "5870ace9ad547637af0caffd2c11e3ac1e53622d089c953e11542d60eb18de3c",
       "upstream": []
     },
     "scripts/container_verify.py": {
@@ -968,6 +1004,15 @@
       "sha256": "1bd94a38350bd9ca50320bd263b8903eb2b717b051d24829c2035cdf64defdff",
       "upstream": []
     },
+    "scripts/streamlit_smoke.py": {
+      "bytes": 8329,
+      "created_utc": "2026-12-13T09:57:57+00:00",
+      "git_commit": "940887195c850349424641aaa4f91ea8f61be813",
+      "producer": "notebook",
+      "role": "script",
+      "sha256": "e709004e4c296ee0d8c8aaeba6306e062e58a2ea0139c652069e77d8aef8081e",
+      "upstream": []
+    },
     "scripts/traceability.py": {
       "bytes": 5684,
       "created_utc": "2026-12-13T07:57:21+00:00",
@@ -984,6 +1029,15 @@
       "producer": "notebook",
       "role": "container, lock and CI recipe (12.7)",
       "sha256": "2fcfd2f9744bfcd8a61e26775d183f73b6e4038ef74c5e3a67e961475c281eeb",
+      "upstream": []
+    },
+    "streamlit_app.py": {
+      "bytes": 6565,
+      "created_utc": "2026-12-13T09:57:57+00:00",
+      "git_commit": "940887195c850349424641aaa4f91ea8f61be813",
+      "producer": "notebook",
+      "role": "streamlit app",
+      "sha256": "bd415d35ee6f2aa60c20cd3bca80c1ceb9d815911a8f26a81344b5644ac587ce",
       "upstream": []
     },
     "tests/data/golden.json": {
