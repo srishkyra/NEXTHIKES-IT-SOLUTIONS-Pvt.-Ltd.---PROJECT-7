@@ -571,11 +571,11 @@
     },
     "reports/streamlit_smoke_live.json": {
       "bytes": 1666,
-      "created_utc": "2026-12-13T11:00:34+00:00",
-      "git_commit": "02739ee9ce925026b77b848fe625accd52a00fd7",
+      "created_utc": "2026-12-13T11:59:05+00:00",
+      "git_commit": "1828cf8540dff7eafd3c107dd8b606c6b765853e",
       "producer": "notebook",
       "role": "report",
-      "sha256": "9b88803ef96de5b31250e4f2dbd24437863e30865ae84728ffb1e94e713782bc",
+      "sha256": "703041ed33dcdea27d22a8df16da2db6927f5e4bd8f2f8b681ffdc43841f7d15",
       "upstream": []
     },
     "reports/streamlit_smoke_local.json": {
@@ -1221,12 +1221,12 @@
       "upstream": []
     },
     "streamlit_app.py": {
-      "bytes": 33606,
-      "created_utc": "2026-12-13T11:00:33+00:00",
-      "git_commit": "02739ee9ce925026b77b848fe625accd52a00fd7",
+      "bytes": 33646,
+      "created_utc": "2026-12-13T11:59:05+00:00",
+      "git_commit": "1828cf8540dff7eafd3c107dd8b606c6b765853e",
       "producer": "notebook",
       "role": "streamlit app",
-      "sha256": "68020a1ef2dda2a1f819cb3d191b21ab2cbbd7aaf803cb2fdc5aec4ee7bced19",
+      "sha256": "1c6f7568e8c38a662109e36893431dfedec5bb95d27cea3b654b63cd173261c0",
       "upstream": []
     },
     "tests/data/golden.json": {
