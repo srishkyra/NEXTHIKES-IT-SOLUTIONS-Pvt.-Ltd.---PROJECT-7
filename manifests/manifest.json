@@ -63,6 +63,15 @@
       "sha256": "10d5918670f62853fb5a0728f4fef22914f1955acb3230514b3b6e3e5900c2cf",
       "upstream": []
     },
+    "README.md": {
+      "bytes": 4702,
+      "created_utc": "2026-12-13T11:11:34+00:00",
+      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "producer": "notebook",
+      "role": "readme",
+      "sha256": "728cf90f8d3fc882eae52c14e3d0a207657b40519a411ea6ab93a2b8a8d0f59b",
+      "upstream": []
+    },
     "configs/cleaning_config.json": {
       "bytes": 1535,
       "created_utc": "2026-12-09T17:04:08+00:00",
@@ -429,6 +438,15 @@
         "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
       ]
     },
+    "reports/consistency_report.json": {
+      "bytes": 798,
+      "created_utc": "2026-12-13T11:11:34+00:00",
+      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "producer": "notebook",
+      "role": "report",
+      "sha256": "f396221515c91bbb6cb6eba2f41c6d6b8784b10991679d129a86ef6056185e8b",
+      "upstream": []
+    },
     "reports/container_report.json": {
       "bytes": 4973,
       "created_utc": "2026-12-13T08:34:59+00:00",
@@ -439,6 +457,15 @@
       "upstream": [
         "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
       ]
+    },
+    "reports/drift_selftest.json": {
+      "bytes": 8384,
+      "created_utc": "2026-12-13T11:09:04+00:00",
+      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "producer": "notebook",
+      "role": "report",
+      "sha256": "e45e02631f3685b50ef4b806657ad6ffa4d97fb96c92635504eac60f7af96bc4",
+      "upstream": []
     },
     "reports/gate_log.json": {
       "bytes": 4518,
@@ -968,6 +995,15 @@
       "sha256": "5870ace9ad547637af0caffd2c11e3ac1e53622d089c953e11542d60eb18de3c",
       "upstream": []
     },
+    "scripts/consistency_audit.py": {
+      "bytes": 6423,
+      "created_utc": "2026-12-13T11:11:34+00:00",
+      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "producer": "notebook",
+      "role": "script",
+      "sha256": "90a36c89dab74eaf88f56281f5959f0eac2559afc5dc56ffbd4c798ceb210215",
+      "upstream": []
+    },
     "scripts/container_verify.py": {
       "bytes": 24287,
       "created_utc": "2026-12-13T08:34:59+00:00",
@@ -975,6 +1011,15 @@
       "producer": "notebook",
       "role": "container, lock and CI recipe (12.7)",
       "sha256": "efb3aa5c4f488715f47ff7ce3d80e8ccf66e55820e19afabc1f0146b9689e1ca",
+      "upstream": []
+    },
+    "scripts/drift_check.py": {
+      "bytes": 12310,
+      "created_utc": "2026-12-13T11:09:04+00:00",
+      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "producer": "notebook",
+      "role": "script",
+      "sha256": "47b53ac591da0912716617f51654bcb34024ca02e87265899facac4d46a524d2",
       "upstream": []
     },
     "scripts/healthcheck.py": {

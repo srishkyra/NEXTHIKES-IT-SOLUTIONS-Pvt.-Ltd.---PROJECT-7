@@ -1,0 +1,11 @@
+statistic,kind,clean: value,clean: status,format shift: value,format shift: status,mix shift: value,mix shift: status
+characters,input,0.0171,stable,1.4966,alert,0.0833,stable
+words,input,0.0123,stable,0.3479,alert,0.0591,stable
+has_link,input,0.0004,stable,5.372,alert,0.0473,stable
+hashtags,input,0.0116,stable,8.6289,alert,0.0081,stable
+mentions,input,0.011,stable,7.7043,alert,0.0549,stable
+capital_share,input,0.0264,stable,0.1702,watch,0.0954,stable
+digit_share,input,0.0064,stable,4.034,alert,0.0661,stable
+probability,output,0.0161,stable,0.2891,alert,3.8035,alert
+share predicted as disaster,output,-0.0296,stable,0.1308,alert,0.5054,alert
+share in the uncertainty band,output,-0.0016,stable,0.0974,watch,-0.0924,watch

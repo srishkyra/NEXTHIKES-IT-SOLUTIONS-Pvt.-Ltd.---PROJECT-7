@@ -1,0 +1,13 @@
+item,status,detail
+required files,present,all 16
+tracked notebooks that open,ok,3
+tracked json that open,ok,37
+tracked csv that open,ok,413
+tracked images that open,ok,148
+files that did not open,none,
+link: live app,ok,200
+link: repository,ok,200
+consistency: README.md,passed,
+consistency: reports/NextHikes_Project7_Report.docx,pending,does not exist yet
+consistency: reports/NextHikes_Project7_Presentation.pptx,pending,does not exist yet
+"fresh-run reproduction (AC-04, AC-05)",pending,pending: `make reproduce` runs notebook 2 twice from scratch (3 to 4 hours per run)

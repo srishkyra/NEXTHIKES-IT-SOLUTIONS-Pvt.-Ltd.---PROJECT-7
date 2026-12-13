@@ -1,0 +1,327 @@
+{
+  "band": [
+    0.10666666666666667,
+    0.7366666666666667
+  ],
+  "batches": [
+    {
+      "batch": "clean control: the other half of the reference",
+      "checks": [
+        {
+          "current_mean": 108.2809,
+          "kind": "input",
+          "ks_p": 0.6923,
+          "psi": 0.0171,
+          "reference_mean": 99.6519,
+          "statistic": "characters",
+          "status": "stable"
+        },
+        {
+          "current_mean": 16.0334,
+          "kind": "input",
+          "ks_p": 0.9324,
+          "psi": 0.0123,
+          "reference_mean": 14.9397,
+          "statistic": "words",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.423,
+          "kind": "input",
+          "ks_p": 1.0,
+          "psi": 0.0004,
+          "reference_mean": 0.4332,
+          "statistic": "has_link",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.3434,
+          "kind": "input",
+          "ks_p": 0.9099,
+          "psi": 0.0116,
+          "reference_mean": 0.3955,
+          "statistic": "hashtags",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.3488,
+          "kind": "input",
+          "ks_p": 0.9997,
+          "psi": 0.011,
+          "reference_mean": 0.3631,
+          "statistic": "mentions",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.1129,
+          "kind": "input",
+          "ks_p": 0.846,
+          "psi": 0.0264,
+          "reference_mean": 0.1158,
+          "statistic": "capital_share",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.0165,
+          "kind": "input",
+          "ks_p": 0.9615,
+          "psi": 0.0064,
+          "reference_mean": 0.0169,
+          "statistic": "digit_share",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.4345,
+          "kind": "output",
+          "ks_p": 0.068,
+          "psi": 0.0161,
+          "reference_mean": 0.4672,
+          "statistic": "probability",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.465,
+          "difference": -0.0296,
+          "kind": "output",
+          "reference_mean": 0.4946,
+          "statistic": "share predicted as disaster",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.5167,
+          "difference": -0.0016,
+          "kind": "output",
+          "reference_mean": 0.5183,
+          "statistic": "share in the uncertainty band",
+          "status": "stable"
+        }
+      ],
+      "n": 929,
+      "rejected": 0,
+      "status": "stable"
+    },
+    {
+      "batch": "format shift: a link, a hashtag and a mention added to every tweet",
+      "checks": [
+        {
+          "current_mean": 147.2809,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 1.4966,
+          "reference_mean": 99.6519,
+          "statistic": "characters",
+          "status": "alert"
+        },
+        {
+          "current_mean": 19.0334,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 0.3479,
+          "reference_mean": 14.9397,
+          "statistic": "words",
+          "status": "alert"
+        },
+        {
+          "current_mean": 1.0,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 5.372,
+          "reference_mean": 0.4332,
+          "statistic": "has_link",
+          "status": "alert"
+        },
+        {
+          "current_mean": 1.3348,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 8.6289,
+          "reference_mean": 0.3955,
+          "statistic": "hashtags",
+          "status": "alert"
+        },
+        {
+          "current_mean": 1.3466,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 7.7043,
+          "reference_mean": 0.3631,
+          "statistic": "mentions",
+          "status": "alert"
+        },
+        {
+          "current_mean": 0.0779,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 0.1702,
+          "reference_mean": 0.1158,
+          "statistic": "capital_share",
+          "status": "watch"
+        },
+        {
+          "current_mean": 0.0361,
+          "kind": "input",
+          "ks_p": 0.0,
+          "psi": 4.034,
+          "reference_mean": 0.0169,
+          "statistic": "digit_share",
+          "status": "alert"
+        },
+        {
+          "current_mean": 0.5476,
+          "kind": "output",
+          "ks_p": 0.0,
+          "psi": 0.2891,
+          "reference_mean": 0.4672,
+          "statistic": "probability",
+          "status": "alert"
+        },
+        {
+          "current_mean": 0.6254,
+          "difference": 0.1308,
+          "kind": "output",
+          "reference_mean": 0.4946,
+          "statistic": "share predicted as disaster",
+          "status": "alert"
+        },
+        {
+          "current_mean": 0.6157,
+          "difference": 0.0974,
+          "kind": "output",
+          "reference_mean": 0.5183,
+          "statistic": "share in the uncertainty band",
+          "status": "watch"
+        }
+      ],
+      "n": 929,
+      "rejected": 0,
+      "status": "alert"
+    },
+    {
+      "batch": "mix shift: only the tweets the model scores as disasters",
+      "checks": [
+        {
+          "current_mean": 97.662,
+          "kind": "input",
+          "ks_p": 0.0136,
+          "psi": 0.0833,
+          "reference_mean": 99.6519,
+          "statistic": "characters",
+          "status": "stable"
+        },
+        {
+          "current_mean": 13.8681,
+          "kind": "input",
+          "ks_p": 0.2646,
+          "psi": 0.0591,
+          "reference_mean": 14.9397,
+          "statistic": "words",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.5417,
+          "kind": "input",
+          "ks_p": 0.0018,
+          "psi": 0.0473,
+          "reference_mean": 0.4332,
+          "statistic": "has_link",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.412,
+          "kind": "input",
+          "ks_p": 1.0,
+          "psi": 0.0081,
+          "reference_mean": 0.3955,
+          "statistic": "hashtags",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.2315,
+          "kind": "input",
+          "ks_p": 0.056,
+          "psi": 0.0549,
+          "reference_mean": 0.3631,
+          "statistic": "mentions",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.1126,
+          "kind": "input",
+          "ks_p": 0.0422,
+          "psi": 0.0954,
+          "reference_mean": 0.1158,
+          "statistic": "capital_share",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.0177,
+          "kind": "input",
+          "ks_p": 0.0005,
+          "psi": 0.0661,
+          "reference_mean": 0.0169,
+          "statistic": "digit_share",
+          "status": "stable"
+        },
+        {
+          "current_mean": 0.7393,
+          "kind": "output",
+          "ks_p": 0.0,
+          "psi": 3.8035,
+          "reference_mean": 0.4672,
+          "statistic": "probability",
+          "status": "alert"
+        },
+        {
+          "current_mean": 1.0,
+          "difference": 0.5054,
+          "kind": "output",
+          "reference_mean": 0.4946,
+          "statistic": "share predicted as disaster",
+          "status": "alert"
+        },
+        {
+          "current_mean": 0.4259,
+          "difference": -0.0924,
+          "kind": "output",
+          "reference_mean": 0.5183,
+          "statistic": "share in the uncertainty band",
+          "status": "watch"
+        }
+      ],
+      "n": 432,
+      "rejected": 0,
+      "status": "alert"
+    }
+  ],
+  "controls": [
+    {
+      "as_expected": true,
+      "control": "clean control: the other half of the reference",
+      "expected": "no alert",
+      "observed": "stable"
+    },
+    {
+      "as_expected": true,
+      "control": "format shift: a link, a hashtag and a mention added to every tweet",
+      "expected": "alert",
+      "observed": "alert"
+    },
+    {
+      "as_expected": true,
+      "control": "mix shift: only the tweets the model scores as disasters",
+      "expected": "alert",
+      "observed": "alert"
+    }
+  ],
+  "limits": {
+    "psi_alert": 0.25,
+    "psi_watch": 0.1,
+    "share_alert": 0.1,
+    "share_watch": 0.05
+  },
+  "mode": "self-test",
+  "passed": true,
+  "reference": "reports/reload_reference.json",
+  "reference_rows": 928,
+  "threshold": 0.42
+}
