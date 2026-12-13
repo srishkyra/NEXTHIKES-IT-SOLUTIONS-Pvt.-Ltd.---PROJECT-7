@@ -147,7 +147,7 @@ make docker-verify   # builds the container and runs its 14 checks (needs Docker
 ## Quality assurance
 
 - 95 QA gates passed across the three notebooks; each gate checks its Findings against the computed numbers.
-- Acceptance criteria: 16 of 22 met, 6 pending with what is missing stated, none failed (`reports/scorecard.json`).
+- Acceptance criteria: 19 of 22 met, 3 pending with what is missing stated, none failed (`reports/scorecard.json`).
 - CI on every push: lint, security scans, tests with a coverage floor, reload checks, container verification and consistency checks.
 - The live app gives the same answers as the tested model: a browser smoke test types 50 golden tweets into the deployed page.
 
