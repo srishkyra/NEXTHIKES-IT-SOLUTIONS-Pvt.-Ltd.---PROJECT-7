@@ -1,0 +1,794 @@
+{
+  "acceptance": [
+    {
+      "criterion": "AC-01",
+      "area": "Data integrity",
+      "definition": "Raw file hash matches the manifest; row, column and target counts match the audit",
+      "status": "passed",
+      "evidence": "8 QA gates of Sections 3 all passed"
+    },
+    {
+      "criterion": "AC-02",
+      "area": "Data integrity",
+      "definition": "No duplicate text across train and test; no unresolved label conflicts",
+      "status": "passed",
+      "evidence": "15 QA gates of Sections 3, 4 all passed"
+    },
+    {
+      "criterion": "AC-03",
+      "area": "Leakage",
+      "definition": "No test-set information reaches any fitted component",
+      "status": "passed",
+      "evidence": "17 QA gates of Sections 4, 8 all passed"
+    },
+    {
+      "criterion": "AC-04",
+      "area": "Reproducibility",
+      "definition": "Fresh-kernel Restart and Run All completes with no errors and no manual steps",
+      "status": "pending",
+      "evidence": "`make reproduce` not run yet (notebook 2 twice from scratch, 3 to 4 hours each); its self-test passed in 12.6"
+    },
+    {
+      "criterion": "AC-05",
+      "area": "Reproducibility",
+      "definition": "Same seed reproduces splits, features and classical-model metrics; neural metrics within tolerance",
+      "status": "pending",
+      "evidence": "`make reproduce` not run yet (notebook 2 twice from scratch, 3 to 4 hours each); its self-test passed in 12.6"
+    },
+    {
+      "criterion": "AC-06",
+      "area": "Modelling",
+      "definition": "Selected model beats the dummy, keyword-only and meta-feature baselines",
+      "status": "passed",
+      "evidence": "23 QA gates of Sections 9, 11 all passed"
+    },
+    {
+      "criterion": "AC-07",
+      "area": "Performance",
+      "definition": "Test F1 and precision meet the pre-registered targets at the chosen threshold",
+      "status": "passed",
+      "evidence": "12 QA gates of Sections 11 all passed"
+    },
+    {
+      "criterion": "AC-08",
+      "area": "Generalisation",
+      "definition": "Train-to-CV and CV-to-test gaps within the pre-registered limit, with bootstrap CIs",
+      "status": "passed",
+      "evidence": "12 QA gates of Sections 11 all passed"
+    },
+    {
+      "criterion": "AC-09",
+      "area": "Robustness",
+      "definition": "Maximum F1 drop under perturbations, and unseen-keyword F1, within limits",
+      "status": "passed",
+      "evidence": "12 QA gates of Sections 11 all passed"
+    },
+    {
+      "criterion": "AC-10",
+      "area": "Scalability",
+      "definition": "p95 latency per tweet and batch throughput within limits",
+      "status": "passed",
+      "evidence": "12.5 performance tests; 12.7 container load test, p95 187.9 ms, no errors"
+    },
+    {
+      "criterion": "AC-11",
+      "area": "Testing",
+      "definition": "All tests pass; coverage thresholds met; no unexplained skips",
+      "status": "passed",
+      "evidence": "12.5 full test suite with the coverage floor and no unexplained skip; the same suite green in CI on Linux (12.8)"
+    },
+    {
+      "criterion": "AC-12",
+      "area": "Serialisation",
+      "definition": "A separate Python process reloads the model and reproduces predictions",
+      "status": "passed",
+      "evidence": "12.6: a fresh process in the lean environment reproduces all 1,860 reference predictions bitwise"
+    },
+    {
+      "criterion": "AC-13",
+      "area": "Deployment",
+      "definition": "Docker image builds, starts, passes health check and golden predictions",
+      "status": "passed",
+      "evidence": "12.7: image builds, starts, healthy, golden predictions; container report {'failed': 0, 'not_executed': 0, 'passed': 14}"
+    },
+    {
+      "criterion": "AC-14",
+      "area": "Security",
+      "definition": "No credentials in repo or history; no unsafe deserialisation; input limits enforced",
+      "status": "passed",
+      "evidence": "input limits (12.3, 12.4); bandit, pip-audit and Trivy clean (12.7); gitleaks finds no secret in the history (12.8); model files hash-verified before loading"
+    },
+    {
+      "criterion": "AC-15",
+      "area": "Documentation",
+      "definition": "A new user can reproduce everything from the README alone",
+      "status": "pending",
+      "evidence": "the README covers the app, the checks and monitoring (12.10, and CI installs and tests from it on a clean machine); re-running the notebooks from it waits on AC-04"
+    },
+    {
+      "criterion": "AC-16",
+      "area": "Consistency",
+      "definition": "Dataset statistics, settings, model, threshold, metrics and confusion matrix identical across notebook, report, deck, app",
+      "status": "pending",
+      "evidence": "README and the live app agree with results.json (12.9, 12.10); the report and the deck are audited once they exist"
+    },
+    {
+      "criterion": "AC-17",
+      "area": "Traceability",
+      "definition": "Every requirement maps to a deliverable, a test and an evidence file",
+      "status": "passed",
+      "evidence": "24 of 24 in-scope requirements verified by tests or gates (table below)"
+    },
+    {
+      "criterion": "AC-18",
+      "area": "Report and deck",
+      "definition": "Report and presentation pass the quality rubric and proofreading",
+      "status": "pending",
+      "evidence": "report and deck not written yet"
+    },
+    {
+      "criterion": "AC-19",
+      "area": "Repository",
+      "definition": "Git status clean; required files tracked; forbidden files and secrets absent",
+      "status": "passed",
+      "evidence": "12.8: nothing local, secret or oversized tracked; commit 8be956f equals origin/main"
+    },
+    {
+      "criterion": "AC-20",
+      "area": "Results file",
+      "definition": "results.json is schema-valid, arithmetically consistent and hashed",
+      "status": "passed",
+      "evidence": "results.json hash unchanged since Section 11; confusion counts add up to the 1,360 test predictions (P_TEST 1,360, y_test 1,360); every Section 12 gate re-checked its hash"
+    },
+    {
+      "criterion": "AC-21",
+      "area": "Live deployment",
+      "definition": "Smoke suite passes against the deployed URL",
+      "status": "passed",
+      "evidence": "12.9: browser smoke suite passes on https://nexthikes-disaster-tweets.streamlit.app"
+    },
+    {
+      "criterion": "AC-22",
+      "area": "Submission",
+      "definition": "Filenames, structure, formats and completeness verified; every file opens",
+      "status": "pending",
+      "evidence": "every current file opens and both links answer (12.10); completeness waits on the report and the deck"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "R-01",
+      "title": "Load the labelled tweet dataset and explore its structure",
+      "status": "verified",
+      "evidence": "8 gates all passed (3, 3.1, 3.2, 3.3\u2026)"
+    },
+    {
+      "requirement": "R-02",
+      "title": "Visualise the class distribution",
+      "status": "verified",
+      "evidence": "1 gates all passed (5.1)"
+    },
+    {
+      "requirement": "R-03",
+      "title": "Analyse keyword and phrase frequency for disaster tweets",
+      "status": "verified",
+      "evidence": "3 gates all passed (5.4, 5.5, 6.5)"
+    },
+    {
+      "requirement": "R-04",
+      "title": "Clean text: special characters, URLs, punctuation",
+      "status": "verified",
+      "evidence": "59 tests passed; 1 gates all passed (4.2)"
+    },
+    {
+      "requirement": "R-05",
+      "title": "Tokenise the text",
+      "status": "verified",
+      "evidence": "5 tests passed; 1 gates all passed (4.4)"
+    },
+    {
+      "requirement": "R-06",
+      "title": "Encode labels as 0 / 1",
+      "status": "verified",
+      "evidence": "14 tests passed; 1 gates all passed (4.6)"
+    },
+    {
+      "requirement": "R-07",
+      "title": "Split into training and testing sets",
+      "status": "verified",
+      "evidence": "2 tests passed; 1 gates all passed (4.6)"
+    },
+    {
+      "requirement": "R-08",
+      "title": "TF-IDF, word-frequency and sentiment features",
+      "status": "verified",
+      "evidence": "7 tests passed; 10 gates all passed (8, 8.0, 8.1, 8.2\u2026)"
+    },
+    {
+      "requirement": "R-09",
+      "title": "Pre-trained word embeddings (Word2Vec / GloVe)",
+      "status": "verified",
+      "evidence": "10 gates all passed (8, 8.0, 8.1, 8.2\u2026)"
+    },
+    {
+      "requirement": "R-10",
+      "title": "Additional features: tweet length, hashtags, mentions",
+      "status": "verified",
+      "evidence": "12 tests passed; 11 gates all passed (4.1, 8, 8.0, 8.1\u2026)"
+    },
+    {
+      "requirement": "R-11",
+      "title": "Candidate models, cross-validation and hyperparameter tuning",
+      "status": "verified",
+      "evidence": "20 gates all passed (10.1, 10.2, 10.3, 10.4\u2026)"
+    },
+    {
+      "requirement": "R-12",
+      "title": "Accuracy, precision, recall and F1-score",
+      "status": "verified",
+      "evidence": "9 tests passed; 1 gates all passed (11.2)"
+    },
+    {
+      "requirement": "R-13",
+      "title": "Confusion matrix, ROC and precision-recall curves",
+      "status": "verified",
+      "evidence": "1 gates all passed (11.2)"
+    },
+    {
+      "requirement": "R-14",
+      "title": "Compare models and select the best performer",
+      "status": "verified",
+      "evidence": "2 gates all passed (10.5, 9.5)"
+    },
+    {
+      "requirement": "R-15",
+      "title": "Validate on the test set; check over- and underfitting",
+      "status": "verified",
+      "evidence": "2 tests passed; 1 gates all passed (11.3)"
+    },
+    {
+      "requirement": "R-16",
+      "title": "Robustness to slang, abbreviations and variation",
+      "status": "verified",
+      "evidence": "5 tests passed; 1 gates all passed (11.7)"
+    },
+    {
+      "requirement": "R-17",
+      "title": "Scalable, real-time processing",
+      "status": "verified",
+      "evidence": "14 tests passed; 1 gates all passed (11.9)"
+    },
+    {
+      "requirement": "R-18",
+      "title": "Serialise the trained model",
+      "status": "verified",
+      "evidence": "23 tests passed; 1 gates all passed (12.1)"
+    },
+    {
+      "requirement": "R-19",
+      "title": "Web application (Flask / Django) with model backend",
+      "status": "verified",
+      "evidence": "94 tests passed; 1 gates all passed (12.3)"
+    },
+    {
+      "requirement": "R-20",
+      "title": "User-friendly interface with clear result feedback",
+      "status": "verified",
+      "evidence": "27 tests passed; 1 gates all passed (12.4)"
+    },
+    {
+      "requirement": "R-21",
+      "title": "Deploy to a server or cloud platform",
+      "status": "verified",
+      "evidence": "1 tests passed; 2 gates all passed (12.7, 12.9)"
+    },
+    {
+      "requirement": "R-22",
+      "title": "In-depth univariate, bivariate and multivariate analysis",
+      "status": "verified",
+      "evidence": "25 gates all passed (5, 5.1, 5.2, 5.3\u2026)"
+    },
+    {
+      "requirement": "R-23",
+      "title": "Colour palette applied to figures, report, deck and app",
+      "status": "verified",
+      "evidence": "3 tests passed; 2 gates all passed (12.4, 2)"
+    },
+    {
+      "requirement": "R-24",
+      "title": "QA, reproducibility, testing and documentation framework",
+      "status": "verified",
+      "evidence": "109 tests passed"
+    },
+    {
+      "requirement": "R-25",
+      "title": "Technical report",
+      "status": "withdrawn",
+      "evidence": "the report and the deck were taken out of the project scope at the owner's request"
+    },
+    {
+      "requirement": "R-26",
+      "title": "Presentation",
+      "status": "withdrawn",
+      "evidence": "the report and the deck were taken out of the project scope at the owner's request"
+    }
+  ],
+  "gates": {
+    "1": {
+      "checks": 7,
+      "passed": 7,
+      "timestamp_utc": "2026-12-09T16:59:59+00:00"
+    },
+    "10.1": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "10.2": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "10.3": {
+      "checks": 7,
+      "passed": 7,
+      "source": "saved output of notebook 2"
+    },
+    "10.4": {
+      "checks": 7,
+      "passed": 7,
+      "source": "saved output of notebook 2"
+    },
+    "10.5": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "10.6": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "10.7": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "10.8": {
+      "checks": 7,
+      "passed": 7,
+      "source": "saved output of notebook 2"
+    },
+    "10.9": {
+      "checks": 13,
+      "passed": 13,
+      "source": "saved output of notebook 2"
+    },
+    "11": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "11.1": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "11.10": {
+      "checks": 7,
+      "passed": 7,
+      "source": "saved output of notebook 2"
+    },
+    "11.11": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "11.2": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "11.3": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "11.4": {
+      "checks": 7,
+      "passed": 7,
+      "source": "saved output of notebook 2"
+    },
+    "11.5": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "11.6": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "11.7": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "11.8": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "11.9": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "12.0": {
+      "checks": 10,
+      "passed": 10,
+      "timestamp_utc": "2026-12-13T07:14:18+00:00"
+    },
+    "12.1": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T07:14:43+00:00"
+    },
+    "12.10": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T11:11:35+00:00"
+    },
+    "12.2": {
+      "checks": 6,
+      "passed": 6,
+      "timestamp_utc": "2026-12-13T07:14:44+00:00"
+    },
+    "12.3": {
+      "checks": 7,
+      "passed": 7,
+      "timestamp_utc": "2026-12-13T07:14:51+00:00"
+    },
+    "12.4": {
+      "checks": 7,
+      "passed": 7,
+      "timestamp_utc": "2026-12-13T07:15:18+00:00"
+    },
+    "12.5": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T07:38:24+00:00"
+    },
+    "12.6": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T07:49:17+00:00"
+    },
+    "12.7": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T08:34:59+00:00"
+    },
+    "12.8": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T09:16:35+00:00"
+    },
+    "12.9": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-13T11:00:38+00:00"
+    },
+    "2": {
+      "checks": 27,
+      "passed": 27,
+      "timestamp_utc": "2026-12-09T17:00:00+00:00"
+    },
+    "3": {
+      "checks": 16,
+      "passed": 16,
+      "timestamp_utc": "2026-12-09T17:01:02+00:00"
+    },
+    "3.1": {
+      "checks": 7,
+      "passed": 7,
+      "timestamp_utc": "2026-12-09T17:00:03+00:00"
+    },
+    "3.2": {
+      "checks": 10,
+      "passed": 10,
+      "timestamp_utc": "2026-12-09T17:00:20+00:00"
+    },
+    "3.3": {
+      "checks": 15,
+      "passed": 15,
+      "timestamp_utc": "2026-12-09T17:00:27+00:00"
+    },
+    "3.4": {
+      "checks": 11,
+      "passed": 11,
+      "timestamp_utc": "2026-12-09T17:00:28+00:00"
+    },
+    "3.5": {
+      "checks": 14,
+      "passed": 14,
+      "timestamp_utc": "2026-12-09T17:00:33+00:00"
+    },
+    "3.6": {
+      "checks": 11,
+      "passed": 11,
+      "timestamp_utc": "2026-12-09T17:00:34+00:00"
+    },
+    "3.7": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:01:02+00:00"
+    },
+    "4": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:04:16+00:00"
+    },
+    "4.1": {
+      "checks": 16,
+      "passed": 16,
+      "timestamp_utc": "2026-12-09T17:01:03+00:00"
+    },
+    "4.2": {
+      "checks": 17,
+      "passed": 17,
+      "timestamp_utc": "2026-12-09T17:01:04+00:00"
+    },
+    "4.3": {
+      "checks": 19,
+      "passed": 19,
+      "timestamp_utc": "2026-12-09T17:01:38+00:00"
+    },
+    "4.4": {
+      "checks": 20,
+      "passed": 20,
+      "timestamp_utc": "2026-12-09T17:01:59+00:00"
+    },
+    "4.5": {
+      "checks": 12,
+      "passed": 12,
+      "timestamp_utc": "2026-12-09T17:02:13+00:00"
+    },
+    "4.6": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:04:16+00:00"
+    },
+    "5": {
+      "checks": 18,
+      "passed": 18,
+      "timestamp_utc": "2026-12-09T17:04:43+00:00"
+    },
+    "5.1": {
+      "checks": 16,
+      "passed": 16,
+      "timestamp_utc": "2026-12-09T17:04:17+00:00"
+    },
+    "5.2": {
+      "checks": 14,
+      "passed": 14,
+      "timestamp_utc": "2026-12-09T17:04:24+00:00"
+    },
+    "5.3": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:04:24+00:00"
+    },
+    "5.4": {
+      "checks": 14,
+      "passed": 14,
+      "timestamp_utc": "2026-12-09T17:04:26+00:00"
+    },
+    "5.5": {
+      "checks": 18,
+      "passed": 18,
+      "timestamp_utc": "2026-12-09T17:04:29+00:00"
+    },
+    "5.6": {
+      "checks": 16,
+      "passed": 16,
+      "timestamp_utc": "2026-12-09T17:04:42+00:00"
+    },
+    "6": {
+      "checks": 21,
+      "passed": 21,
+      "timestamp_utc": "2026-12-09T17:05:39+00:00"
+    },
+    "6.1": {
+      "checks": 15,
+      "passed": 15,
+      "timestamp_utc": "2026-12-09T17:05:06+00:00"
+    },
+    "6.2": {
+      "checks": 16,
+      "passed": 16,
+      "timestamp_utc": "2026-12-09T17:05:11+00:00"
+    },
+    "6.3": {
+      "checks": 19,
+      "passed": 19,
+      "timestamp_utc": "2026-12-09T17:05:15+00:00"
+    },
+    "6.4": {
+      "checks": 14,
+      "passed": 14,
+      "timestamp_utc": "2026-12-09T17:05:17+00:00"
+    },
+    "6.5": {
+      "checks": 19,
+      "passed": 19,
+      "timestamp_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "6.6": {
+      "checks": 20,
+      "passed": 20,
+      "timestamp_utc": "2026-12-09T17:05:31+00:00"
+    },
+    "6.7": {
+      "checks": 26,
+      "passed": 26,
+      "timestamp_utc": "2026-12-09T17:05:38+00:00"
+    },
+    "7": {
+      "checks": 11,
+      "passed": 11,
+      "timestamp_utc": "2026-12-09T17:12:17+00:00"
+    },
+    "7.1": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:05:47+00:00"
+    },
+    "7.2": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:05:49+00:00"
+    },
+    "7.3": {
+      "checks": 17,
+      "passed": 17,
+      "timestamp_utc": "2026-12-09T17:05:54+00:00"
+    },
+    "7.4": {
+      "checks": 23,
+      "passed": 23,
+      "timestamp_utc": "2026-12-09T17:07:33+00:00"
+    },
+    "7.5": {
+      "checks": 16,
+      "passed": 16,
+      "timestamp_utc": "2026-12-09T17:10:05+00:00"
+    },
+    "7.6": {
+      "checks": 18,
+      "passed": 18,
+      "timestamp_utc": "2026-12-09T17:10:59+00:00"
+    },
+    "7.7": {
+      "checks": 13,
+      "passed": 13,
+      "timestamp_utc": "2026-12-09T17:11:03+00:00"
+    },
+    "7.8": {
+      "checks": 15,
+      "passed": 15,
+      "timestamp_utc": "2026-12-09T17:12:01+00:00"
+    },
+    "7.9": {
+      "checks": 10,
+      "passed": 10,
+      "timestamp_utc": "2026-12-09T17:12:05+00:00"
+    },
+    "8": {
+      "checks": 12,
+      "passed": 12,
+      "source": "saved output of notebook 2"
+    },
+    "8.0": {
+      "checks": 6,
+      "passed": 6,
+      "source": "saved output of notebook 2"
+    },
+    "8.1": {
+      "checks": 10,
+      "passed": 10,
+      "source": "saved output of notebook 2"
+    },
+    "8.2": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "8.3": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "8.4": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "8.5": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "8.6": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "8.7": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "8.8": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "9.1": {
+      "checks": 6,
+      "passed": 6,
+      "source": "saved output of notebook 2"
+    },
+    "9.10": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "9.11": {
+      "checks": 10,
+      "passed": 10,
+      "source": "saved output of notebook 2"
+    },
+    "9.2": {
+      "checks": 7,
+      "passed": 7,
+      "source": "saved output of notebook 2"
+    },
+    "9.3": {
+      "checks": 6,
+      "passed": 6,
+      "source": "saved output of notebook 2"
+    },
+    "9.4": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "9.5": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "9.6": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "9.7": {
+      "checks": 8,
+      "passed": 8,
+      "source": "saved output of notebook 2"
+    },
+    "9.8": {
+      "checks": 9,
+      "passed": 9,
+      "source": "saved output of notebook 2"
+    },
+    "9.9": {
+      "checks": 10,
+      "passed": 10,
+      "source": "saved output of notebook 2"
+    }
+  },
+  "commit": "8be956f50931a4a822ba74cf2b619ba8c0aa5b5b"
+}

@@ -1,0 +1,27 @@
+requirement,title,status,evidence
+R-01,Load the labelled tweet dataset and explore its structure,verified,"8 gates all passed (3, 3.1, 3.2, 3.3…)"
+R-02,Visualise the class distribution,verified,1 gates all passed (5.1)
+R-03,Analyse keyword and phrase frequency for disaster tweets,verified,"3 gates all passed (5.4, 5.5, 6.5)"
+R-04,"Clean text: special characters, URLs, punctuation",verified,59 tests passed; 1 gates all passed (4.2)
+R-05,Tokenise the text,verified,5 tests passed; 1 gates all passed (4.4)
+R-06,Encode labels as 0 / 1,verified,14 tests passed; 1 gates all passed (4.6)
+R-07,Split into training and testing sets,verified,2 tests passed; 1 gates all passed (4.6)
+R-08,"TF-IDF, word-frequency and sentiment features",verified,"7 tests passed; 10 gates all passed (8, 8.0, 8.1, 8.2…)"
+R-09,Pre-trained word embeddings (Word2Vec / GloVe),verified,"10 gates all passed (8, 8.0, 8.1, 8.2…)"
+R-10,"Additional features: tweet length, hashtags, mentions",verified,"12 tests passed; 11 gates all passed (4.1, 8, 8.0, 8.1…)"
+R-11,"Candidate models, cross-validation and hyperparameter tuning",verified,"20 gates all passed (10.1, 10.2, 10.3, 10.4…)"
+R-12,"Accuracy, precision, recall and F1-score",verified,9 tests passed; 1 gates all passed (11.2)
+R-13,"Confusion matrix, ROC and precision-recall curves",verified,1 gates all passed (11.2)
+R-14,Compare models and select the best performer,verified,"2 gates all passed (10.5, 9.5)"
+R-15,Validate on the test set; check over- and underfitting,verified,2 tests passed; 1 gates all passed (11.3)
+R-16,"Robustness to slang, abbreviations and variation",verified,5 tests passed; 1 gates all passed (11.7)
+R-17,"Scalable, real-time processing",verified,14 tests passed; 1 gates all passed (11.9)
+R-18,Serialise the trained model,verified,23 tests passed; 1 gates all passed (12.1)
+R-19,Web application (Flask / Django) with model backend,verified,94 tests passed; 1 gates all passed (12.3)
+R-20,User-friendly interface with clear result feedback,verified,27 tests passed; 1 gates all passed (12.4)
+R-21,Deploy to a server or cloud platform,verified,"1 tests passed; 2 gates all passed (12.7, 12.9)"
+R-22,"In-depth univariate, bivariate and multivariate analysis",verified,"25 gates all passed (5, 5.1, 5.2, 5.3…)"
+R-23,"Colour palette applied to figures, report, deck and app",verified,"3 tests passed; 2 gates all passed (12.4, 2)"
+R-24,"QA, reproducibility, testing and documentation framework",verified,109 tests passed
+R-25,Technical report,withdrawn,the report and the deck were taken out of the project scope at the owner's request
+R-26,Presentation,withdrawn,the report and the deck were taken out of the project scope at the owner's request

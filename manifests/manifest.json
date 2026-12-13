@@ -560,6 +560,15 @@
         "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
       ]
     },
+    "reports/scorecard.json": {
+      "bytes": 22004,
+      "created_utc": "2026-12-13T11:19:17+00:00",
+      "git_commit": "8be956f50931a4a822ba74cf2b619ba8c0aa5b5b",
+      "producer": "notebook",
+      "role": "report",
+      "sha256": "386b5a7044aa1ae766c9a277b8c91a558bbbf0ce4fd0d053352598af35225abd",
+      "upstream": []
+    },
     "reports/streamlit_smoke_live.json": {
       "bytes": 1666,
       "created_utc": "2026-12-13T11:00:34+00:00",
