@@ -18,19 +18,20 @@ from __future__ import annotations
 import argparse
 import csv
 import json
-import math
 import os
 import random
-import re
 import sys
 from pathlib import Path
 from typing import Any
 
 import numpy as np
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from tweetclf.drift import compare, features  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
-PSI_WATCH, PSI_ALERT, SHARE_ALERT = 0.10, 0.25, 0.10
-URL = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
+from tweetclf.drift import PSI_ALERT, PSI_WATCH, SHARE_ALERT  # noqa: E402
+
 FORMAT_SHIFT = " http://t.co/x1y2z3 #breaking @newsdesk"
 
 
@@ -77,101 +78,6 @@ def score(client: Any, texts: list[str]) -> np.ndarray:
         if response.status_code == 200 and isinstance(answer.get("probability"), (int, float)):
             out[i] = float(answer["probability"])
     return out
-
-
-def features(texts: list[str]) -> dict[str, np.ndarray]:
-    table: dict[str, list[float]] = {k: [] for k in ("characters", "words", "has_link", "hashtags", "mentions", "capital_share", "digit_share")}
-    for text in texts:
-        letters = [c for c in text if c.isalpha()]
-        table["characters"].append(float(len(text)))
-        table["words"].append(float(len(text.split())))
-        table["has_link"].append(1.0 if URL.search(text) else 0.0)
-        table["hashtags"].append(float(min(text.count("#"), 5)))
-        table["mentions"].append(float(min(text.count("@"), 5)))
-        table["capital_share"].append(sum(c.isupper() for c in letters) / len(letters) if letters else 0.0)
-        table["digit_share"].append(sum(c.isdigit() for c in text) / len(text) if text else 0.0)
-    return {k: np.asarray(v, dtype=float) for k, v in table.items()}
-
-
-def psi(reference: np.ndarray, current: np.ndarray, bins: int = 10) -> float:
-    """Population stability index; quantile bins for continuous values, one bin per value for discrete ones."""
-    if len(reference) == 0 or len(current) == 0:
-        return float("nan")
-    values = np.unique(reference)
-    if len(values) == 1:
-        inner = values + 1e-9
-    elif len(values) <= bins:
-        inner = (values[:-1] + values[1:]) / 2
-    else:
-        inner = np.unique(np.quantile(reference, np.linspace(0, 1, bins + 1)[1:-1]))
-    edges = np.concatenate([[-np.inf], inner, [np.inf]])
-    p = np.clip(np.histogram(reference, edges)[0] / len(reference), 1e-4, None)
-    q = np.clip(np.histogram(current, edges)[0] / len(current), 1e-4, None)
-    return float(np.sum((q - p) * np.log(q / p)))
-
-
-def ks_p(a: np.ndarray, b: np.ndarray) -> float:
-    """Asymptotic p-value of the two-sample Kolmogorov-Smirnov test."""
-    if len(a) == 0 or len(b) == 0:
-        return float("nan")
-    a, b = np.sort(a), np.sort(b)
-    grid = np.concatenate([a, b])
-    d = float(np.max(np.abs(np.searchsorted(a, grid, side="right") / len(a) - np.searchsorted(b, grid, side="right") / len(b))))
-    n = len(a) * len(b) / (len(a) + len(b))
-    lam = (math.sqrt(n) + 0.12 + 0.11 / math.sqrt(n)) * d
-    if lam < 0.3:
-        return 1.0
-    return float(min(1.0, max(0.0, 2 * sum((-1) ** (k - 1) * math.exp(-2 * k * k * lam * lam) for k in range(1, 101)))))
-
-
-def level(value: float) -> str:
-    return "alert" if value > PSI_ALERT else "watch" if value > PSI_WATCH else "stable"
-
-
-def compare(
-    name: str,
-    ref_f: dict[str, np.ndarray],
-    ref_p: np.ndarray,
-    cur_f: dict[str, np.ndarray],
-    cur_p: np.ndarray,
-    threshold: float,
-    band: tuple[float, float] | None,
-) -> dict[str, Any]:
-    checks: list[dict[str, Any]] = []
-    r, c = ref_p[~np.isnan(ref_p)], cur_p[~np.isnan(cur_p)]
-    series = [(k, "input", ref_f[k], cur_f[k]) for k in ref_f] + [("probability", "output", r, c)]
-    for statistic, kind, a, b in series:
-        value = psi(a, b)
-        checks.append(
-            {
-                "statistic": statistic,
-                "kind": kind,
-                "psi": round(value, 4),
-                "ks_p": round(ks_p(a, b), 4),
-                "reference_mean": round(float(a.mean()), 4),
-                "current_mean": round(float(b.mean()), 4) if len(b) else None,
-                "status": level(value),
-            }
-        )
-    shares = [("share predicted as disaster", r >= threshold, c >= threshold)]
-    if band:
-        shares.append(("share in the uncertainty band", (r >= band[0]) & (r <= band[1]), (c >= band[0]) & (c <= band[1])))
-    for statistic, a_flags, b_flags in shares:
-        diff = float(b_flags.mean() - a_flags.mean()) if len(b_flags) else float("nan")
-        status = "alert" if abs(diff) > SHARE_ALERT else "watch" if abs(diff) > SHARE_ALERT / 2 else "stable"
-        checks.append(
-            {
-                "statistic": statistic,
-                "kind": "output",
-                "difference": round(diff, 4),
-                "reference_mean": round(float(a_flags.mean()), 4),
-                "current_mean": round(float(b_flags.mean()), 4) if len(b_flags) else None,
-                "status": status,
-            }
-        )
-    statuses = {check["status"] for check in checks}
-    overall = "alert" if "alert" in statuses else "watch" if "watch" in statuses else "stable"
-    return {"batch": name, "n": int(len(c)), "rejected": int(np.isnan(cur_p).sum()), "status": overall, "checks": checks}
 
 
 def read_texts(path: Path) -> list[str]:
