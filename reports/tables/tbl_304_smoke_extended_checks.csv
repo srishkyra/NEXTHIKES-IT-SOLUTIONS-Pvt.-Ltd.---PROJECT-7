@@ -1,0 +1,18 @@
+check,detail,passed
+the app is served over HTTPS,https://nexthikes-disaster-tweets.streamlit.app/,True
+the first load (a cold start if the app was asleep) and a warm reload finish in time,"first 12.5 s, warm 12.1 s",True
+single-user latency: p95 below 10 s over 30 tweets,"median 0.83 s, p95 0.98 s",True
+edge input handled without a crash: empty text,HTTP 422 (an error is expected),True
+"edge input handled without a crash: very long text (5,000 characters)",HTTP 200,True
+edge input handled without a crash: emoji only,HTTP 200,True
+edge input handled without a crash: link only,HTTP 200,True
+edge input handled without a crash: non-English text,HTTP 200,True
+"HTML in a tweet is shown as text, never run (XSS)","HTTP 200, script ran: False",True
+upload of the wrong file type is refused,refused by the uploader,True
+upload handled without a crash: an empty file,HTTP 422,True
+upload handled without a crash: a file without a text column,HTTP 422,True
+upload handled without a crash: a file that is not UTF-8,HTTP 422,True
+"upload handled without a crash: 25,000 rows",HTTP 422,True
+upload handled without a crash: about 5 MB,HTTP 413,True
+mobile layout (390 px wide): the page fits the screen and the verdict shows,no horizontal overflow,True
+20 users at once: every one gets an answer,"20 of 20 answered, p95 10.91 s after the shared start",True

@@ -1,0 +1,9 @@
+measure,value
+concurrent_answered,20.0
+concurrent_p95_s,10.91
+concurrent_users,20.0
+first_load_s,12.5
+single_median_s,0.83
+single_p95_s,0.98
+valid_batch_status,200.0
+warm_load_s,12.1
