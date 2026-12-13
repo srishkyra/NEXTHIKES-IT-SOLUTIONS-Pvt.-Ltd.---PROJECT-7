@@ -225,6 +225,7 @@ def build() -> dict[str, str]:
             "",
             "```bash",
             "pip install --require-hashes --no-deps -r requirements-ci.lock",
+            "python -m playwright install chromium   # the browser the UI tests use (on Linux add --with-deps)",
             "make test            # the test suite",
             "make lint            # ruff, black, mypy, import contracts",
             "make security        # bandit, pip-audit",
