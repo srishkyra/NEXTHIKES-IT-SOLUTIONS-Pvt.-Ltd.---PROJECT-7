@@ -45,6 +45,15 @@
       "sha256": "d539b6d7e1e08729cf42a4f287c00e1c51a7924cc71541a2c7a35362373621ee",
       "upstream": []
     },
+    "DATA_STATEMENT.md": {
+      "bytes": 2166,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
+      "producer": "notebook",
+      "role": "data statement",
+      "sha256": "225fb52b902d4de6e9351e22e29e2b5d24b5971dfc79eac478a2d0443b1147fc",
+      "upstream": []
+    },
     "Dockerfile": {
       "bytes": 2976,
       "created_utc": "2026-12-13T08:34:59+00:00",
@@ -52,6 +61,24 @@
       "producer": "notebook",
       "role": "container, lock and CI recipe (12.7)",
       "sha256": "1200a9f3692d6d209876cac2f79d44764e4cc1257b85ad219731bb7165952ca8",
+      "upstream": []
+    },
+    "LICENSE": {
+      "bytes": 489,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
+      "producer": "notebook",
+      "role": "licence",
+      "sha256": "8829e0a18dcacfe6258ec04b479865c8b1c418e1b4b78fb053dffaf5d6cf3f8c",
+      "upstream": []
+    },
+    "MODEL_CARD.md": {
+      "bytes": 5880,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
+      "producer": "notebook",
+      "role": "model card",
+      "sha256": "044ce5524b77aa93e86b88b8f08403d8a0f7f1c47e7e263303ed1f14daa74b73",
       "upstream": []
     },
     "Makefile": {
@@ -64,12 +91,12 @@
       "upstream": []
     },
     "README.md": {
-      "bytes": 4702,
-      "created_utc": "2026-12-13T11:11:34+00:00",
-      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "bytes": 9737,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
       "producer": "notebook",
       "role": "readme",
-      "sha256": "728cf90f8d3fc882eae52c14e3d0a207657b40519a411ea6ab93a2b8a8d0f59b",
+      "sha256": "69f9621ebad7a92efe374d9a1f7f5e11c3b3cf13b576aeaaf082c7d32bd041a1",
       "upstream": []
     },
     "configs/cleaning_config.json": {
@@ -362,6 +389,15 @@
       "sha256": "6e6432ce487e371c9101a949e698f25eba2f62584022c130ec0753c8ce7c342d",
       "upstream": []
     },
+    "docs/app.png": {
+      "bytes": 763585,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
+      "producer": "notebook",
+      "role": "app screenshot",
+      "sha256": "801a31c6cc5ac6f56d07ce6cf62f2e510bae5acee0f69a40636b062d939a3b26",
+      "upstream": []
+    },
     "manifests/env.json": {
       "bytes": 1151,
       "created_utc": "2026-12-12T16:59:15+00:00",
@@ -437,6 +473,15 @@
         "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e",
         "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
       ]
+    },
+    "reports/consistency_docs.json": {
+      "bytes": 575,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
+      "producer": "notebook",
+      "role": "report",
+      "sha256": "c44876b5c91e33b725487d116627037f11152afa159d505dfbf16722f9c7b07b",
+      "upstream": []
     },
     "reports/consistency_report.json": {
       "bytes": 798,
@@ -1002,6 +1047,15 @@
       "producer": "notebook",
       "role": "streamlit lock",
       "sha256": "5870ace9ad547637af0caffd2c11e3ac1e53622d089c953e11542d60eb18de3c",
+      "upstream": []
+    },
+    "scripts/build_docs.py": {
+      "bytes": 23202,
+      "created_utc": "2026-12-13T12:05:56+00:00",
+      "git_commit": "5b3752b87e56be45e57dd4b3b6c0220eb64b2bf4",
+      "producer": "notebook",
+      "role": "script",
+      "sha256": "50acd2b5cfeb60490606d0e53adf0a7168d56d04b4909bc6ddf6d4d07c4b2fa4",
       "upstream": []
     },
     "scripts/consistency_audit.py": {
