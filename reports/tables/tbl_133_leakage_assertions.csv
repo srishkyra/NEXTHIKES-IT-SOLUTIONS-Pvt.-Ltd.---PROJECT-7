@@ -1,0 +1,17 @@
+assertion,passed,value
+every fit recorded by FIT_GUARD reports no violation,True,"1,613 fits, 0 violations"
+"no fit saw more rows than the training set, and fits inside a fold saw at most the largest fit part of any fold",True,"largest fit 4,370 rows; fold fits 1,476 of 1,613; largest fold fit part 4,370"
+every transformer refuses to fit on rows that include a test id (7 block types tried),True,7 of 7 refused
+"inside a fold, fitting on rows that include a validation row raises LeakageError",True,raised
+"after the deliberate probes above, the guard's only recorded violations are those probes themselves",True,"8 violations, 8 probes made"
+every word and character n-gram in the vocabulary occurs in the fit rows of its fold (3 folds),True,3 of 3 folds
+scaler statistics: the stored centre and scale equal the mean and standard deviation recomputed from the fit rows,True,15 columns compared
+encoder statistics: the stored prior and per-keyword counts equal the values recomputed from the fit rows,True,"prior 0.4056, 221 keywords"
+vectoriser statistics: stored idf equals ln((1+n)/(1+df))+1 recomputed from the fit rows,True,"1,787 terms"
+Word2Vec vocabulary comes from fit-row text only and holds no validation-only word (3 folds),True,3 of 3 folds
+single-feature scan: no feature in View-B-style matrix has an AUC above 0.95 on the fit rows (largest shown above),True,"10,155 features, largest AUC 0.749 (keyword:0)"
+"the file is ordered by keyword: at least 90% of neighbouring rows share a keyword, so id and row order are proxies for the keyword",True,95.9% of neighbouring rows share a keyword
+a model that sees only the row order is near chance once whole keyword families are held out (95% corrected interval contains 0.5),True,ROC-AUC 0.513 ± 0.078 on 5 keyword-family splits (standard folds: 0.727)
+"neither the id nor the row position is a feature in any view: no non-text feature name is an identifier or position (text n-grams are words, not columns)",True,"10,174 non-text names checked, 10,000 n-gram names"
+"label permutation, honest pipeline: with shuffled labels the in-fold pipeline scores near 0.5 (mean within 0.03)",True,honest 0.513
+"label permutation, deliberate leak: selecting on all labels inflates the shuffled-label score well above the honest pipeline (by at least 0.05)",True,leaky 0.672 vs honest 0.513; real labels 0.834

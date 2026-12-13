@@ -1,0 +1,5 @@
+scheme,view,roc_auc,pr_auc,f1_at_0.5,brier,splits
+repeated,"View A, no keyword",0.8533,0.8365,0.7196,0.148,15
+repeated,"View B, with keyword",0.8565,0.8358,0.7368,0.1451,15
+kwfamily,"View A, no keyword",0.8253,0.7969,0.6813,0.1635,5
+kwfamily,"View B, with keyword",0.819,0.7888,0.668,0.1677,5

@@ -1,0 +1,118 @@
+{
+  "cv": {
+    "keyword_family_splits": 5,
+    "repeated_splits": 15
+  },
+  "embeddings": {
+    "dim": 100,
+    "glove_used": false,
+    "in_final_views": true,
+    "pooling": "tfidf",
+    "source": "word2vec"
+  },
+  "final_families": {
+    "linear": [
+      "text"
+    ],
+    "tree": [
+      "meta",
+      "text_top",
+      "lsa",
+      "keyword",
+      "embeddings",
+      "sentiment",
+      "pos_entity"
+    ]
+  },
+  "keyword": {
+    "inner_folds": 5,
+    "primary_view": "A",
+    "smoothing": 20,
+    "view_B_encoding": "family"
+  },
+  "n_train": 5436,
+  "scaling": {
+    "linear_and_neural": "standard",
+    "log1p": [
+      "n_allcaps_words",
+      "n_exclamations",
+      "n_questions",
+      "n_digits"
+    ],
+    "rows_removed_as_outliers": 0,
+    "squares": [
+      "avg_word_len",
+      "n_allcaps_words",
+      "n_exclamations",
+      "stopword_ratio"
+    ],
+    "trees": "none"
+  },
+  "section": "8",
+  "seed": 42,
+  "selection_rule": "simplest setting within one corrected standard error of the best F1 at 0.5, PR-AUC reported beside it",
+  "text": {
+    "char": {
+      "max_df": 1.0,
+      "max_features": null,
+      "min_df": 2,
+      "ngram_range": [
+        2,
+        5
+      ],
+      "norm": "l2",
+      "sublinear_tf": true
+    },
+    "chi_square_top_k": 10000,
+    "tree_top_columns": 300,
+    "word": {
+      "binary": false,
+      "max_df": 0.5,
+      "max_features": null,
+      "min_df": 5,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "norm": "l2",
+      "sublinear_tf": false,
+      "use_idf": true
+    }
+  },
+  "views": {
+    "linear_A": {
+      "families": [
+        "text"
+      ],
+      "keyword": false
+    },
+    "linear_B": {
+      "families": [
+        "text"
+      ],
+      "keyword": true
+    },
+    "tree_A": {
+      "families": [
+        "meta",
+        "text_top",
+        "lsa",
+        "embeddings",
+        "sentiment",
+        "pos_entity"
+      ],
+      "keyword": false
+    },
+    "tree_B": {
+      "families": [
+        "meta",
+        "text_top",
+        "lsa",
+        "embeddings",
+        "sentiment",
+        "pos_entity"
+      ],
+      "keyword": true
+    }
+  }
+}

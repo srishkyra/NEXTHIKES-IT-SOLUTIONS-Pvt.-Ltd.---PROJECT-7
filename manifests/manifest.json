@@ -1,0 +1,1004 @@
+{
+  "entries": {
+    ".dockerignore": {
+      "bytes": 408,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "5ef24c42e052abdf8d068193cccd149fd0c2da9d9dfbf599ffd63df283b5b6af",
+      "upstream": []
+    },
+    ".github/workflows/ci.yml": {
+      "bytes": 9275,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "19ef593b207ddfcae16687b9a1b142c7cb4b0161579e74378ca84ba476ae808e",
+      "upstream": []
+    },
+    "Dockerfile": {
+      "bytes": 2976,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "1200a9f3692d6d209876cac2f79d44764e4cc1257b85ad219731bb7165952ca8",
+      "upstream": []
+    },
+    "Makefile": {
+      "bytes": 4259,
+      "created_utc": "2026-12-13T07:57:21+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "source or tooling file, registered again after formatting and lint settings (12.7)",
+      "sha256": "10d5918670f62853fb5a0728f4fef22914f1955acb3230514b3b6e3e5900c2cf",
+      "upstream": []
+    },
+    "configs/cleaning_config.json": {
+      "bytes": 1535,
+      "created_utc": "2026-12-09T17:04:08+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.6",
+      "role": "cleaning configuration",
+      "sha256": "1b0181ebdc9fb91bce3819d9efd40aa853df9405a1af0a7cfb6eb1f7cc51b672",
+      "upstream": [
+        "092fdb9f44f95d6c6135a871d04b342d1e3bf773279e98a781840608b915c09c",
+        "952b42cee53bf8d0d19338dd842ce6897c553587dc40e097f1ce93cb0dc031c3"
+      ]
+    },
+    "configs/config_resolved.json": {
+      "bytes": 202,
+      "created_utc": "2026-12-12T16:59:15+00:00",
+      "git_commit": null,
+      "producer": "notebook section 2",
+      "role": "experiment config",
+      "sha256": "5398b1ff5c8f8739b9352d9ab070ecbe33d79b3bf8f3b44a42a27ad91374f37f",
+      "upstream": []
+    },
+    "configs/feature_config.json": {
+      "bytes": 2134,
+      "created_utc": "2026-12-12T17:17:10+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "feature configuration chosen in Section 8",
+      "sha256": "6fffd7f45a12869246809ffc5c7a4b2c1adbc12b1bf63205f6fe8540c457b1cd",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "configs/feature_matrix_hashes.json": {
+      "bytes": 914,
+      "created_utc": "2026-12-12T17:17:10+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "feature-matrix and builder hashes",
+      "sha256": "a6394aa86be41c73b4871ac8873c30c1e77c53adcd05f648aaa4b56820e2593a",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "configs/feature_names.json": {
+      "bytes": 262666,
+      "created_utc": "2026-12-12T17:17:10+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "ordered feature names of every view",
+      "sha256": "63d3f6b0d4249a951c81923480f02a881b0f4ee54bd46e20484aa375b22f152a",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "configs/handoff_7_to_8.json": {
+      "bytes": 5021,
+      "created_utc": "2026-12-09T17:12:05+00:00",
+      "git_commit": null,
+      "producer": "notebook section 7.10",
+      "role": "handoff from Section 7 to Section 8",
+      "sha256": "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8",
+      "upstream": [
+        "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+      ]
+    },
+    "configs/handoff_8_to_9.json": {
+      "bytes": 1679,
+      "created_utc": "2026-12-12T17:17:13+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "handoff from Section 8 to Section 9",
+      "sha256": "cf6dac7d44b90240c6b7a4c3db4bcd03ae32e658681e013a8ab0e2a042675404",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "configs/handoff_nb1_to_nb2.json": {
+      "bytes": 3584,
+      "created_utc": "2026-12-09T17:12:17+00:00",
+      "git_commit": null,
+      "producer": "notebook section 7.11",
+      "role": "index of everything notebook 2 reloads",
+      "sha256": "ca97c7b6351598031a7b32733eea238f4a16818a94fdf8a494d3f6daf007df02",
+      "upstream": [
+        "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+      ]
+    },
+    "configs/requirements.csv": {
+      "bytes": 3261,
+      "created_utc": "2026-12-13T07:49:05+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reproducibility and traceability tooling or evidence (12.6)",
+      "sha256": "9be159690f94a57265a4d9f3f8d87add144f2632e4a7809ecc6c9709d5856d2d",
+      "upstream": []
+    },
+    "configs/state_nb1.json": {
+      "bytes": 59475,
+      "created_utc": "2026-12-09T17:12:17+00:00",
+      "git_commit": null,
+      "producer": "notebook section 7.11",
+      "role": "in-memory state of notebook 1 (audit, open items, gate log, decisions)",
+      "sha256": "0455bb4327a8a9c33f8d1154fbdcaf2e3e8ae5a6b4915920bd4c6bcb05a8e2aa",
+      "upstream": [
+        "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+      ]
+    },
+    "configs/stream_ledger.json": {
+      "bytes": 3290,
+      "created_utc": "2026-12-09T17:12:05+00:00",
+      "git_commit": null,
+      "producer": "notebook section 7.10",
+      "role": "random-stream ledger",
+      "sha256": "cdd3f56cf9d3bf1f80a1ab3cf15d06681fbb5df76629b6589b1e7cb81eac0f8d",
+      "upstream": [
+        "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+      ]
+    },
+    "configs/tuned_hyperparameters.json": {
+      "bytes": 1410,
+      "created_utc": "2026-12-08T12:04:33+00:00",
+      "git_commit": null,
+      "producer": "notebook section 9.4",
+      "role": "best hyperparameters per model (view A)",
+      "sha256": "679d04b9015f0a15d3d5b9a598ef1d0be4618b50783ae78508905c51aba74fa1",
+      "upstream": [
+        "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+      ]
+    },
+    "constraints-model.txt": {
+      "bytes": 61,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "657692f04980b0b3cfbd5eac931221320b3a3f1a554c31fd4bc0876f34858d1e",
+      "upstream": []
+    },
+    "data/processed/label_map.json": {
+      "bytes": 168,
+      "created_utc": "2026-12-09T17:01:03+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.1",
+      "role": "label map",
+      "sha256": "a977a936fa9fb8b5010a867b20db58ce981cbfd8132cb7db1fd3cffecef2c036",
+      "upstream": [
+        "e78be9ec3d28fda5b03ad8a1096fdedf9b65f6be0b6759186c284869e9219f0a"
+      ]
+    },
+    "data/processed/meta_features.csv": {
+      "bytes": 646303,
+      "created_utc": "2026-12-09T17:01:04+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.2",
+      "role": "meta-features",
+      "sha256": "ae53e85dad12665e12d16d24b182cf4ad7c38eb17f4cb87ba90a9367d927e89c",
+      "upstream": [
+        "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b"
+      ]
+    },
+    "data/processed/oof_index.json": {
+      "bytes": 750,
+      "created_utc": "2026-12-08T12:32:13+00:00",
+      "git_commit": null,
+      "producer": "notebook section 9.3",
+      "role": "index for the out-of-fold array",
+      "sha256": "e4d86fef01609a7660f98db4505dd775366f4c93251c4fece59a13903fe04ed1",
+      "upstream": [
+        "b7e335134be9d591db4053014eaa8ac8bf760540579bb79aca17e3078f4e6dd0"
+      ]
+    },
+    "data/processed/oof_predictions.npy": {
+      "bytes": 3914048,
+      "created_utc": "2026-12-08T12:32:13+00:00",
+      "git_commit": null,
+      "producer": "notebook section 9.3",
+      "role": "out-of-fold probabilities, all runs",
+      "sha256": "b7e335134be9d591db4053014eaa8ac8bf760540579bb79aca17e3078f4e6dd0",
+      "upstream": [
+        "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+      ]
+    },
+    "data/processed/row_audit.csv": {
+      "bytes": 1547896,
+      "created_utc": "2026-12-09T17:01:02+00:00",
+      "git_commit": null,
+      "producer": "notebook section 3",
+      "role": "row-level audit annotations",
+      "sha256": "e78be9ec3d28fda5b03ad8a1096fdedf9b65f6be0b6759186c284869e9219f0a",
+      "upstream": [
+        "e194926d32a006da46eb835f3e4b1e6ad56f354e3c98d88c5a49ec92a25ae519"
+      ]
+    },
+    "data/processed/strange_tweets.csv": {
+      "bytes": 53434,
+      "created_utc": "2026-12-09T17:11:01+00:00",
+      "git_commit": null,
+      "producer": "notebook section 7.7",
+      "role": "tweets flagged by at least one outlier detector (training partition; ids, labels, scores and text)",
+      "sha256": "a10d05261d0c1cfe2cf59553c819b279b75bbca19992ecc7006584e1ff3dcaf1",
+      "upstream": [
+        "082237d3e4820419ae67a407e1c0caef3b02418ae0a91346b8b3d20ceeb88635"
+      ]
+    },
+    "data/processed/texts_clean.csv": {
+      "bytes": 2414481,
+      "created_utc": "2026-12-09T17:01:19+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.3",
+      "role": "cleaned text versions",
+      "sha256": "092fdb9f44f95d6c6135a871d04b342d1e3bf773279e98a781840608b915c09c",
+      "upstream": [
+        "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b"
+      ]
+    },
+    "data/processed/working.csv": {
+      "bytes": 1940760,
+      "created_utc": "2026-12-09T17:01:03+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.1",
+      "role": "working dataset",
+      "sha256": "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b",
+      "upstream": [
+        "e194926d32a006da46eb835f3e4b1e6ad56f354e3c98d88c5a49ec92a25ae519",
+        "e78be9ec3d28fda5b03ad8a1096fdedf9b65f6be0b6759186c284869e9219f0a"
+      ]
+    },
+    "data/raw/twitter_disaster.xlsx": {
+      "bytes": 614893,
+      "created_utc": "2026-11-18T12:03:42+00:00",
+      "git_commit": null,
+      "producer": "source file supplied with the project brief",
+      "role": "raw dataset",
+      "sha256": "e194926d32a006da46eb835f3e4b1e6ad56f354e3c98d88c5a49ec92a25ae519",
+      "upstream": []
+    },
+    "data/splits/cv_folds.csv": {
+      "bytes": 118651,
+      "created_utc": "2026-12-09T17:01:56+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.4",
+      "role": "cross-validation folds",
+      "sha256": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+      "upstream": [
+        "952b42cee53bf8d0d19338dd842ce6897c553587dc40e097f1ce93cb0dc031c3"
+      ]
+    },
+    "data/splits/split_manifest.json": {
+      "bytes": 985,
+      "created_utc": "2026-12-09T17:01:56+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.4",
+      "role": "split manifest",
+      "sha256": "082237d3e4820419ae67a407e1c0caef3b02418ae0a91346b8b3d20ceeb88635",
+      "upstream": [
+        "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814",
+        "952b42cee53bf8d0d19338dd842ce6897c553587dc40e097f1ce93cb0dc031c3"
+      ]
+    },
+    "data/splits/test_ids.csv": {
+      "bytes": 6771,
+      "created_utc": "2026-12-09T17:01:56+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.4",
+      "role": "sealed test ids",
+      "sha256": "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814",
+      "upstream": [
+        "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b"
+      ]
+    },
+    "data/splits/train_ids.csv": {
+      "bytes": 27094,
+      "created_utc": "2026-12-09T17:01:56+00:00",
+      "git_commit": null,
+      "producer": "notebook section 4.4",
+      "role": "training ids",
+      "sha256": "952b42cee53bf8d0d19338dd842ce6897c553587dc40e097f1ce93cb0dc031c3",
+      "upstream": [
+        "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b"
+      ]
+    },
+    "docker-compose.yml": {
+      "bytes": 926,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "6e6432ce487e371c9101a949e698f25eba2f62584022c130ec0753c8ce7c342d",
+      "upstream": []
+    },
+    "manifests/env.json": {
+      "bytes": 1151,
+      "created_utc": "2026-12-12T16:59:15+00:00",
+      "git_commit": null,
+      "producer": "notebook section 2",
+      "role": "environment record",
+      "sha256": "738eeaa6c606a6a83249d6ccfce3f027aa10568b42e47febb54d872083fe9c89",
+      "upstream": []
+    },
+    "models/artifacts/feature_builder_linear_A.joblib": {
+      "bytes": 2107047,
+      "created_utc": "2026-12-12T17:16:37+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "fitted FeatureBuilder, view linear_A",
+      "sha256": "15a973d0dab02e9bce424eb859cc122104cd47c2aef16d07d20d9aeaee5f9e60",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "models/artifacts/feature_builder_linear_B.joblib": {
+      "bytes": 2112818,
+      "created_utc": "2026-12-12T17:16:40+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "fitted FeatureBuilder, view linear_B",
+      "sha256": "b58ac14da2da2744aff1d11448523b01f1e55ef85f63921f32dab84a9fc941c5",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "models/artifacts/feature_builder_tree_A.joblib": {
+      "bytes": 16859005,
+      "created_utc": "2026-12-12T17:16:55+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "fitted FeatureBuilder, view tree_A",
+      "sha256": "ff128fdee72646e0dc1685026cc515178f09cb0d95898851ef1b10e7ec76b00b",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "models/artifacts/feature_builder_tree_B.joblib": {
+      "bytes": 16864313,
+      "created_utc": "2026-12-12T17:17:10+00:00",
+      "git_commit": null,
+      "producer": "notebook 2, section 8.9",
+      "role": "fitted FeatureBuilder, view tree_B",
+      "sha256": "49b1f007539addfda9a35367ecbaa2f0cb52940bc04a42564ecb86504903afdc",
+      "upstream": [
+        "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+      ]
+    },
+    "models/serving/metadata.json": {
+      "bytes": 4183,
+      "created_utc": "2026-12-13T07:14:21+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "serving model metadata",
+      "sha256": "c2690a2074b71f8492edad99e9550bf2ef80ac915ddeea7420c6fd70bacab33a",
+      "upstream": [
+        "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3"
+      ]
+    },
+    "models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib": {
+      "bytes": 2480276,
+      "created_utc": "2026-12-13T07:14:21+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "serving model (joblib)",
+      "sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+      "upstream": [
+        "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e",
+        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
+      ]
+    },
+    "reports/container_report.json": {
+      "bytes": 4973,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container verification report (12.7)",
+      "sha256": "466b0076d83f4633afdd263d4c7ad7a43a15c41e0a1630b94d81c4d09c91350b",
+      "upstream": [
+        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
+      ]
+    },
+    "reports/gate_log.json": {
+      "bytes": 4518,
+      "created_utc": "2026-12-13T07:49:05+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reproducibility and traceability tooling or evidence (12.6)",
+      "sha256": "d6ed7b0a31c9e39c6fb0a87d3a8d0e7bdd6223184233bb31767ac42ba620d7a2",
+      "upstream": [
+        "95ea9bc9ac243b254927dbb12df7c92f26ce55e033bc0bead5103423cd333a2f"
+      ]
+    },
+    "reports/model_card.md": {
+      "bytes": 2916,
+      "created_utc": "2026-12-12T19:33:06+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "derived from results.json",
+      "sha256": "36c9b70b54f68e2a3a69571f427e7bb6458be4ada3c7a3be6545f46c95068f5a",
+      "upstream": [
+        "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
+      ]
+    },
+    "reports/reload_reference.json": {
+      "bytes": 896717,
+      "created_utc": "2026-12-12T19:33:11+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reload reference set",
+      "sha256": "737d7d225704575f9ebe2aaf9baaa8915c94552c303c2fb27147193f40eac2d4",
+      "upstream": [
+        "8dd108145cdde7f4f5613c75bcd1704b9b8faf24299d732a84ee263ecfda98d1",
+        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
+      ]
+    },
+    "reports/reload_report.json": {
+      "bytes": 1462,
+      "created_utc": "2026-12-13T07:49:17+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reload verification report (12.6)",
+      "sha256": "43f8be384bfcbc60dd36edcc8f6fe59b4de99ef0eecd619125af1467afc1a2eb",
+      "upstream": [
+        "737d7d225704575f9ebe2aaf9baaa8915c94552c303c2fb27147193f40eac2d4",
+        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
+      ]
+    },
+    "reports/reload_report_http.json": {
+      "bytes": 571,
+      "created_utc": "2026-12-13T07:49:05+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reload verification report (12.6)",
+      "sha256": "9c98a789b44a93844023d289818a497fe29161c6f296b45072612c3281bde128",
+      "upstream": [
+        "737d7d225704575f9ebe2aaf9baaa8915c94552c303c2fb27147193f40eac2d4",
+        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
+      ]
+    },
+    "reports/results.csv": {
+      "bytes": 8994,
+      "created_utc": "2026-12-12T19:33:06+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "derived from results.json",
+      "sha256": "7c7d133d789a7b04b90f0d2e517e9c6124ed2e5964c5e24c5b0eb6f8d8fb7e2f",
+      "upstream": [
+        "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
+      ]
+    },
+    "reports/results.json": {
+      "bytes": 41991,
+      "created_utc": "2026-12-12T19:33:06+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "results",
+      "sha256": "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e",
+      "upstream": [
+        "8dd108145cdde7f4f5613c75bcd1704b9b8faf24299d732a84ee263ecfda98d1",
+        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+        "b130ca6f9bd2cf1afb1a45d000c96068feeb2eba19d18ff8feb3f6a5d7df5be2"
+      ]
+    },
+    "reports/results.md": {
+      "bytes": 7701,
+      "created_utc": "2026-12-12T19:33:06+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "derived from results.json",
+      "sha256": "fef861184258551e50ef432b37847f9cd4553a1114efa3c6e20103be92b8eada",
+      "upstream": [
+        "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
+      ]
+    },
+    "reports/tables/artifact_registry.json": {
+      "bytes": 60135,
+      "created_utc": "2026-12-09T17:12:05+00:00",
+      "git_commit": null,
+      "producer": "export_registries",
+      "role": "figure and table registry export",
+      "sha256": "9f2c8981cec4ee8794d7d477f8677bf74b1ad79874831a65a10d0fa85c3df6a7",
+      "upstream": []
+    },
+    "reports/tables/audit_summary.json": {
+      "bytes": 2479,
+      "created_utc": "2026-12-09T17:01:02+00:00",
+      "git_commit": null,
+      "producer": "notebook section 3",
+      "role": "audit summary",
+      "sha256": "e39989c3e8b0c37a63741cf3db47787d8632c0962f7e2ba58b4bc77365e38943",
+      "upstream": [
+        "e194926d32a006da46eb835f3e4b1e6ad56f354e3c98d88c5a49ec92a25ae519"
+      ]
+    },
+    "reports/tables/decision_log.csv": {
+      "bytes": 43424,
+      "created_utc": "2026-12-09T17:12:05+00:00",
+      "git_commit": null,
+      "producer": "export_registries",
+      "role": "decision log export",
+      "sha256": "e9fd6a988b1fb6f7363a3c31abcf9e9b8fc9f825383b3b44b974a11dd725d140",
+      "upstream": []
+    },
+    "reports/tables/snapshot_section5_decision_log.csv": {
+      "bytes": 23850,
+      "created_utc": "2026-12-09T17:04:43+00:00",
+      "git_commit": null,
+      "producer": "notebook section 5.7",
+      "role": "Section 5 snapshot of the decision log",
+      "sha256": "d9b0183828add95c924fc2cccfb6a65b746a02edd50023d02b5afd5a0df61fe5",
+      "upstream": []
+    },
+    "reports/tables/snapshot_section5_test_registry.csv": {
+      "bytes": 36372,
+      "created_utc": "2026-12-09T17:04:43+00:00",
+      "git_commit": null,
+      "producer": "notebook section 5.7",
+      "role": "Section 5 snapshot of the test registry",
+      "sha256": "fa765a8714d35e9c34d5f16602bb4bb3393d970fbe849cf7bb0262f01ef3e8fd",
+      "upstream": []
+    },
+    "reports/tables/snapshot_section6_decision_log.csv": {
+      "bytes": 32675,
+      "created_utc": "2026-12-09T17:05:39+00:00",
+      "git_commit": null,
+      "producer": "notebook section 6.8",
+      "role": "Section 6 snapshot of the decision log",
+      "sha256": "90e98eec8ce3bd331a47c4e49809edd1132e3aaffdabb2a199d3de036b59c083",
+      "upstream": []
+    },
+    "reports/tables/snapshot_section6_test_registry.csv": {
+      "bytes": 738194,
+      "created_utc": "2026-12-09T17:05:39+00:00",
+      "git_commit": null,
+      "producer": "notebook section 6.8",
+      "role": "Section 6 snapshot of the test registry",
+      "sha256": "1eb41eded31870a78da33a628323015c61f4b42fa98ed154e498320a8a06d3ee",
+      "upstream": []
+    },
+    "reports/tables/test_registry.csv": {
+      "bytes": 814565,
+      "created_utc": "2026-12-09T17:12:05+00:00",
+      "git_commit": null,
+      "producer": "export_registries",
+      "role": "test registry export",
+      "sha256": "24fa023dde085ead0e11c559aa328b989b8bc39423051dccb3956ee6c0a07e2f",
+      "upstream": []
+    },
+    "reports/tests/coverage.xml": {
+      "bytes": 42790,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "c3a0d2321a7bcf5e9960a06661c96addd90aeb4a55c80f9a09632ecdd47ad4a7",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/defect_register.csv": {
+      "bytes": 1997,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "258784cb3a2c78af56de1bf162c952655ffbbf551bb347be4c15e6300e1f49ea",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/junit_127.xml": {
+      "bytes": 11983,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "e98c0efe0dc454ff4b091fe89d6edb1c25090765f651c9f156d585b4004a40f0",
+      "upstream": []
+    },
+    "reports/tests/junit_perf.xml": {
+      "bytes": 3079,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "a391deac1af13c4a20ba5be3aaeb984bb332531948b3d81f1c3851be7cc81090",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/junit_run1.xml": {
+      "bytes": 85485,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "dce31bb2fa633e6eac4f892e64c94e366ad793547bbdfbfb0085896a4606c405",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/junit_run2.xml": {
+      "bytes": 85485,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "dd93c70f36e68947b2c06c270cf20df5e10984702ab99b8370c72a5844308c78",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/junit_run3.xml": {
+      "bytes": 85485,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "95ea9bc9ac243b254927dbb12df7c92f26ce55e033bc0bead5103423cd333a2f",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/mutation.json": {
+      "bytes": 3357,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "98fd532106d00281216f0709a4eca423ba24943e17ce2d75a8f0b9852a04cb48",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/tests/run1/report.html": {
+      "bytes": 58317,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "343784c2c57619c4ce98f7dcd54b720734dffe5628506b0cf887ddeff3155b01",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "reports/traceability.csv": {
+      "bytes": 5177,
+      "created_utc": "2026-12-13T07:49:05+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reproducibility and traceability tooling or evidence (12.6)",
+      "sha256": "634963ce66398a5aa0230c5c72508952fb410f2b43d7c61fa8ef66445486e16b",
+      "upstream": [
+        "95ea9bc9ac243b254927dbb12df7c92f26ce55e033bc0bead5103423cd333a2f"
+      ]
+    },
+    "reports/traceability.json": {
+      "bytes": 48601,
+      "created_utc": "2026-12-13T07:49:05+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "reproducibility and traceability tooling or evidence (12.6)",
+      "sha256": "708f71f8d3354fb5e9caaff51413118272fe7be147d0dfc4ea2795b07c165b55",
+      "upstream": [
+        "95ea9bc9ac243b254927dbb12df7c92f26ce55e033bc0bead5103423cd333a2f"
+      ]
+    },
+    "reports/ui/about_desktop.png": {
+      "bytes": 235696,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "249b47bb3a9e5b2d70506854471ae531e3289f99ff46b1d2767056a93e172bdd",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "reports/ui/batch_desktop.png": {
+      "bytes": 87882,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "c911d7e96d17ba5891eef84fe60254bfb35d260762853c5be1cefe2587820625",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "reports/ui/single_calm_desktop.png": {
+      "bytes": 165413,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "4ccc306515ee2e405c7c8d5cb68ec617de5c2fdc90185ae554e7024637c3ad8e",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "reports/ui/single_disaster_desktop.png": {
+      "bytes": 165752,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "1349e1514ff109383d5bdb3d94e9662f71d8ed466b4d1b230522538230afcacc",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "reports/ui/single_metaphor_desktop.png": {
+      "bytes": 171314,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "1ffda360d8c782b493f952a378b57381b2976ea73e8a780fff49f9929ad451cd",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "reports/ui/single_metaphor_phone.png": {
+      "bytes": 171692,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "aae1298003e6ac9b7d31012bc75391ee9fa1bc90220e7c926edf2aeb21c5a3a8",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "reports/ui/ui_check.json": {
+      "bytes": 3353,
+      "created_utc": "2026-12-13T07:15:18+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "UI evidence (screenshot or check record)",
+      "sha256": "977c497752f97b88006654baf82251904e91bf5c64eb6c40dadc37b797f150c1",
+      "upstream": [
+        "64a5231f09c20b56b418a03b6dd740f7b3087337d9ed1dfe7870abf1aa26b061",
+        "8a44001c35d49dd68afe73735aa8c77a3fcb5f85fd847f15bddb269c35bedd54",
+        "ecda617669c6a1c56e3e44ad595dd4b0e143d68edf8adabd1871468d29ef27a4"
+      ]
+    },
+    "requirements-ci.in": {
+      "bytes": 243,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "e4fcc7354200ea8dbd50a28781974d2a5d5a25afd47ccaad2bb98e43cba172c0",
+      "upstream": []
+    },
+    "requirements-ci.lock": {
+      "bytes": 127343,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "5062de8f932ef749ef945c3dd0688d061fbee63182b0437f56cab406234666ec",
+      "upstream": []
+    },
+    "requirements.lock": {
+      "bytes": 30269,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "b17ce9c79ae9d0998728f50e92650a98fe85ec3cfab0b30e727b0b6520a9a322",
+      "upstream": []
+    },
+    "scripts/container_verify.py": {
+      "bytes": 24287,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "efb3aa5c4f488715f47ff7ce3d80e8ccf66e55820e19afabc1f0146b9689e1ca",
+      "upstream": []
+    },
+    "scripts/healthcheck.py": {
+      "bytes": 733,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "16136b1d2da134c23b82ad75309dd67bacbd23e759b687c3fe7df98d21ab78b7",
+      "upstream": []
+    },
+    "scripts/pin_base_image.py": {
+      "bytes": 2329,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "6d2d05518e36b91074f2bc6f07242df2f9266f50768cd1c86ec269df4c6d5726",
+      "upstream": []
+    },
+    "scripts/reload_check.py": {
+      "bytes": 18199,
+      "created_utc": "2026-12-13T07:57:21+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "source or tooling file, registered again after formatting and lint settings (12.7)",
+      "sha256": "e6c873147193a32758c474391392787c1ddc2116ed3caca29675db3059276f7b",
+      "upstream": []
+    },
+    "scripts/reproduce.py": {
+      "bytes": 13647,
+      "created_utc": "2026-12-13T07:57:21+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "source or tooling file, registered again after formatting and lint settings (12.7)",
+      "sha256": "1bd94a38350bd9ca50320bd263b8903eb2b717b051d24829c2035cdf64defdff",
+      "upstream": []
+    },
+    "scripts/traceability.py": {
+      "bytes": 5684,
+      "created_utc": "2026-12-13T07:57:21+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "source or tooling file, registered again after formatting and lint settings (12.7)",
+      "sha256": "7b305f6eaf320f512ce1901882a9d6b776140f122fec785c4b66248df4b1edac",
+      "upstream": []
+    },
+    "scripts/verify_model.py": {
+      "bytes": 2580,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "2fcfd2f9744bfcd8a61e26775d183f73b6e4038ef74c5e3a67e961475c281eeb",
+      "upstream": []
+    },
+    "tests/data/golden.json": {
+      "bytes": 22936,
+      "created_utc": "2026-12-13T07:38:24+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "test evidence (12.5)",
+      "sha256": "c2294d529dd55d8253bb5aec44054fb0317b6f83f893ab3910ab02592c7e2967",
+      "upstream": [
+        "0424d61f3276749e7f0fa20f551dba8a9c4669016ec1c7988d91baca4671d93f",
+        "04e67078d1a169212c7db2408113c272142f505620d0d6692eda631df50e0f32",
+        "0f939b4990ddc9eb7880b1140a05c2170413d0167d611d3ad4f86b54d08a689e",
+        "157294f86507c4d556c2db34dfe2b983d57468d88c669731dfe91c0de4f18605",
+        "16e8d64ee52655d0bbea59b49df659a8cf3ed2c7170c2832b77ee86d924607ee",
+        "1df69b9435072f1e3d81cbd159b4f0fe58615200b54efd8c27bff88034ad4742",
+        "53bf8a14b3099653f60e605c6085c05286263cfb201d69a507aec0e3702b5c51",
+        "56386d0dc5aac469fe8f5e08d069528c82a01d0de17e54008b1fd20257c6d786",
+        "7dc84f4a7fc2eccebacdd74b398fdaccfb9a8c4bce137587f08ce1c8e7021090",
+        "b234cce85b81650591edd0a4c0a55145a5fe2b16babcb8913c9ed46fe68ea0e3",
+        "e27a3378026db973ac85f5b8019b76258a64448ddd019a13ec628e4e8c33b126",
+        "f7011431e6930bcb90a9c346f2f0d29464bc29431e187c8ff07a59ba61a783a3"
+      ]
+    },
+    "tests/test_docker_recipe.py": {
+      "bytes": 12390,
+      "created_utc": "2026-12-13T08:34:59+00:00",
+      "git_commit": null,
+      "producer": "notebook",
+      "role": "container, lock and CI recipe (12.7)",
+      "sha256": "08821722cb8d20d5a32f9d764d6d28e256055fbbc72c7085ffdc248d5f5fbab7",
+      "upstream": []
+    }
+  },
+  "version": 1
+}

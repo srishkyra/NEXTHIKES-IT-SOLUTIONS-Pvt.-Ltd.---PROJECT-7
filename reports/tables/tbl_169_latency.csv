@@ -1,0 +1,7 @@
+measure,value
+median ms per tweet,11.010728999281127
+p95 ms per tweet,11.212622899620328
+p99 ms per tweet,11.324751250267582
+mean ms per tweet,11.020439910025743
+feature step share of time,0.8807264057727041
+"batch throughput (tweets per second, batches of 400)",5565.32060618201

@@ -1,0 +1,20 @@
+variable,type,strength,measure,p_adj,size
+keyword_family,categorical,0.4625028287493429,Cramer's V (bias-corrected),3.493700494956645e-185,medium
+dominant_topic,categorical,0.33003319079430804,Cramer's V (bias-corrected),5.362169290856833e-119,medium
+has_url,categorical,0.23548910253056013,Cramer's V (bias-corrected),7.60524304762304e-67,small
+avg_word_len,numeric,0.20128087499593958,adjusted eta,1.7777981940043625e-71,small
+n_chars,numeric,0.19048375297342907,adjusted eta,9.28369497753179e-40,small
+n_digits,numeric,0.13456666380169163,adjusted eta,3.3443146839805344e-28,small
+is_truncated,categorical,0.12268157295433703,Cramer's V (bias-corrected),3.7168167899761214e-19,small
+has_mention,categorical,0.09871895711593448,Cramer's V (bias-corrected),5.367234465264905e-13,negligible
+n_questions,numeric,0.09194209749878465,adjusted eta,5.274423974932487e-16,negligible
+has_hashtag,categorical,0.09024409053639594,Cramer's V (bias-corrected),3.724859131773015e-11,negligible
+n_exclamations,numeric,0.07619970161584717,adjusted eta,5.367234465264905e-13,negligible
+has_qmark_run,categorical,0.07199596598414165,Cramer's V (bias-corrected),1.4547254634534885e-07,negligible
+has_encoding_artefact,categorical,0.062142497769712673,Cramer's V (bias-corrected),4.730690676348909e-06,negligible
+keyword_in_text,categorical,0.05360224824894218,Cramer's V (bias-corrected),7.270549955425665e-05,negligible
+is_retweet,categorical,0.013835484636330938,Cramer's V (bias-corrected),0.25438437869740904,negligible
+lexical_diversity,numeric,0.0,adjusted eta,0.9354921402181388,negligible
+has_html_entity,categorical,0.0,Cramer's V (bias-corrected),0.4829420654265756,negligible
+strange_tweet,categorical,0.0,Cramer's V (bias-corrected),0.9453997191097226,negligible
+upper_ratio,numeric,0.0,adjusted eta,2.8075534841252404e-08,negligible

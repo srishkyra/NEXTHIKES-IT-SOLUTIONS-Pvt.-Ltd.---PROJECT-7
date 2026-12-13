@@ -1,0 +1,8 @@
+section,test,passed,detail
+10.7,training seed 2 on split 1 again reproduces the stored probabilities (to the tolerance of 10.1),True,largest difference 0.0e+00
+10.7,"a new seed gives a new set of inner validation rows (all three differ), and the three seeds are distinct",True,
+10.7,"three seeds were run in each of the five repeat-0 splits (15 finite rows), and the seed-1 rows are the first five splits of the 15-split run",True,
+10.7,"the pooled SD across seeds reproduces from the raw table, and the between-split SD is computed from the split means",True,
+10.7,"the tolerances equal the rule written out by hand (rounded up to 0.005 per split and to 0.001 on the 15-split mean), and the file reads back with its hash",True,
+10.7,"the best configuration is the one with the highest mean PR-AUC of the four runs, and the three-seed average is a valid probability whose PR-AUC reproduces",True,
+10.7,"Kendall's W is between 0 and 1, both tests have adjusted p-values and effect sizes, and the test set is unopened",True,

@@ -1,0 +1,41 @@
+version,order,step,what it does,used_for
+raw,1,fix_encoding,"Repair mis-decoded punctuation, decode HTML entities (3.7)",Reference and error analysis
+raw,2,strip,Strip leading and trailing spaces,Reference and error analysis
+light,1,fix_encoding,"Repair mis-decoded punctuation, decode HTML entities (3.7)","Transformers (BERTweet, DistilBERT)"
+light,2,url_to_httpurl,Links become HTTPURL (transformer convention),"Transformers (BERTweet, DistilBERT)"
+light,3,mention_to_user,@mentions become @USER,"Transformers (BERTweet, DistilBERT)"
+light,4,demojize,Emoji become words (none in this data; kept for the web app),"Transformers (BERTweet, DistilBERT)"
+light,5,whitespace,Collapse whitespace,"Transformers (BERTweet, DistilBERT)"
+classical,1,fix_encoding,"Repair mis-decoded punctuation, decode HTML entities (3.7)",TF-IDF and bag-of-words models
+classical,2,typography,Curly quotes and dashes become ASCII,TF-IDF and bag-of-words models
+classical,3,url_remove,Links removed (counted in the meta-features),TF-IDF and bag-of-words models
+classical,4,mention_remove,@mentions removed (counted in the meta-features),TF-IDF and bag-of-words models
+classical,5,rt_remove,Leading RT removed (flag is a meta-feature),TF-IDF and bag-of-words models
+classical,6,demojize,Emoji become words (none in this data; kept for the web app),TF-IDF and bag-of-words models
+classical,7,hashtags_to_words,#PrayForParis becomes 'Pray For Paris' (all-lowercase hashtags cannot be split),TF-IDF and bag-of-words models
+classical,8,underscores_to_space,'_' becomes a space (it blocks the word rules),TF-IDF and bag-of-words models
+classical,9,expand_contractions,"can't becomes cannot, don't becomes do not, 's dropped",TF-IDF and bag-of-words models
+classical,10,normalise_slang,"Curated slang and typo-contractions (pls, u, dont, im)",TF-IDF and bag-of-words models
+classical,11,reduce_elongation,soooo becomes soo (counted in the meta-features),TF-IDF and bag-of-words models
+classical,12,numbers_to_tokens,"13,000 becomes num5; 911 kept",TF-IDF and bag-of-words models
+classical,13,remove_punctuation,"Everything except letters, digits and spaces removed",TF-IDF and bag-of-words models
+classical,14,remaining_numbers,"Digits freed by punctuation removal (IP addresses, dates) become num<digits>",TF-IDF and bag-of-words models
+classical,15,whitespace,Collapse whitespace,TF-IDF and bag-of-words models
+classical,16,lemmatise,Lemmas (part-of-speech aware with spaCy),TF-IDF and bag-of-words models
+classical,17,lowercase,Lower-case,TF-IDF and bag-of-words models
+classical,18,remove_stopwords,Stop words and single characters removed; negations and disaster words kept,TF-IDF and bag-of-words models
+classical,19,final_whitespace,Collapse whitespace,TF-IDF and bag-of-words models
+embed,1,fix_encoding,"Repair mis-decoded punctuation, decode HTML entities (3.7)","GloVe, Word2Vec and neural models"
+embed,2,typography,Curly quotes and dashes become ASCII,"GloVe, Word2Vec and neural models"
+embed,3,to_url_token,<url>,"GloVe, Word2Vec and neural models"
+embed,4,split_slash,Separate '/',"GloVe, Word2Vec and neural models"
+embed,5,to_user_token,<user>,"GloVe, Word2Vec and neural models"
+embed,6,faces_and_hearts,<smile> <lolface> <sadface> <neutralface> <heart>,"GloVe, Word2Vec and neural models"
+embed,7,hashtags_to_tokens,#Fire becomes '<hashtag> fire',"GloVe, Word2Vec and neural models"
+embed,8,numbers_to_number_token,<number>,"GloVe, Word2Vec and neural models"
+embed,9,mark_repeated_punctuation,!!! becomes '! <repeat>',"GloVe, Word2Vec and neural models"
+embed,10,mark_elongation,soooo becomes 'so <elong>',"GloVe, Word2Vec and neural models"
+embed,11,mark_allcaps,NEPAL becomes 'nepal <allcaps>',"GloVe, Word2Vec and neural models"
+embed,12,lowercase,Lower-case,"GloVe, Word2Vec and neural models"
+embed,13,separate_punctuation,Punctuation becomes its own token,"GloVe, Word2Vec and neural models"
+embed,14,whitespace,Collapse whitespace,"GloVe, Word2Vec and neural models"

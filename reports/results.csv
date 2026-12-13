@@ -1,0 +1,88 @@
+block,item,value,ci95_low,ci95_high,limit,status
+test_metrics,Brier,0.1468428206733081,0.1353994373802214,0.1584626894606142,,
+test_metrics,Cohen kappa,0.5420388487168581,0.4904813065718261,0.5947136932617811,,
+test_metrics,ECE (10 bins),0.04080208464112119,0.029110676773299506,0.06529722605543531,,
+test_metrics,F1,0.7347294938917975,0.7030278402934067,0.7677810335061653,,
+test_metrics,F2,0.7512491077801571,0.7199812783357636,0.784520823232776,,
+test_metrics,MCC,0.5431270655451547,0.492588196631607,0.5955350793912191,,
+test_metrics,PR-AUC,0.8365004287219556,0.8103189227645602,0.8644576308916814,,
+test_metrics,ROC-AUC,0.8534312670397475,0.8324151737650373,0.8747450287084431,,
+test_metrics,accuracy,0.7764705882352941,0.7496337514417081,0.8020857954545455,,
+test_metrics,accuracy on automatic labels,0.8958333333333334,0.8713786748730951,0.9199372056514914,,
+test_metrics,coverage of automatic labels,0.4588235294117647,0.4295200526146971,0.4885129578878841,,
+test_metrics,false-positive rate,0.21410891089108908,0.1776619925514572,0.25498575262189677,,
+test_metrics,log-loss,0.45658954927765244,0.424981185731296,0.48709135740839565,,
+test_metrics,precision,0.7087542087542088,0.6614348817326874,0.7552133163477538,,
+test_metrics,recall,0.7626811594202898,0.7271024844720496,0.7996542553191488,,
+test_metrics,specificity,0.7858910891089109,0.7450142473781032,0.8223380074485428,,
+baselines,final model: F1,0.7347294938917975,,,,
+baselines,final model: PR-AUC,0.8365004287219556,,,,
+baselines,Dummy most_frequent: F1,0.0,,,,
+baselines,Dummy most_frequent: PR-AUC,0.40588235294117647,,,,
+baselines,Dummy stratified: F1,0.39783978397839787,,,,
+baselines,Dummy stratified: PR-AUC,0.4016651301572196,,,,
+baselines,Keyword lookup: F1,0.6756352765321375,,,,
+baselines,Keyword lookup: PR-AUC,0.6969703169166552,,,,
+baselines,Meta-features LR: F1,0.6280729579698651,,,,
+baselines,Meta-features LR: PR-AUC,0.5806340391302729,,,,
+baselines,SGD-log tuned [A]: F1,0.7373107747105967,,,,
+baselines,SGD-log tuned [A]: PR-AUC,0.8395622154054334,,,,
+baselines,MultinomialNB tuned [B]: F1,0.726962457337884,,,,
+baselines,MultinomialNB tuned [B]: PR-AUC,0.8330891369892937,,,,
+generalisation,PR-AUC: training minus cross-validation (AC-08),0.07416065207652855,0.06784259053233078,0.08004771055996603,0.1,met
+generalisation,PR-AUC: cross-validation minus test (AC-08),0.0019107540047121896,-0.029127778867388203,0.032670046328734124,0.04,met
+generalisation,F1: cross-validation minus test (AC-08),0.007520701284815301,-0.030648835315352414,0.04387533117603621,0.04,met
+robustness,F1 drop: URLs removed,-0.003814980501733456,-0.014221493497121106,0.006777298993426406,0.02,met
+robustness,F1 drop: hashtags removed,0.002384245417516806,-0.003546099290780094,0.008453674198287863,0.02,met
+robustness,F1 drop: mentions removed,-0.0011031129085511404,-0.0066625407310495375,0.0038770332767613753,0.02,met
+robustness,F1 drop: 10% of words with a typo,0.005070701240878828,-0.0032632564524205042,0.014174013775959957,0.02,met
+robustness,F1 drop: keyword removed (test time only),0.05106566008632074,0.027387624239104506,0.07551109250726952,0.07,met
+robustness,F1 drop: 5% of words with a typo,-0.0011031129085511404,-0.00716114579100296,0.0052830503555467935,,not in AC-09
+robustness,F1 drop: 20% of words with a typo,-0.005553191620569997,-0.018570904656383662,0.007366758638713925,,not in AC-09
+robustness,F1 drop: all lower case,0.0,0.0,0.0,,not in AC-09
+robustness,F1 drop: ALL UPPER CASE,0.0,0.0,0.0,,not in AC-09
+robustness,"F1 drop: URLs, hashtags and mentions all removed",-0.0025893466879126636,-0.015135106955308725,0.009831631551455193,,not in AC-09
+robustness,F1 drop: a smiling emoji appended,0.0,0.0,0.0,,not in AC-09
+robustness,F1 drop: a fire emoji appended,0.0,0.0,0.0,,not in AC-09
+robustness,"F1 drop: slang spellings (u, ur, cuz, gonna, ...)",0.0049532460432606396,-0.0028680831616277936,0.012695184876168048,,not in AC-09
+robustness,F1 drop: truncated to the first 70% of the words,-0.007500853457379719,-0.02608416523243144,0.010694144565112303,,not in AC-09
+robustness,F1 drop: truncated to the first 50% of the words,0.04879500448910001,0.022509522678120574,0.07608091367295915,,not in AC-09
+robustness,CheckList: a real event is reported,1.0,0.9630065012310038,1.0000000000000002,,100 of 100
+robustness,CheckList: figurative use of a disaster word,0.87,0.7901964848675458,0.922428326043397,,87 of 100
+robustness,"CheckList: hypothetical, documentary or drill",0.23,0.15843265832598313,0.3215438310092749,,23 of 100
+robustness,CheckList: negated event ('no ... reported'),0.08,0.04109346127318457,0.1499810776927723,,8 of 100
+robustness,CheckList: changing the city name,1.0,0.9630065012310038,1.0000000000000002,,100 of 100
+robustness,CheckList: appending a URL,1.0,0.9630065012310038,1.0000000000000002,,100 of 100
+robustness,CheckList: adding 'people dead',0.73,0.6356788315330401,0.8073041590332216,,73 of 100
+robustness,CheckList: adding 'lol',1.0,0.9630065012310038,1.0000000000000002,,100 of 100
+performance,"median latency, one tweet per call (ms)",6.9816875,6.9370626875,7.022542,,
+performance,"p90 latency, one tweet per call (ms)",8.7755206,8.555516700000002,9.018104245,,
+performance,"p95 latency, one tweet per call (ms)",10.385548249999998,9.705673199999994,11.39894359374999,,
+performance,"p99 latency, one tweet per call (ms)",24.051667060000078,16.064042,32.470378000000274,,
+performance,maximum latency (ms),154.554625,,,,
+performance,"first call after loading (ms, median of 7 loads)",7.403999999951338,7.013916998403147,9.382249998452608,,
+performance,"throughput, batch size 1.0 (tweets/s)",149.39994704817389,143.71544511451634,151.65266417347124,,
+performance,"throughput, batch size 32.0 (tweets/s)",3406.139216799332,3340.558929540618,3428.7579962313816,,
+performance,"throughput, batch size 256.0 (tweets/s)",8576.049891259432,8472.466707181557,8719.70244014073,,
+acceptance,AC-01 Data integrity,"42 manifest files checked, 0 problems; data hash equals the frozen hash",,,exact match,met
+acceptance,AC-02 Data integrity (duplicates and label conflicts),0 normalised texts in both train and test; 0 normalised texts with conflicting labels; 6796 kept rows all assigned to a split,,,0 and 0,met
+acceptance,AC-03 Leakage,"0 violations: test ids in training, split groups shared, test-set openings other than one, test-id hash mismatch",,,0 violations,met
+acceptance,AC-04 Reproducibility (fresh run),not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-05 Reproducibility (same seed),not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-06 Modelling (beats the baselines),largest FDR-adjusted McNemar p against the four baselines 3.0e-11,,,p below 0.05 after FDR,met
+acceptance,AC-07 Performance,F1 0.7347 (limit 0.71); precision 0.7088 (limit 0.69); recall 0.7627 (limit 0.71); coverage of automatic labels 0.4588 (limit 0.41); accuracy on automatic labels 0.8958 (limit 0.87),,,limits locked at Gate 9,met
+acceptance,AC-08 Generalisation,PR-AUC: training minus cross-validation 0.0742 (limit 0.1); PR-AUC: cross-validation minus test 0.0019 (limit 0.04); F1: cross-validation minus test 0.0075 (limit 0.04),,,limits locked at Gate 9,met
+acceptance,AC-09 Robustness,largest F1 drop under the four perturbations 0.0051 (limit 0.02); keyword removed 0.0511 (limit 0.07); unseen-keyword F1 0.6997 (limit 0.67),,,limits locked at Gate 9,met
+acceptance,AC-10 Scalability,p95 10.39 ms; throughput 149 tweets/s or more,,,p95 at most 50 ms; at least 100 tweets/s,met
+acceptance,AC-11 Testing,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-12 Serialisation,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-13 Deployment,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-14 Security,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-15 Documentation,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-16 Consistency,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-17 Traceability,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-18 Report and deck,no report or deck is produced,,,not applicable,withdrawn
+acceptance,AC-19 Repository,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-20 Results file,"results.json passed the schema, arithmetic and size checks before it was written",,,valid,met
+acceptance,AC-21 Live deployment,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
+acceptance,AC-22 Submission,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)

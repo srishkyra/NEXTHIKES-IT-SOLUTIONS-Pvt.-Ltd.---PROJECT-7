@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,f1_at_0.5,brier,pr_auc_sd,splits
+"linear set, standardised only",0.7119,0.6097,0.5528,0.21,0.0215,15
+"linear set, log1p + standardised",0.7138,0.616,0.5559,0.2091,0.0189,15
+"linear set, log1p + squares (Section 7 choice)",0.7199,0.6346,0.5746,0.207,0.0182,15
+"tree set, boosting on raw values",0.7275,0.6426,0.5801,0.2044,0.0198,15

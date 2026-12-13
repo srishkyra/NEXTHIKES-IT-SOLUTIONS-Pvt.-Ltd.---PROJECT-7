@@ -1,0 +1,39 @@
+{
+  "classical": {
+    "skip": [
+      "remove_stopwords",
+      "lemmatise"
+    ],
+    "stem": false,
+    "variant": "classical, minimal (no stop-word removal, no lemmatisation)",
+    "version": "classical"
+  },
+  "f1_by_variant": {
+    "classical (full)": 0.7289,
+    "classical, keep stop words": 0.7307,
+    "classical, minimal (no stop-word removal, no lemmatisation)": 0.7308,
+    "classical, no lemmatisation": 0.7281,
+    "classical, stemming instead": 0.7316,
+    "light": 0.7249,
+    "raw": 0.7271
+  },
+  "lemmatiser": "spacy",
+  "open_items": [
+    {
+      "description": "5.06% of classical tweets have fewer than 3 tokens (limit 4.0%); stop-word removal removed 41% of all tokens",
+      "id": "O-4.3-short-tweets",
+      "resolution": "Stop-word removal does not earn its place: keeping the stop words changes F1 by +0.0018 (corrected SE 0.0083, p = 0.83). The default classical version is 'classical, minimal (no stop-word removal, no lemmatisation)', where 1.23% of tweets have under 3 tokens, inside the 4.0% limit.",
+      "resolve_in": "4.6 (compare the full classical version with a version that keeps stop words, on training data only)",
+      "status": "CLOSED"
+    }
+  ],
+  "primary": {
+    "skip": [],
+    "stem": false,
+    "variant": "raw",
+    "version": "raw"
+  },
+  "selection_rule": "fewest cleaning steps within one corrected standard error of the best cross-validated F1 (TF-IDF + logistic regression, 5 x 3 grouped folds, training set only)",
+  "slang_additions": [],
+  "spacy_model_version": "3.8.0"
+}

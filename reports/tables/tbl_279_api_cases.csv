@@ -1,0 +1,42 @@
+case,status,expected,error code,expected code,error shape,no stack trace,as designed
+GET /,200,200,,,,True,True
+GET /health,200,200,,,,True,True
+GET /version,200,200,,,,True,True
+POST /predict,200,200,,,,True,True
+POST /predict with a keyword,200,200,,,,True,True
+"POST /predict, emoji only (accepted, sent to a person)",200,200,,,,True,True
+POST /predict_batch,200,200,,,,True,True
+malformed JSON,400,400,malformed_json,malformed_json,True,True,True
+empty body,400,400,malformed_json,malformed_json,True,True,True
+unknown route,404,404,not_found,not_found,True,True,True
+unknown route with a canary path,404,404,not_found,not_found,True,True,True
+GET on /predict,405,405,method_not_allowed,method_not_allowed,True,True,True
+POST on /health,405,405,method_not_allowed,method_not_allowed,True,True,True
+DELETE on /,405,405,method_not_allowed,method_not_allowed,True,True,True
+JSON body over the limit,413,413,payload_too_large,payload_too_large,True,True,True
+upload over the limit,413,413,payload_too_large,payload_too_large,True,True,True
+upload just over the file limit,413,413,file_too_large,file_too_large,True,True,True
+text/plain to /predict,415,415,unsupported_media_type,unsupported_media_type,True,True,True
+form post to /predict,415,415,unsupported_media_type,unsupported_media_type,True,True,True
+JSON post to /predict_batch,415,415,unsupported_media_type,unsupported_media_type,True,True,True
+upload that is not .csv,415,415,unsupported_file_type,unsupported_file_type,True,True,True
+upload with a wrong MIME type,415,415,unsupported_file_type,unsupported_file_type,True,True,True
+text is null,422,422,missing_text,missing_text,True,True,True
+text is missing,422,422,missing_text,missing_text,True,True,True
+text is a number,422,422,not_a_string,not_a_string,True,True,True
+text is empty,422,422,empty_text,empty_text,True,True,True
+text is blank,422,422,blank_text,blank_text,True,True,True
+keyword is a number,422,422,invalid_keyword,invalid_keyword,True,True,True
+keyword is too long,422,422,invalid_keyword,invalid_keyword,True,True,True
+"one text, two keywords",422,422,keyword_length,keyword_length,True,True,True
+unknown field,422,422,unknown_field,unknown_field,True,True,True
+JSON body is a list,422,422,invalid_body,invalid_body,True,True,True
+no file in the upload,422,422,missing_file,missing_file,True,True,True
+empty file,422,422,empty_file,empty_file,True,True,True
+no text column,422,422,missing_column,missing_column,True,True,True
+header only,422,422,no_rows,no_rows,True,True,True
+too many rows,422,422,too_many_rows,too_many_rows,True,True,True
+not UTF-8,422,422,encoding_error,encoding_error,True,True,True
+UTF-16 file,422,422,encoding_error,encoding_error,True,True,True
+binary file,422,422,binary_content,binary_content,True,True,True
+duplicate column names,422,422,duplicate_columns,duplicate_columns,True,True,True

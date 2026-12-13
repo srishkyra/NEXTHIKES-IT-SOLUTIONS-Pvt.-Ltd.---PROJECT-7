@@ -1,0 +1,5 @@
+variable,cramers_v_corrected,theil_u,share_of_tweets_covered
+Keyword (6.3),0.505,0.2173,1.0
+Keyword family (6.3),0.4638,0.1775,1.0
+"Location region, all categories",0.0938,0.0064,1.0
+"Location region, identified places only",0.1055,0.0081,0.3907

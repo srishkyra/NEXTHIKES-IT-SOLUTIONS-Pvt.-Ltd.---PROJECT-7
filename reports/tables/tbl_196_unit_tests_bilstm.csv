@@ -1,0 +1,7 @@
+section,test,passed,detail
+10.5,training split 1 again with the same seed reproduces the stored BiLSTM probabilities (to the tolerance of 10.1) and the same best epoch,True,largest difference 0.0e+00
+10.5,the BiLSTM and the TextCNN used the same split seeds and the same inner validation rows in all 15 splits (so their differences are paired),True,
+10.5,"early stopping restored the best epoch in every split of the BiLSTM run, and every split stopped before the epoch limit",True,
+10.5,"every training row has a BiLSTM probability in every repeat, strictly between 0 and 1, and the PR-AUC of every split reproduces from them",True,
+10.5,"the run is registered with 15 splits and the protocol hash, in the registry, the run log and the runs file",True,
+10.5,"the rank-correlation table is symmetric with ones on the diagonal, and the shared-error table is symmetric with values between 0 and 1",True,

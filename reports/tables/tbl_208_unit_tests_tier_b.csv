@@ -1,0 +1,13 @@
+section,test,passed,detail
+10.6,"word2vec of split 1 was trained on the sentences of its fit rows only: one sentence per fit row, and no word that occurs only in the validation rows has a vector",True,4349 sentences
+10.6,training word2vec again with the same seed gives the identical embedding matrix,True,
+10.6,"the matrix has one row per vocabulary entry, a zero padding row, trained vectors that point the same way as word2vec's (cosine 1), and the spread of the random start (standard deviation 0.1)",True,std 0.100
+10.6,"in all 15 splits every vocabulary entry has a trained vector, so every known validation token starts from word2vec",True,
+10.6,training split 1 again with the word2vec start and the same seed reproduces the stored TextCNN probabilities and best epoch,True,largest difference 0.0e+00
+10.6,"word2vec of split 1 was trained on the sentences of its fit rows only: one sentence per fit row, and no word that occurs only in the validation rows has a vector",True,4349 sentences
+10.6,training word2vec again with the same seed gives the identical embedding matrix,True,
+10.6,"the matrix has one row per vocabulary entry, a zero padding row, trained vectors that point the same way as word2vec's (cosine 1), and the spread of the random start (standard deviation 0.1)",True,std 0.100
+10.6,"in all 15 splits every vocabulary entry has a trained vector, so every known validation token starts from word2vec",True,
+10.6,training split 1 again with the word2vec start and the same seed reproduces the stored TextCNN probabilities and best epoch,True,largest difference 0.0e+00
+10.6,"both tier B runs are registered with tier B, the protocol hash and the same split seeds as tier A (so differences are paired)",True,
+10.6,"in both tier B runs early stopping restored the best epoch in every split, every training row has a probability strictly between 0 and 1, and the same inner validation rows were used as in tier A",True,

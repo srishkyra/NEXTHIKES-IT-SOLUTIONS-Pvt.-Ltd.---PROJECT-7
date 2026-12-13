@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,f1_at_0.5,brier,pr_auc_sd,splits
+standard scaling (Section 7),0.7164,0.6246,0.573,0.2084,0.0192,15
+robust scaling (median and IQR),0.7164,0.6242,0.5724,0.2085,0.0191,15
+no scaling,0.7155,0.6175,0.5693,0.2088,0.0196,15

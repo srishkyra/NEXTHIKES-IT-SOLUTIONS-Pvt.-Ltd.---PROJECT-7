@@ -1,0 +1,9 @@
+response,Content-Security-Policy,X-Content-Type-Options,X-Frame-Options,Referrer-Policy,Cross-Origin-Opener-Policy,Permissions-Policy,Cache-Control,X-Request-ID
+200 text/html,True,True,True,True,True,True,True,True
+200 application/json,True,True,True,True,True,True,True,True
+200 application/json,True,True,True,True,True,True,True,True
+400 application/json,True,True,True,True,True,True,True,True
+404 application/json,True,True,True,True,True,True,True,True
+405 application/json,True,True,True,True,True,True,True,True
+200 text/csv,True,True,True,True,True,True,True,True
+422 application/json,True,True,True,True,True,True,True,True

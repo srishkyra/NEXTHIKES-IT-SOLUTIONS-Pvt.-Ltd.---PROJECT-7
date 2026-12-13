@@ -1,0 +1,7 @@
+section,test,passed,detail
+10.1,the same seed gives bit-identical training and a different seed does not,True,0 and 3.187
+10.1,changing the thread count changes the logits by less than the tolerance,True,0.0e+00
+10.1,"the run is on the CPU with deterministic algorithms switched on, and the thread count in the record is the one in force",True,
+10.1,"the hardware record reads back from disk with the torch version, the core count and the thread count",True,
+10.1,the protocol file reads back and its hash reproduces from the settings (the thread count is left out of the hash),True,
+10.1,"three distinct training seeds were drawn from the claimed stream 221, and the protocol settings are sensible (patience below the epoch limit, inner share between 0 and 0.5, 64 tokens)",True,

@@ -1,0 +1,29 @@
+feature,kind,definition,available_at_inference
+n_chars,count,Characters in the encoding-fixed tweet,yes
+n_words,count,Whitespace-separated words,yes
+avg_word_len,mean,"Mean characters per word on the body (links, mentions and leading RT removed; 0 if none)",yes
+n_urls,count,Links (http(s):// or www.),yes
+has_url,flag,At least one link,yes
+n_hashtags,count,"#hashtags, counted outside links",yes
+has_hashtag,flag,At least one hashtag,yes
+n_mentions,count,"@mentions, counted outside links",yes
+has_mention,flag,At least one mention,yes
+is_retweet,flag,Text starts with 'RT',yes
+upper_ratio,ratio,"Upper-case letters / all letters, on the body (links, mentions and leading RT removed)",yes
+n_allcaps_words,count,"Words of 2+ capital letters (BREAKING), on the body",yes
+n_exclamations,count,'!' characters,yes
+n_questions,count,'?' characters,yes
+n_digits,count,Digit characters on the body (link codes excluded),yes
+n_elongated_words,count,"Words with a letter repeated 3+ times (soooo), on the body",yes
+n_emoji,count,Emoji characters (none survive in this file; kept for the web app),yes
+nonascii_ratio,ratio,Non-ASCII characters / characters,yes
+lexical_diversity,ratio,"Distinct words / words, on the body (0 if none)",yes
+stopword_ratio,ratio,"Stop-word tokens / tokens, on the body (0 if none)",yes
+keyword_missing,flag,"No keyword supplied (the complement of 'has keyword', so only one of the two is kept)",optional: only if the user gives a keyword
+keyword_in_text,flag,"The keyword is written in the tweet (phrase, or every word by stem)",optional: only if the user gives a keyword
+has_location,flag,A location value exists (the complement of location_missing),no: the app does not collect location
+location_usable,flag,Location text is usable (a region was identified or the text is plausible),no: the app does not collect location
+has_encoding_artefact,flag,Raw text had mis-decoded characters (3.7),yes
+has_html_entity,flag,Raw text had HTML entities (3.7),yes
+has_qmark_run,flag,"Raw text has a run of 3+ '?' (lost characters, 3.7)",yes
+is_truncated,flag,"Fixed text ends with '...' (cut off at the source, 3.7)",yes

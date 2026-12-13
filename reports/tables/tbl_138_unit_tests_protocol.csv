@@ -1,0 +1,13 @@
+section,test,passed,detail
+9.3,all ten metrics reproduce a four-row example computed by hand,True,largest difference 0.0e+00
+9.3,every repeated run used the same 15 splits in the same order,True,26 runs
+9.3,every run has a prediction for every training row in every repeat (no gaps),True,
+9.3,no metric is missing or infinite in any run,True,
+9.3,"the registry holds exactly one line per run of this notebook, with every required field",True,26 lines
+9.3,each config hash recomputes from the stored configuration,True,
+9.3,the 95% interval equals a hand computation with the Nadeau-Bengio standard error and 14 degrees of freedom,True,
+9.3,refitting one model on one split reproduces its stored predictions exactly,True,
+9.3,the saved out-of-fold file matches the in-memory predictions and training ids,True,
+9.3,"the majority-class baseline has accuracy equal to one minus the disaster share, F1 zero and ROC-AUC one half",True,
+9.3,the stratified dummy is at chance (ROC-AUC within 0.02 of one half),True,
+9.3,a keyword-grouped scheme exists and is kept apart from the repeated scheme,True,

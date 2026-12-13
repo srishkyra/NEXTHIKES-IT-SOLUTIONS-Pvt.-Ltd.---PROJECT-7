@@ -1,0 +1,17 @@
+field,value
+model_version,nb2-LR-L2-sigmoid-a0a9c6c396eb
+model_sha256,a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb
+seed,42
+data_hash,4f4d5e9a57c3cf3e6658d6009f666633955c14c2d0b6a4bb19475f3400b5c01a
+split_hash,1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2
+config_hash,3cf87d08db0d43d2a4210e94761b9d784385001bd9f37f971b2a7b6a379826f8
+environment_fingerprint,313a45ce906610d8bda8ca0e235457e87ab5b015393381016ffcf9054c029446
+threshold,0.42
+uncertain_band,"[0.10666666666666667, 0.7366666666666667]"
+training_rows,5436
+selected_features,10000
+source,"{""notebook_model_sha256"": ""a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"", ""results_sha256"": ""88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e""}"
+schema_version,1.0
+artifact_file,tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib
+artifact_sha256,2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3
+library_versions,"{""joblib"": ""1.6.0"", ""numpy"": ""2.5.5"", ""python"": ""3.13.18"", ""scikit-learn"": ""1.9.1"", ""scipy"": ""1.18.1""}"

@@ -1,0 +1,3 @@
+model,roc_auc,pr_auc,f1_at_0.5,brier,pr_auc_sd,splits
+E1 LSA + meta,0.8261,0.8003,0.6883,0.1629,0.0143,15
+E3 TF-IDF + meta (View A),0.8533,0.8365,0.7196,0.148,0.0144,15

@@ -1,0 +1,14 @@
+family,fit_seconds,transform_ms_per_1000_tweets
+"meta-features (26 columns, linear set)",0.18431874999805586,41.25187856261083
+"bag of words (1 to 2 grams, counts)",0.3733834999948158,78.63320331026011
+"word TF-IDF (1 to 2 grams, sublinear tf)",0.35538899999664864,77.28917479157154
+character TF-IDF (3 to 5 grams),1.0184545419979258,140.87565133549236
+lexicon sentiment (VADER),0.17064795800251886,36.39531554681015
+part-of-speech shares (NLTK),1.9974410420036293,495.847707451032
+keyword: none,0.005209958995692432,0.9432686260398461
+keyword: one-hot,0.014467958004388493,1.614459062238475
+keyword: smoothed target encoding (out-of-fold),0.0241570829966804,1.7781352362228797
+keyword: family-level target encoding,0.019500791997415945,1.1293698234929985
+region (one-hot of a coarse region),0.024100208000163548,2.843184911657944
+entity counts (named entities),,
+"embeddings: GloVe Twitter (mean and TF-IDF-weighted), Word2Vec on training text, optional sentence-transformer",,

@@ -1,0 +1,21 @@
+rank,most frequent keyword,rows (top),least frequent keyword,rows (bottom)
+1,damage,37,threat,7
+2,fear,36,radiation emergency,8
+3,fire,35,inundation,8
+4,harm,35,epicentre,9
+5,armageddon,33,hijacking,10
+6,blizzard,33,wreckage,11
+7,body bags,33,sandstorm,12
+8,fatalities,33,rescue,13
+9,twister,33,razed,13
+10,blaze,32,forest fire,13
+11,bleeding,32,quarantine,14
+12,death,32,loud bang,14
+13,derailed,32,bush fires,14
+14,drowned,32,annihilation,14
+15,earthquake,32,hijack,16
+16,emergency plan,32,suicide bomb,17
+17,explosion,32,mayhem,17
+18,weapon,32,bioterror,17
+19,whirlwind,32,battle,17
+20,wreck,32,refugees,18

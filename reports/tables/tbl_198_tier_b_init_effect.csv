@@ -1,0 +1,6 @@
+measure,TextCNN,BiLSTM
+PR-AUC difference (word2vec minus scratch),0.00606539206204529,0.006419557223510878
+corrected SE,0.0030681916067985767,0.0036447789016756465
+splits where word2vec is ahead,14.0,12.0
+best epoch with word2vec,4.333333333333333,3.2666666666666666
+best epoch from scratch,4.066666666666666,3.0

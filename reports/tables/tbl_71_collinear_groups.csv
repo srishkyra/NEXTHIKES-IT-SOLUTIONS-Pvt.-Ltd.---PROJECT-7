@@ -1,0 +1,6 @@
+group,members,kept_for_linear,dropped_for_linear,max_abs_r
+1,"has_hashtag, n_hashtags",has_hashtag,n_hashtags,0.9908884543534175
+2,"has_location, location_usable",has_location,location_usable,0.9368225646292629
+3,"has_mention, n_mentions",has_mention,n_mentions,0.9904727527251912
+4,"has_url, n_urls",has_url,n_urls,0.9697306837033127
+5,"n_chars, n_words",n_chars,n_words,0.8465737738272454

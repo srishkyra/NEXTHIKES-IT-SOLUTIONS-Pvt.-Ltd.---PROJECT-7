@@ -1,0 +1,5 @@
+association,categories,chi2_observed,mean_null_plain,mean_null_group,inflation,chi2_adjusted,p_group_adjusted,p_group_permutation,p_plain_permutation
+6.3 keyword,221,1595.5583,1.00081,1.18291,1.18195,1349.93769,0.0,0.0005,0.0005
+6.3 keyword family,144,1303.12105,1.00277,1.18469,1.18142,1103.01343,0.0,0.0005,0.0005
+"6.4 region, all categories",12,58.78661,1.00366,1.11913,1.11505,52.72114,0.0,0.0005,0.0005
+"6.4 region, identified places",7,29.61182,1.00415,1.15771,1.15293,25.68399,0.00025,0.0015,0.0005

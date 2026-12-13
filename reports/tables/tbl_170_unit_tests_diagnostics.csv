@@ -1,0 +1,9 @@
+section,test,passed,detail
+9.10,"the learning-curve subsets are nested, lie inside the fit rows, and never touch the validation fold",True,
+9.10,"the fit sizes are 20%, 40%, 60%, 80% and 100% of the fit rows",True,
+9.10,the 100% fits reproduce the validation PR-AUC of the comparison-set run of 9.5 in every one of the 15 splits,True,
+9.10,every fit stopped before the iteration limit,True,largest 21 of 2000
+9.10,validation PR-AUC rises and the train-to-validation gap falls with every step of the learning curve,True,
+9.10,scoring tweets one at a time gives the same probabilities as scoring them in a batch,True,
+9.10,"the latency quantiles are ordered, the feature step is part of the total, and 500 tweets were timed",True,
+9.10,the spread of a tweet's probability across repeats equals the standard deviation of its three predictions,True,

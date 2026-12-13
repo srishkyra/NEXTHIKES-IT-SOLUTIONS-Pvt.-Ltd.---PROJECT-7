@@ -1,0 +1,14 @@
+statistic,value
+Tweets,5436.0
+Tokens (running words),77733.0
+Vocabulary size (distinct words),12033.0
+Type-token ratio (types / tokens),0.15479912006483731
+Words seen exactly once (hapax),6845.0
+Hapax ratio (share of the vocabulary),0.5688523227790243
+Share of all tokens that are hapax,0.08805783901303178
+Words seen exactly twice,1779.0
+Words seen at least 5 times,2126.0
+Words found in at least 2 tweets,5070.0
+Words found in at least 5 tweets,2075.0
+Stopword share of all tokens,0.4126175498179666
+Mean tokens per tweet,14.299668874172186

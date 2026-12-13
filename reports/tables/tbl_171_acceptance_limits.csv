@@ -1,0 +1,14 @@
+criterion,limit,value,status
+AC-07,f1_min,0.71,locked at Gate 9
+AC-07,precision_min,0.69,locked at Gate 9
+AC-07,recall_min,0.71,locked at Gate 9
+AC-07,coverage_of_automatic_labels_min,0.41,locked at Gate 9
+AC-07,accuracy_on_automatic_labels_min,0.87,locked at Gate 9
+AC-08,pr_auc_gap_train_to_cv_max,0.1,locked at Gate 9
+AC-08,pr_auc_gap_cv_to_test_max,0.04,locked at Gate 9
+AC-08,f1_gap_cv_to_test_max,0.04,locked at Gate 9
+AC-09,f1_drop_under_perturbation_max,0.02,locked at Gate 9
+AC-09,f1_drop_keyword_removed_max,0.07,locked at Gate 9
+AC-09,f1_unseen_keywords_min,0.67,locked at Gate 9
+AC-10,p95_latency_ms_per_tweet_max,50.0,proposed at Gate 9; decided at the benchmark gate
+AC-10,batch_throughput_tweets_per_second_min,100.0,proposed at Gate 9; decided at the benchmark gate

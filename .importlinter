@@ -1,0 +1,63 @@
+[importlinter]
+root_package = tweetclf
+include_external_packages = True
+
+[importlinter:contract:train-and-inference-are-independent]
+name = Training code and inference code never import each other
+type = independence
+modules =
+    tweetclf.train
+    tweetclf.inference
+
+[importlinter:contract:layers]
+name = Dependencies point downwards only
+type = layers
+layers =
+    tweetclf.app
+    tweetclf.inference | tweetclf.train
+    tweetclf.pipeline
+    tweetclf.features | tweetclf.models
+    tweetclf.preprocessing | tweetclf.io
+
+[importlinter:contract:shared-code-does-not-import-training]
+name = Shared modules and the service do not import training code
+type = forbidden
+source_modules =
+    tweetclf.preprocessing
+    tweetclf.features
+    tweetclf.models
+    tweetclf.pipeline
+    tweetclf.io
+    tweetclf.inference
+    tweetclf.app
+forbidden_modules =
+    tweetclf.train
+
+[importlinter:contract:lean-inference-dependencies]
+name = Inference and the service use only the lean dependencies
+type = forbidden
+source_modules =
+    tweetclf.preprocessing
+    tweetclf.features
+    tweetclf.models
+    tweetclf.pipeline
+    tweetclf.io
+    tweetclf.inference
+    tweetclf.app
+forbidden_modules =
+    pandas
+    matplotlib
+    seaborn
+    statsmodels
+    shap
+    lime
+    spacy
+    torch
+    transformers
+    umap
+    cleanlab
+    vaderSentiment
+    nltk
+    langdetect
+    xgboost
+    lightgbm

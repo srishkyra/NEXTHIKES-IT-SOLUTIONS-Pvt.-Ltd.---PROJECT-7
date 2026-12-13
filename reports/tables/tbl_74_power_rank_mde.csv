@@ -1,0 +1,4 @@
+setting,alpha,inflation,detectable_delta
+"all tweets, alpha 0.05",0.05,1.0,0.0447
+"allowing for the groups, alpha 0.05",0.05,1.0286,0.0453
+"all tweets, alpha 0.001",0.001,1.0,0.0659

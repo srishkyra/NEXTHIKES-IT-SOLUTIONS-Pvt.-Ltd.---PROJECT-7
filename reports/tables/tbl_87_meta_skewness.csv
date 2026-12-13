@@ -1,0 +1,5 @@
+feature,skewness before,skewness after log1p,share of zeros,largest value
+n_allcaps_words,5.434,2.404,0.758,23.0
+n_exclamations,7.47,3.698,0.905,12.0
+n_questions,11.014,3.19,0.861,50.0
+n_digits,6.62,1.945,0.756,36.0

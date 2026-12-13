@@ -1,0 +1,5 @@
+contract,on the repository,with injected imports
+Training code and inference code never import each other,KEPT,BROKEN
+Dependencies point downwards only,KEPT,BROKEN
+Shared modules and the service do not import training code,KEPT,BROKEN
+Inference and the service use only the lean dependencies,KEPT,BROKEN

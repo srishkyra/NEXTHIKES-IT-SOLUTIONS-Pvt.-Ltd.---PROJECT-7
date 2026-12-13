@@ -1,0 +1,2 @@
+rows,rejected by validation,accepted and unchanged by the repair,unchanged and bitwise equal to the reference,changed by the repair,of which labels differ from the reference,largest probability change
+1860,3,1837,1837,20,0,0.029616240465054067

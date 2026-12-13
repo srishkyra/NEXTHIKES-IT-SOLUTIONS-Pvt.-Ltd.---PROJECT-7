@@ -1,0 +1,7 @@
+model,status,where,scope
+"TextCNN and BiLSTM, scratch embeddings (A)",executed,"10.4, 10.5",15 splits
+"TextCNN and BiLSTM, word2vec start (B)",executed,10.6,15 splits
+BERTweet fine-tuning (C),NOT EXECUTED,10.8,code tested on a stub; 5 splits if run
+DistilBERT fine-tuning (C),NOT EXECUTED,10.8,code tested on a stub; 5 splits if run
+Pretrained GloVe vectors,skipped,8.5,no download in this environment
+Sentence-transformer embeddings,skipped,8.1,optional

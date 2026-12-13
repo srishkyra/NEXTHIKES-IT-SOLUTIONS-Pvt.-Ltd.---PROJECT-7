@@ -1,0 +1,25 @@
+{
+  "batch": {
+    "rejected": 3,
+    "repaired": 20,
+    "repaired_label_equal": 20,
+    "unchanged": 1837,
+    "unchanged_bitwise_equal": 1837
+  },
+  "failures": [],
+  "health": {
+    "model_matches_results": true,
+    "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+    "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+    "status": "ok"
+  },
+  "mode": "http",
+  "passed": true,
+  "single_requests": {
+    "checked": 60,
+    "different_from_batch": 0
+  },
+  "tolerance": 0.0,
+  "url": "http://127.0.0.1:53574",
+  "warnings": []
+}

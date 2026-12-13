@@ -1,0 +1,4 @@
+quantity,estimate,ci_low,ci_high,r_squared,points_used
+"Zipf slope (log-log, words seen at least 5 times)",-0.9391497987087041,-0.9435472251096764,-0.9347523723077318,0.9880363535306147,2126
+Heaps exponent beta (V = K * N^beta),0.7059839801911538,0.6942523888979842,0.7177155714843234,0.9960187988563871,60
+Heaps constant K,4.760814920136683,,,,60

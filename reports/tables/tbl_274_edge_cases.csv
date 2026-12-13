@@ -1,0 +1,49 @@
+case,status,error code,probability,band,decision,warnings,review reasons,as designed
+None,rejected,missing_text,,,rejected,,,True
+integer,rejected,not_a_string,,,rejected,,,True
+float,rejected,not_a_string,,,rejected,,,True
+boolean,rejected,not_a_string,,,rejected,,,True
+list,rejected,not_a_string,,,rejected,,,True
+dictionary,rejected,not_a_string,,,rejected,,,True
+bytes,rejected,not_a_string,,,rejected,,,True
+empty string,rejected,empty_text,,,rejected,,,True
+one space,rejected,blank_text,,,rejected,,,True
+tabs and newlines,rejected,blank_text,,,rejected,,,True
+zero-width spaces,rejected,blank_text,,,rejected,,,True
+byte-order mark only,rejected,blank_text,,,rejected,,,True
+no-break and em spaces,rejected,blank_text,,,rejected,,,True
+lone surrogate,rejected,invalid_unicode,,,rejected,,,True
+plain English disaster,ok,,0.9664246065550998,confident,automatic,,,True
+plain English non-disaster,ok,,0.006075004150609579,confident,automatic,,,True
+figurative use,ok,,0.6708789331669281,uncertain,needs_human_review,,uncertain_band,True
+upper case,ok,,0.7205503452849055,uncertain,needs_human_review,,uncertain_band,True
+elongation,ok,,0.25185102957322986,uncertain,needs_human_review,,uncertain_band,True
+retweet with mention and link,ok,,0.9116313278782808,confident,automatic,,,True
+hashtag only,ok,,0.8094265889667152,confident,automatic,,,True
+digits only,ok,,0.26041306067434106,uncertain,needs_human_review,,uncertain_band,True
+punctuation only,ok,,0.19871122418556406,uncertain,needs_human_review,symbols_only,"uncertain_band, no_linguistic_content",True
+emoji only,ok,,0.23260962408521246,uncertain,needs_human_review,"non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+emoji ZWJ sequence,ok,,0.23260962408521246,uncertain,needs_human_review,"non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+emoji around a word,ok,,0.9616026741170338,confident,needs_human_review,non_ascii_removed,mostly_non_ascii_text,True
+link only,ok,,0.3769236928724892,uncertain,needs_human_review,url_only,"uncertain_band, no_linguistic_content",True
+two links only,ok,,0.19643273243743767,uncertain,needs_human_review,url_only,"uncertain_band, no_linguistic_content",True
+mentions only,ok,,0.40030424524250074,uncertain,needs_human_review,mentions_only,"uncertain_band, no_linguistic_content",True
+Arabic,ok,,0.23260962408521246,uncertain,needs_human_review,"right_to_left, non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+Hebrew with English,ok,,0.9616026741170338,confident,needs_human_review,"right_to_left, non_ascii_removed",mostly_non_ascii_text,True
+Japanese,ok,,0.23260962408521246,uncertain,needs_human_review,"non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+Russian,ok,,0.23260962408521246,uncertain,needs_human_review,"non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+Hindi,ok,,0.23260962408521246,uncertain,needs_human_review,"non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+French with accents,ok,,0.3337561394190465,uncertain,needs_human_review,non_ascii_removed,uncertain_band,True
+full-width Latin letters,ok,,0.23260962408521246,uncertain,needs_human_review,"non_ascii_removed, symbols_only","uncertain_band, no_linguistic_content, mostly_non_ascii_text",True
+control character (bell),ok,,0.9141100962064247,confident,automatic,control_characters,,True
+null character,ok,,0.9141100962064247,confident,automatic,control_characters,,True
+zero-width space inside a word,ok,,0.8928969947438458,confident,automatic,non_ascii_removed,,True
+HTML entities,ok,,0.9639260255126357,confident,automatic,,,True
+double-encoded entity,ok,,0.7214839315177918,uncertain,needs_human_review,,uncertain_band,True
+mojibake from the source data,ok,,0.5217178240586484,uncertain,needs_human_review,non_ascii_removed,uncertain_band,True
+line breaks and tabs,ok,,0.7413214521419067,confident,automatic,,,True
+injection-like text,ok,,0.50470691114716,uncertain,needs_human_review,,uncertain_band,True
+markup,ok,,0.7451057014668062,confident,automatic,,,True
+exactly the maximum length,ok,,0.9616026741170338,confident,automatic,,,True
+one character over the maximum,ok,,0.9616026741170338,confident,automatic,truncated,,True
+very long text,ok,,0.8587190184099391,confident,automatic,truncated,,True

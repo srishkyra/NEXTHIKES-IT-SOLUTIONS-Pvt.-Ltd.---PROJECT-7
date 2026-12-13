@@ -1,0 +1,12 @@
+kind,passed,failed,skipped,tests
+api,37,0,0,37
+consistency,22,0,0,22
+integration,26,0,0,26
+regression,22,0,0,22
+security,27,0,3,30
+serialization,19,0,0,19
+slow,2,0,0,2
+smoke,5,0,0,5
+ui,23,0,0,23
+unit,131,0,0,131
+validation,50,0,0,50

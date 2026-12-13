@@ -1,0 +1,3 @@
+set,rows,disaster,share of disaster,distinct split groups
+sealed test set,1360,552,0.40588235294117647,1302
+training set,5436,2205,0.4056291390728477,5207

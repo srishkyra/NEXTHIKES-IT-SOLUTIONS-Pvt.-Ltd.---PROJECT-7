@@ -1,0 +1,17 @@
+id,exact top-3,LIME top-3,overlap,sign agreement on shared words
+884,"in, bioterrorism, fight","bioterrorism, in, fight",1.0,1.0
+7793,"police, south, at","police, south, after",0.6666666666666666,1.0
+3288,"demolish, building, downtown","building, demolish, downtown",1.0,1.0
+336,"new, were, quickly","new, were, secret",0.6666666666666666,1.0
+6697,"love, american, president","love, president, american",1.0,1.0
+1071,"wild, in, at","wild, in, at",1.0,1.0
+8585,"obama, co, http","obama, http, death2usa",0.6666666666666666,1.0
+1889,"home, from, burning","home, http, burning",0.6666666666666666,1.0
+3949,"i, you, in","you, i, feeling",0.6666666666666666,1.0
+10823,"you, wrecked, get","you, wrecked, get",1.0,1.0
+5175,"co, http","http, t, deadliest",0.3333333333333333,1.0
+1925,"buildings, in, they","buildings, they, be",0.6666666666666666,1.0
+143,"car, fucking, accident","fucking, car, accident",1.0,1.0
+8363,"ruin, accident, your","accident, ruin, your",1.0,1.0
+4476,"i, fire, my","i, fire, let",0.6666666666666666,1.0
+8125,"they, why, weren","they, rescued, why",0.6666666666666666,1.0

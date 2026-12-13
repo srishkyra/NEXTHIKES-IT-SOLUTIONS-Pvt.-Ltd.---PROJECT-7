@@ -1,0 +1,14 @@
+model,family,F1 change when added to the base,adjusted p (add),F1 change when removed from the full set,adjusted p (remove),kept
+logistic regression,text,,,-0.019,0.025,True
+logistic regression,meta,-0.0077,0.6931,-0.0039,0.6298,False
+logistic regression,keyword,-0.004,0.7218,-0.0042,0.6298,False
+logistic regression,embeddings,-0.0064,0.6931,-0.0031,0.6298,False
+logistic regression,sentiment,-0.0003,0.9434,-0.0024,0.6298,False
+logistic regression,pos_entity,-0.0032,0.6931,-0.0046,0.6298,False
+boosted trees (5 splits),meta,,,0.001,0.9118,False
+boosted trees (5 splits),text_top,0.1015,0.0036,-0.0066,0.7285,True
+boosted trees (5 splits),lsa,0.1136,0.0019,-0.0047,0.7285,False
+boosted trees (5 splits),keyword,0.0737,0.0036,-0.0173,0.2784,True
+boosted trees (5 splits),embeddings,0.1134,0.0028,0.0007,0.9118,False
+boosted trees (5 splits),sentiment,0.0252,0.0775,-0.011,0.1597,True
+boosted trees (5 splits),pos_entity,0.0461,0.0032,-0.0004,0.9118,False

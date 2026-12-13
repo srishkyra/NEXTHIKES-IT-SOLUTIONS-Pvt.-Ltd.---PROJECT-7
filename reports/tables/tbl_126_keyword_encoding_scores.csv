@@ -1,0 +1,8 @@
+model,standard folds (15),standard folds (15),standard folds (15),keyword-family folds (5),keyword-family folds (5),keyword-family folds (5)
+,f1_at_0.5,pr_auc,roc_auc,f1_at_0.5,pr_auc,roc_auc
+no keyword (View A),0.7233,0.838,0.8561,0.6894,0.8009,0.8269
+one-hot keyword,0.7351,0.8358,0.856,0.6793,0.7948,0.8221
+"target encoding, prior strength 20",0.7364,0.8358,0.8577,0.6733,0.7941,0.8218
+"target encoding, prior tuned inside folds",0.7367,0.8365,0.8577,0.6735,0.794,0.8217
+family-level target encoding,0.7336,0.8356,0.8573,0.6755,0.7951,0.8227
+keyword-in-text flag only,0.7237,0.8381,0.8563,0.6895,0.8005,0.8268

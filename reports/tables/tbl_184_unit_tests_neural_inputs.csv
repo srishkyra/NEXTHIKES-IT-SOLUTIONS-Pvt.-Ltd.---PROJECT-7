@@ -1,0 +1,9 @@
+section,test,passed,detail
+10.2,"in every one of the 15 splits the vocabulary holds only words that occur at least twice in the fit rows, and no word that occurs only in the validation rows",True,
+10.2,"encoding and decoding 200 tweets gives back their tokens, with every unseen word shown as <unk>",True,
+10.2,"every encoded row has 1 to 64 real positions, zero padding after them, and the right shape in every split",True,
+10.2,an empty tweet becomes one unseen-word token and never an empty row,True,
+10.2,every placeholder seen at least twice in the fit rows of split 1 is one token of its own and not an unseen word,True,
+10.2,"building the vocabulary twice gives the same identifiers, and the strings <pad> and <unk> never occur in the corpus",True,
+10.2,the cache holds 15 splits whose fit and validation rows are the split's own and do not overlap,True,
+10.2,a larger minimum count gives a smaller vocabulary and a larger unseen share in every split,True,

@@ -1,0 +1,3 @@
+vocabulary definition,disaster_words,non_disaster_words,shared,either,jaccard
+every word used at least once,6494,8547,2993,12048,0.2484
+words used 5+ times in the class,924,1072,512,1484,0.345

@@ -1,0 +1,7 @@
+item,value
+training rows,5436.0
+suspect labels in the training rows (out-of-fold probabilities),713.0
+share,0.1311626195732156
+of which labelled disaster,403.0
+of which labelled not a disaster,310.0
+estimated share of labels that are wrong (joint distribution),0.1311626195732156

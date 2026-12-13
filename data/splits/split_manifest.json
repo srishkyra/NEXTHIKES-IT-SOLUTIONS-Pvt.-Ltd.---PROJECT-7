@@ -1,0 +1,44 @@
+{
+  "class_counts": {
+    "test": {
+      "0": 808,
+      "1": 552
+    },
+    "train": {
+      "0": 3231,
+      "1": 2205
+    }
+  },
+  "cv": {
+    "folds": 5,
+    "keyword_family_folds": {
+      "groups": 141,
+      "random_state": 142
+    },
+    "random_states": [
+      42,
+      43,
+      44
+    ],
+    "repeats": 3,
+    "scheme": "repeated stratified group K-fold"
+  },
+  "group": "split_group",
+  "method": "StratifiedGroupKFold",
+  "n_splits": 5,
+  "n_test": 1360,
+  "n_train": 5436,
+  "random_state": 42,
+  "sha256": {
+    "cv_folds.csv": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+    "test_ids.csv": "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814",
+    "train_ids.csv": "952b42cee53bf8d0d19338dd842ce6897c553587dc40e097f1ce93cb0dc031c3"
+  },
+  "split_groups": {
+    "test": 1302,
+    "train": 5207
+  },
+  "stratify": "label",
+  "test_fold": 0,
+  "working_sha256": "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b"
+}

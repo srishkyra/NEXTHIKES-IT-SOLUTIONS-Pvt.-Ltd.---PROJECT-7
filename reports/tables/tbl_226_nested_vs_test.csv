@@ -1,0 +1,8 @@
+item,value
+nested outer PR-AUC (LR-L2),0.8367602494017337
+outer SD over 15 folds,0.013141833928270652
+test PR-AUC,0.8365004287219556
+test minus nested,-0.00025982067977803336
+test bootstrap SE,0.014009384011671303
+warning threshold (nested + 2 SE of the test score),0.8647790174250762
+leakage warning,False

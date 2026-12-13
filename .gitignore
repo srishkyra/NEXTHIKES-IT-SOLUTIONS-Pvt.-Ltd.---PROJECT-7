@@ -1,0 +1,28 @@
+# virtual environments and tool caches (rebuilt from the lock files)
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.import_linter_cache/
+.coverage
+.coverage.*
+htmlcov/
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
+
+# secrets never enter the repository
+.env
+.env.*
+*.pem
+*.key
+
+# local only: run logs, executed copies from reproduction runs, earlier lock-run experiments
+logs/
+reports/executed/
+NextHikes_lock_run*.ipynb
+
+# the company's problem statement stays out of a public repository (remove this line if your mentor wants it included)
+problem statement.pdf

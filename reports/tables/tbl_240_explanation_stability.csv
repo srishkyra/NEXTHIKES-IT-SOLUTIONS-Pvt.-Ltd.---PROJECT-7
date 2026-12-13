@@ -1,0 +1,5 @@
+comparison,tweets,mean Jaccard overlap,95% lo,95% hi,same top word
+"the three calibration fits (top-3 words, average over the three pairs)",1311,0.6072718026951437,0.5949831156853451,0.6204062660503321,
+original against 10% of words with a typo (tweets the change touched),641,0.863390535621425,0.8444771011701738,0.880529761904762,0.9126365054602185
+original against URLs removed (tweets the change touched),654,0.8679918450560653,0.8503160982277617,0.8855138996301025,0.9678899082568807
+original against mentions removed (tweets the change touched),392,0.9601190476190476,0.9464062650312651,0.9732494046873041,0.9846938775510204

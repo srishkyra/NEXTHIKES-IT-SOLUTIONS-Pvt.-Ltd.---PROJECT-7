@@ -1,0 +1,64 @@
+locked_at: "Gate 9"
+section: 9
+policy:
+  threshold: 0.42
+  uncertain_band_low: 0.1067
+  uncertain_band_high: 0.7367
+  cost_of_a_miss_over_a_false_alarm: 3
+  automatic_label_accuracy_target: 0.9
+criteria:
+  - id: "AC-06"
+    status: "met in cross-validation (9.9); re-confirmed on the test set in Section 11"
+    rule: "McNemar p below 0.05 after FDR against the dummy, keyword-only and meta-feature baselines"
+    evidence:
+      largest_adjusted_p: 1.87685e-22
+      baselines:
+        - "Dummy most_frequent"
+        - "Dummy stratified"
+        - "Keyword lookup"
+        - "Meta-features LR"
+  - id: "AC-07"
+    status: "locked at Gate 9"
+    rule: "RULE A: cross-validated estimate minus the half-width of its 95% cluster-bootstrap interval scaled by sqrt(5436 / 1360), rounded down to 0.01; measured at the locked threshold on the sealed test set"
+    limits:
+      f1_min: 0.71
+      precision_min: 0.69
+      recall_min: 0.71
+      coverage_of_automatic_labels_min: 0.41
+      accuracy_on_automatic_labels_min: 0.87
+    cv_estimates:
+      F1: 0.7412
+      precision: 0.7307
+      recall: 0.7519
+      coverage of automatic labels: 0.4441
+      accuracy on automatic labels: 0.901
+  - id: "AC-08"
+    status: "locked at Gate 9"
+    rule: "train-to-CV: upper end of the bootstrap interval of the gap in 9.10, rounded up to 0.01. CV-to-test: RULE B, the CV half-width and the expected test half-width added in quadrature, rounded up to 0.01"
+    limits:
+      pr_auc_gap_train_to_cv_max: 0.1
+      pr_auc_gap_cv_to_test_max: 0.04
+      f1_gap_cv_to_test_max: 0.04
+    cv_estimates:
+      pr_auc_gap_train_to_cv: 0.087
+      pr_auc_gap_train_to_cv_interval:
+        - 0.0801
+        - 0.0938
+      pr_auc: 0.8396
+  - id: "AC-09"
+    status: "locked at Gate 9"
+    rule: "RULE C for drops under stress (1.5 times the largest drop seen in cross-validation, rounded up to 0.01); RULE A for F1 on unseen keyword families"
+    limits:
+      f1_drop_under_perturbation_max: 0.02
+      f1_drop_keyword_removed_max: 0.07
+      f1_unseen_keywords_min: 0.67
+    cv_estimates:
+      largest_perturbation_f1_drop: 0.0078
+      keyword_removed_f1_drop: 0.0456
+      f1_unseen_keywords: 0.6997
+  - id: "AC-10"
+    status: "proposed at Gate 9; decided at the benchmark gate"
+    rule: "stated limits for the scoring step on one process; the benchmark gate measures the deployed service against them"
+    limits:
+      p95_latency_ms_per_tweet_max: 50
+      batch_throughput_tweets_per_second_min: 100

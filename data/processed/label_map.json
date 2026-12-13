@@ -1,0 +1,8 @@
+{
+  "label_to_name": {
+    "0": "Non-disaster",
+    "1": "Disaster"
+  },
+  "positive_class": 1,
+  "source": "resolved_target from the Section 3 audit (majority vote)"
+}

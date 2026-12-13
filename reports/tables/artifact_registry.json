@@ -1,0 +1,1525 @@
+{
+  "figures": [
+    {
+      "no": 1,
+      "slug": "palette_preview",
+      "file": "fig_01_palette_preview.png",
+      "caption": "Project colour palette with class colours and colour maps",
+      "section": "2.5",
+      "sha256": "50ddb0be7f8437bba6e0b4365179bb9a85adc548f61f08b810f46cf81e756afc"
+    },
+    {
+      "no": 2,
+      "slug": "missingness_overview",
+      "file": "fig_02_missingness_overview.png",
+      "caption": "Missing values and disaster rate by missingness status",
+      "section": "3.2",
+      "sha256": "7ff6432906296d34af4f8c4bd489751d8502bbfbbbddd9b99cb419cc834ef14c"
+    },
+    {
+      "no": 3,
+      "slug": "duplicates_overview",
+      "file": "fig_03_duplicates_overview.png",
+      "caption": "Duplicate handling: row fate, group sizes and class mix",
+      "section": "3.3",
+      "sha256": "786949612ec7704328d43a6cdd2319821f026b76c749bd59c76088cd597fa12e"
+    },
+    {
+      "no": 4,
+      "slug": "label_noise",
+      "file": "fig_04_label_noise.png",
+      "caption": "Label conflicts among repeated tweets and noise estimates",
+      "section": "3.4",
+      "sha256": "1f1ae9c80a63916a0e2de4729e49cac6eb95b5fe94350bef9caee8289c962fed"
+    },
+    {
+      "no": 5,
+      "slug": "keyword_rates",
+      "file": "fig_05_keyword_rates.png",
+      "caption": "Keyword disaster rates and the most one-sided keywords",
+      "section": "3.5",
+      "sha256": "96f41bb7b39d727f1175d5e845b53a1ddae592d08b25a5779bcafa8e2c83bc85"
+    },
+    {
+      "no": 6,
+      "slug": "location_overview",
+      "file": "fig_06_location_overview.png",
+      "caption": "Location usability and disaster rate by region",
+      "section": "3.6",
+      "sha256": "ade48617d1301f69c6b3160ecd744ae8db76a3f16be56ab84936913a0e900031"
+    },
+    {
+      "no": 7,
+      "slug": "text_integrity",
+      "file": "fig_07_text_integrity.png",
+      "caption": "Text defects and their relationship with the target",
+      "section": "3.7",
+      "sha256": "9fba8f1d1d7747a039030b102a649441a899f99211c2081b0a896ac4f4ec90c0"
+    },
+    {
+      "no": 8,
+      "slug": "cleaning_overview",
+      "file": "fig_08_cleaning_overview.png",
+      "caption": "What each cleaning step changes, and vocabulary of the four text versions",
+      "section": "4.3",
+      "sha256": "77fbe86d365afd81cfebbfdb8c16e1ebf36c8b5d432aba3bc4739015399910e1"
+    },
+    {
+      "no": 9,
+      "slug": "split_overview",
+      "file": "fig_09_split_overview.png",
+      "caption": "Train/test balance and cross-validation fold balance",
+      "section": "4.4",
+      "sha256": "36e365717fb34339dd74a12a67b1f907af1a445342a0a8206b6a0e7dd75615cc"
+    },
+    {
+      "no": 10,
+      "slug": "cleaning_validation",
+      "file": "fig_10_cleaning_validation.png",
+      "caption": "Cross-validated F1 of each text variant, and the effect of removing each cleaning step",
+      "section": "4.6",
+      "sha256": "9c2fb02b15b015e81a99b07cf5b4b24c056e065618ea8f24b4b72acc3901f074"
+    },
+    {
+      "no": 11,
+      "slug": "target_distribution",
+      "file": "fig_11_target_distribution.png",
+      "caption": "Class balance of the training partition with 95% intervals, and the scores of model-free reference classifiers",
+      "section": "5.1",
+      "sha256": "668b6c29c4b55bf8528b390354b23a4ead2a4c4c29c104fdd82da292272dac74"
+    },
+    {
+      "no": 12,
+      "slug": "numeric_distributions",
+      "file": "fig_12_numeric_distributions.png",
+      "caption": "Histograms with KDE and box plots of the 15 numeric meta-features (training partition)",
+      "section": "5.2",
+      "sha256": "83d318ba34a756270da28d6f630f4cc2b8988623ddb8db419089c5d1355c1d2d"
+    },
+    {
+      "no": 13,
+      "slug": "numeric_qq",
+      "file": "fig_13_numeric_qq.png",
+      "caption": "Normal Q-Q plots of the 15 numeric meta-features (training partition)",
+      "section": "5.2",
+      "sha256": "0b90f062838f2046d300f47f0acf54a9df269b3a937687eba244cf01a4ed08d8"
+    },
+    {
+      "no": 14,
+      "slug": "transform_and_dispersion",
+      "file": "fig_14_transform_and_dispersion.png",
+      "caption": "Skewness before and after transformation, and variance-to-mean ratio of the count features",
+      "section": "5.2",
+      "sha256": "b4996a7de4cefdc9e250fd8e1b11a10281704ffdcc864cdeb59adf2d694e57b1"
+    },
+    {
+      "no": 15,
+      "slug": "outlier_detection",
+      "file": "fig_15_outlier_detection.png",
+      "caption": "Share of training tweets flagged by three outlier rules per numeric feature, and the agreement between the rules",
+      "section": "5.3",
+      "sha256": "9024118bff6f5387bfbf055514f3e04201fe50fb84af11aa843899d50c6870e7"
+    },
+    {
+      "no": 16,
+      "slug": "keyword_frequencies",
+      "file": "fig_16_keyword_frequencies.png",
+      "caption": "Most frequent keywords and coverage curves of keywords and keyword families (training partition)",
+      "section": "5.4",
+      "sha256": "3b61f153ed9fc40494118f4825b3d29361cedb463056cd9ae7d76cb607d2c326"
+    },
+    {
+      "no": 17,
+      "slug": "location_frequencies",
+      "file": "fig_17_location_frequencies.png",
+      "caption": "Frequencies of location region and location quality (training partition)",
+      "section": "5.4",
+      "sha256": "0cbb867e90cde99dcae80b9efbc1c0171e1604daff0c544971c20158319c991a"
+    },
+    {
+      "no": 18,
+      "slug": "zipf_heaps",
+      "file": "fig_18_zipf_heaps.png",
+      "caption": "Zipf rank-frequency plot and Heaps vocabulary growth of the training tweets",
+      "section": "5.5",
+      "sha256": "e8dd4e4baac357718ea2580c963be2e6a452fd1923558692610a56330bfc0542"
+    },
+    {
+      "no": 19,
+      "slug": "top_ngrams",
+      "file": "fig_19_top_ngrams.png",
+      "caption": "The 30 most frequent content unigrams, bigrams and trigrams of text_clean (training partition)",
+      "section": "5.5",
+      "sha256": "8e24bac665dca7f8ec0e9e97e7b97f409d85c97064fe3391298cbd216532e132"
+    },
+    {
+      "no": 20,
+      "slug": "pos_entities",
+      "file": "fig_20_pos_entities.png",
+      "caption": "Part-of-speech shares and named-entity type shares of the training tweets",
+      "section": "5.6",
+      "sha256": "5319609896ccceb7f45bdad760e7e752049bf65c1c388ad2bc8327ee812cb3d1"
+    },
+    {
+      "no": 21,
+      "slug": "sentiment_readability",
+      "file": "fig_21_sentiment_readability.png",
+      "caption": "VADER sentiment, Flesch reading ease and Flesch-Kincaid grade of the training tweets",
+      "section": "5.6",
+      "sha256": "9ee2e94efa0cfcb287d2774f0ed1a8a9c6abe1bab5ff0d573bef9b7a617c3e41"
+    },
+    {
+      "no": 22,
+      "slug": "style_profile",
+      "file": "fig_22_style_profile.png",
+      "caption": "Punctuation and capitalisation patterns of the training tweets, and the most frequent punctuation marks",
+      "section": "5.6",
+      "sha256": "b3af9506ff284eecf8bfe53fc246acb3a582158b41c277a61c5b6394087455ae"
+    },
+    {
+      "no": 23,
+      "slug": "numeric_violins",
+      "file": "fig_23_numeric_violins.png",
+      "caption": "Split violins of the 12 numeric meta-features by class (log(1 + x) scale for skewed counts; training partition)",
+      "section": "6.1",
+      "sha256": "559d0c118839bb3c1844a81a6ed0a752dae3166ab13b31e06a3d429d15e73fbd"
+    },
+    {
+      "no": 24,
+      "slug": "numeric_ecdf",
+      "file": "fig_24_numeric_ecdf.png",
+      "caption": "Empirical cumulative distribution of each numeric meta-feature by class (training partition)",
+      "section": "6.1",
+      "sha256": "f529d8874f48ec917dd0dacfc3d9061ee28007d0d35513a8997cfddb5d95a2a0"
+    },
+    {
+      "no": 25,
+      "slug": "numeric_kde",
+      "file": "fig_25_numeric_kde.png",
+      "caption": "Kernel density overlays by class for the numeric meta-features with at least 25 distinct values (training partition)",
+      "section": "6.1",
+      "sha256": "1eb5aa2eb1c75dd56b579c16a8d30624e208c6fdf3309f3f698952e2715024be"
+    },
+    {
+      "no": 26,
+      "slug": "numeric_effect_sizes",
+      "file": "fig_26_numeric_effect_sizes.png",
+      "caption": "Cliff's delta (group-bootstrap intervals) and Cohen's d (95% intervals) of each numeric feature against the class",
+      "section": "6.1",
+      "sha256": "484f9e29be39fd78ad76c85bea37f7c9c1acd952c39960e786acf856b63fae85"
+    },
+    {
+      "no": 27,
+      "slug": "flags_vs_target",
+      "file": "fig_27_flags_vs_target.png",
+      "caption": "Disaster rate with and without each binary flag, and odds ratios with group-bootstrap intervals (training partition)",
+      "section": "6.2",
+      "sha256": "a0456673b10b1f7ed65bad6772ee4c06fb12633bb59da88381dc4fab007bd654"
+    },
+    {
+      "no": 28,
+      "slug": "count_trends",
+      "file": "fig_28_count_trends.png",
+      "caption": "Disaster rate by number of hashtags, mentions and links, with Cochran-Armitage trend results (training partition)",
+      "section": "6.2",
+      "sha256": "4620b108079b9b04bd3f74151aa54ee2f2d7152fe5c0a62ba71e959abdb08849"
+    },
+    {
+      "no": 29,
+      "slug": "keyword_rates_train",
+      "file": "fig_29_keyword_rates_train.png",
+      "caption": "Keyword disaster rates in the training partition: distribution, empirical-Bayes shrinkage and the most one-sided keywords",
+      "section": "6.3",
+      "sha256": "6d3a02f655b9d0d988924495b8bc32f8bb5a13a09f904df8ed15046e4b03d78e"
+    },
+    {
+      "no": 30,
+      "slug": "keyword_stability",
+      "file": "fig_30_keyword_stability.png",
+      "caption": "Stability of keyword disaster rates against Section 3.5 and between random halves of the training groups",
+      "section": "6.3",
+      "sha256": "d657ef87c50802f675aa2d77aec9502449f5251082c3ac275f1449164a71bed8"
+    },
+    {
+      "no": 31,
+      "slug": "location_vs_target",
+      "file": "fig_31_location_vs_target.png",
+      "caption": "Disaster rate by location region, and the strength of the location variables next to the keyword (training partition)",
+      "section": "6.4",
+      "sha256": "1289843c95a4715936b72030767a2bb1ced4ce9d76cab0d7336033d45bd96cf7"
+    },
+    {
+      "no": 32,
+      "slug": "top_tokens_diverging",
+      "file": "fig_32_top_tokens_diverging.png",
+      "caption": "The 25 most disaster-leaning and 25 most non-disaster-leaning unigrams and bigrams by Dirichlet log-odds z, with and without keyword-echo tokens (training partition)",
+      "section": "6.5",
+      "sha256": "98892e95984c9b69cad69d11a08302155782aa8d1d2ed7d0364d25ca1b652dc2"
+    },
+    {
+      "no": 33,
+      "slug": "keyword_echo",
+      "file": "fig_33_keyword_echo.png",
+      "caption": "Share of the most discriminative tokens that echo the keyword, and the share of the total token signal that comes from keyword echo (training partition)",
+      "section": "6.5",
+      "sha256": "edf1859f5d195ea92538c78ebe705973bb1b3e68512e20a035d1be9fa78cee20"
+    },
+    {
+      "no": 34,
+      "slug": "token_stability",
+      "file": "fig_34_token_stability.png",
+      "caption": "Split-half stability of the token log-odds z-scores: distribution of rank correlations over 200 splits and one example split (training partition)",
+      "section": "6.5",
+      "sha256": "6f135df611e0e499f600b24eacc6316c09f307829fcd6718cf9c2d902ea0f85a"
+    },
+    {
+      "no": 35,
+      "slug": "sentiment_signal",
+      "file": "fig_35_sentiment_signal.png",
+      "caption": "Sentiment score by class and disaster rate by sentiment bin (training partition)",
+      "section": "6.6",
+      "sha256": "b3af13f486a581aa278124141e1cfc59ef43070854ed2f7492b6509df31207c5"
+    },
+    {
+      "no": 36,
+      "slug": "lexicon_delta_forest",
+      "file": "fig_36_lexicon_delta_forest.png",
+      "caption": "Cliff's delta of the 20 linguistic features with group-bootstrap 95% intervals (shaded band = negligible effect)",
+      "section": "6.6",
+      "sha256": "0be36e7662df6163d2ded0eaf583ab7154c720f6eb6a80c00a9f24e360e9001b"
+    },
+    {
+      "no": 37,
+      "slug": "entity_effects",
+      "file": "fig_37_entity_effects.png",
+      "caption": "Disaster rate and odds ratio for the 18 entity flags (training partition)",
+      "section": "6.6",
+      "sha256": "4ef7b007507f5542ae6a9fbe3e43e95ab945dcdde139b6acced23b72094f4e6a"
+    },
+    {
+      "no": 38,
+      "slug": "calibration_groups",
+      "file": "fig_38_calibration_groups.png",
+      "caption": "Inflation of the Section 6 tests by near-duplicate groups, tokens before and after, and disaster rate by group size (training partition)",
+      "section": "6.7",
+      "sha256": "6d81b47e394e1f97b716d8bbadb937c1b8d7352e5f6326445b97b7905a9e6193"
+    },
+    {
+      "no": 39,
+      "slug": "power_curves",
+      "file": "fig_39_power_curves.png",
+      "caption": "Smallest disaster-rate change each flag can show and be detected with 80% power, with the 42 flags and their observed changes (training partition)",
+      "section": "6.7",
+      "sha256": "c0b9507de995e482727cc39d1fd67e887acc24b6d438ecc1c35ec1d2d830ea5d"
+    },
+    {
+      "no": 40,
+      "slug": "multivariate_correlation_heatmaps",
+      "file": "fig_40_multivariate_correlation_heatmaps.png",
+      "caption": "Pearson, Spearman and Kendall correlations between the meta-features on the training set, clustered so that related features sit together.",
+      "section": "7.1",
+      "sha256": "314e3560aa021e2c44bea99f41fe4d2acf53e24ec14f6321e5646de6c35e7448"
+    },
+    {
+      "no": 41,
+      "slug": "multivariate_vif_partial",
+      "file": "fig_41_multivariate_vif_partial.png",
+      "caption": "Variance inflation factors, and the correlation of each meta-feature with the label with and without holding tweet length fixed.",
+      "section": "7.1",
+      "sha256": "cd9d644eb2de97a8f1270d5e0a01298edbc689adcf07b08d67b1ced5d4a631de"
+    },
+    {
+      "no": 42,
+      "slug": "multivariate_interactions",
+      "file": "fig_42_multivariate_interactions.png",
+      "caption": "Disaster rate by hashtag and link, by length and link, and the strength of each pairwise interaction in a logistic model.",
+      "section": "7.2",
+      "sha256": "68a5b34244faf7e227aac3e2387dba31a7adc53eaeaa3d91681f28ebe447426d"
+    },
+    {
+      "no": 43,
+      "slug": "multivariate_pairplot",
+      "file": "fig_43_multivariate_pairplot.png",
+      "caption": "Pairplot of the five continuous meta-features, coloured by class (1,500 training tweets, seeded subsample).",
+      "section": "7.3",
+      "sha256": "cef341ab8ede55c2abf79da9bfe6a5f9e6dae3aff7203b55129021b5d7c82d85"
+    },
+    {
+      "no": 44,
+      "slug": "multivariate_hexbin_parallel",
+      "file": "fig_44_multivariate_hexbin_parallel.png",
+      "caption": "Hexbin density and disaster-rate maps of length against average word length, and parallel coordinates of six meta-features by class.",
+      "section": "7.3",
+      "sha256": "b50b8dd5ae79467ce65d2da5ba15938f1cac851c366d78051cbc0cb108bd5edb"
+    },
+    {
+      "no": 45,
+      "slug": "multivariate_logit_curvature",
+      "file": "fig_45_multivariate_logit_curvature.png",
+      "caption": "Odds ratios from the meta-feature logistic regression, the disaster rate by average word length, and BIC change for each squared term.",
+      "section": "7.3",
+      "sha256": "b41ce9adc6fcebaa84491c1e985b68aa45de75ea9e15a5ae2eb92b419c27f84d"
+    },
+    {
+      "no": 46,
+      "slug": "multivariate_pca",
+      "file": "fig_46_multivariate_pca.png",
+      "caption": "PCA of the standardised meta-features: scree with parallel-analysis threshold, loadings of the leading components, and a biplot coloured by class.",
+      "section": "7.4",
+      "sha256": "d412567251c637e85f5161c5bf469da0f525c86e0e6a923ddfcd3698075d1975"
+    },
+    {
+      "no": 47,
+      "slug": "multivariate_lsa",
+      "file": "fig_47_multivariate_lsa.png",
+      "caption": "LSA on training TF-IDF: variance and half-sample stability by number of components, association of each component with the label, and the words behind the strongest component.",
+      "section": "7.4",
+      "sha256": "2a9bb3aeca5aed687ae00afd4694657b706ce511757c60e19c7c2440913d1864"
+    },
+    {
+      "no": 48,
+      "slug": "multivariate_tsne",
+      "file": "fig_48_multivariate_tsne.png",
+      "caption": "t-SNE of the LSA space (3,000 training tweets, coloured by class), a linear baseline, and trustworthiness and continuity against a shuffled control.",
+      "section": "7.4",
+      "sha256": "0c375c011cd5b3ee9419f02ab4dde8bdedb78ab089359b970e8c70839ac9ec44"
+    },
+    {
+      "no": 49,
+      "slug": "multivariate_topic_choice",
+      "file": "fig_49_multivariate_topic_choice.png",
+      "caption": "NPMI coherence of NMF and LDA topics by number of topics against a random-word control, and stability of the topics across random seeds.",
+      "section": "7.5",
+      "sha256": "597e18906a9d94c391d0fe0b33727fa6e7f5df1b5204089fb80d4c9a2c38dd0c"
+    },
+    {
+      "no": 50,
+      "slug": "multivariate_topic_label",
+      "file": "fig_50_multivariate_topic_label.png",
+      "caption": "Topics of the primary model: disaster rate when each topic dominates, AUC of each topic weight for the label, and prevalence.",
+      "section": "7.5",
+      "sha256": "f478c901481a4606f2804ff1799449cad663c8613338fb5f630cc5f45566e620"
+    },
+    {
+      "no": 51,
+      "slug": "multivariate_cluster_count",
+      "file": "fig_51_multivariate_cluster_count.png",
+      "caption": "Silhouette, Calinski-Harabasz, Davies-Bouldin and gap statistic for K-Means and Ward clustering of the LSA space, by number of clusters.",
+      "section": "7.6",
+      "sha256": "b72c3e98c277d000e5cf6181e6230b32d1e747f635fe32605f5c34b4ecd15e0a"
+    },
+    {
+      "no": 52,
+      "slug": "multivariate_clusters_label_stability",
+      "file": "fig_52_multivariate_clusters_label_stability.png",
+      "caption": "Disaster rate by cluster, agreement of the clusters with the label against shuffled labels, and bootstrap stability of the clusters.",
+      "section": "7.6",
+      "sha256": "ba9a364234c00be624f686525a09175782e74eb0124e94a7022095858d43e2d0"
+    },
+    {
+      "no": 53,
+      "slug": "multivariate_outliers",
+      "file": "fig_53_multivariate_outliers.png",
+      "caption": "Mahalanobis distance against the chi-square benchmark, agreement of three outlier detectors, and disaster rate by number of detectors that flag a tweet.",
+      "section": "7.7",
+      "sha256": "70e3ef9afe4b7bcc3a753cf78fac96ed1c1fbb1e624e591cf6b5f3e105bfd1b0"
+    },
+    {
+      "no": 54,
+      "slug": "multivariate_family_scores",
+      "file": "fig_54_multivariate_family_scores.png",
+      "caption": "Out-of-fold ROC-AUC, PR-AUC and F1 of seven logistic regressions by feature family, with bootstrap intervals.",
+      "section": "7.8",
+      "sha256": "fa92606043942514558543f5d41a9b1f8f0987e4a8914de6a6c17ffd0bf65c82"
+    },
+    {
+      "no": 55,
+      "slug": "multivariate_family_gains",
+      "file": "fig_55_multivariate_family_gains.png",
+      "caption": "Incremental ROC-AUC gains with paired bootstrap intervals, permutation importance of the full model, and mutual-information ranking.",
+      "section": "7.8",
+      "sha256": "7f57c9c6033934c2be271cb25fd4f1b5e444a7cc2ad91bc0ff9ceeb25759391c"
+    },
+    {
+      "no": 56,
+      "slug": "multivariate_association_matrix",
+      "file": "fig_56_multivariate_association_matrix.png",
+      "caption": "Mixed-type association matrix (Spearman, Cramer's V and adjusted correlation ratio) including the label, and each variable's association with the label.",
+      "section": "7.9",
+      "sha256": "39b3f4803991eaa887fe69e68c238b4545074adce3ba65d2c368595c23ec7895"
+    }
+  ],
+  "tables": [
+    {
+      "no": 1,
+      "slug": "schema_summary",
+      "file": "tbl_01_schema_summary.csv",
+      "caption": "Schema summary of the raw dataset",
+      "section": "3.1",
+      "rows": 5,
+      "sha256": "c7c437fb73ee2250703b5a3e0faae35477423e7d0805fcbcca14125a48b25fc0"
+    },
+    {
+      "no": 2,
+      "slug": "missingness_summary",
+      "file": "tbl_02_missingness_summary.csv",
+      "caption": "Missing values per column in the raw data",
+      "section": "3.2",
+      "rows": 5,
+      "sha256": "17e025f9b5ae94dbb010673b79d6821e3baeb109fac74281ecbf81d57deed3fa"
+    },
+    {
+      "no": 3,
+      "slug": "duplicate_summary",
+      "file": "tbl_03_duplicate_summary.csv",
+      "caption": "Duplicate tweets: exact raw text vs normalised text",
+      "section": "3.3",
+      "rows": 5,
+      "sha256": "7bb9434710f62144149a7e45e2e85779b4e8e9313e63caa2079949ee1ea5c40b"
+    },
+    {
+      "no": 4,
+      "slug": "dedup_resolution_log",
+      "file": "tbl_04_dedup_resolution_log.csv",
+      "caption": "Every row changed or dropped by the duplicate and label-conflict resolution rule",
+      "section": "3.3",
+      "rows": 1124,
+      "sha256": "17dce093c4dbd6bcf7bc056da9a45d7f26752fd23d0bde1d9ab0e8c1bfc4792a"
+    },
+    {
+      "no": 5,
+      "slug": "near_duplicate_sensitivity",
+      "file": "tbl_05_near_duplicate_sensitivity.csv",
+      "caption": "Near-duplicate grouping at three Jaccard thresholds",
+      "section": "3.3",
+      "rows": 3,
+      "sha256": "a0d6ded7d4392f110bda3174c14545914118473679e897b04d33a02ab87746fc"
+    },
+    {
+      "no": 6,
+      "slug": "label_noise_estimates",
+      "file": "tbl_06_label_noise_estimates.csv",
+      "caption": "Label-noise estimates from repeated and near-duplicate tweets",
+      "section": "3.4",
+      "rows": 6,
+      "sha256": "db8c33606170f5b2dfd6cf24994ed886bee89ce48b8bd584a74b1673d531fac1"
+    },
+    {
+      "no": 7,
+      "slug": "keyword_statistics",
+      "file": "tbl_07_keyword_statistics.csv",
+      "caption": "Per-keyword counts, disaster rate and Wilson interval (kept rows)",
+      "section": "3.5",
+      "rows": 221,
+      "sha256": "8145263e2da1634b305351fa942ac82c6b70a56d64b25c73c9901aaaeef525c9"
+    },
+    {
+      "no": 8,
+      "slug": "location_region_rates",
+      "file": "tbl_08_location_region_rates.csv",
+      "caption": "Disaster rate by identified region with Wilson intervals (kept rows)",
+      "section": "3.6",
+      "rows": 7,
+      "sha256": "e5b59b518c119a73362817ec578e1e9cb693f0229b6c87b408bdc94cc3d49001"
+    },
+    {
+      "no": 9,
+      "slug": "text_defects",
+      "file": "tbl_09_text_defects.csv",
+      "caption": "Text defects found in the raw tweets and how each is treated",
+      "section": "3.7",
+      "rows": 9,
+      "sha256": "5b7a89f263b02a40880f228d22e33062c232fe921c176d0f13fa1806565ae846"
+    },
+    {
+      "no": 10,
+      "slug": "audit_scorecard",
+      "file": "tbl_10_audit_scorecard.csv",
+      "caption": "Data audit scorecard: issue, rows affected, action and where it is applied",
+      "section": "3.8",
+      "rows": 20,
+      "sha256": "39268d9ca06746d873e925c4f7c8d8827fd6e3acfff640900084eccb0577dfd9"
+    },
+    {
+      "no": 11,
+      "slug": "working_dataset_summary",
+      "file": "tbl_11_working_dataset_summary.csv",
+      "caption": "Summary of the working dataset built from the audit table",
+      "section": "4.1",
+      "rows": 8,
+      "sha256": "d21741642d44141879865344524910864937619b54aefbec811614ce6aeb5748"
+    },
+    {
+      "no": 12,
+      "slug": "meta_feature_spec",
+      "file": "tbl_12_meta_feature_spec.csv",
+      "caption": "Meta-features: definition and availability at inference",
+      "section": "4.2",
+      "rows": 28,
+      "sha256": "d2b078784b8b3e70e3a87cc6d5a6a52691dd4ed532e9c4ff41029e44fae2f4d0"
+    },
+    {
+      "no": 13,
+      "slug": "meta_feature_sanity",
+      "file": "tbl_13_meta_feature_sanity.csv",
+      "caption": "Meta-features: range and share of zeros (full distributions are analysed in Section 5)",
+      "section": "4.2",
+      "rows": 28,
+      "sha256": "efc92fee3957c5a98c535112eefe0418a55f8c9780d803ee6f49d7e88a1f12e6"
+    },
+    {
+      "no": 14,
+      "slug": "cleaning_pipeline_spec",
+      "file": "tbl_14_cleaning_pipeline_spec.csv",
+      "caption": "Cleaning pipeline: steps of each of the four text versions",
+      "section": "4.3",
+      "rows": 40,
+      "sha256": "6d5a35bb44a4933b9228359dc2932ba4face8b0fbaab44fbbbd22cb7f4167e29"
+    },
+    {
+      "no": 15,
+      "slug": "cleaning_trace",
+      "file": "tbl_15_cleaning_trace.csv",
+      "caption": "What every cleaning step changed (tweets, tokens, characters)",
+      "section": "4.3",
+      "rows": 40,
+      "sha256": "33a59852884557d2af6dfd96fe270bf39bb4affe7909684e6cb816d01e1ccab2"
+    },
+    {
+      "no": 16,
+      "slug": "text_version_statistics",
+      "file": "tbl_16_text_version_statistics.csv",
+      "caption": "Vocabulary and length of each text version",
+      "section": "4.3",
+      "rows": 4,
+      "sha256": "16dab9d89a0b76d69c53823602e7005a858d822418805b5c3c22a6d9285e7862"
+    },
+    {
+      "no": 17,
+      "slug": "cv_fold_summary",
+      "file": "tbl_17_cv_fold_summary.csv",
+      "caption": "Cross-validation folds: sizes and class balance",
+      "section": "4.4",
+      "rows": 2,
+      "sha256": "6eee078efdbba944e4a6562788ba5d082592be77227bab328724fd4e4bddf1aa"
+    },
+    {
+      "no": 18,
+      "slug": "tokeniser_comparison",
+      "file": "tbl_18_tokeniser_comparison.csv",
+      "caption": "Tokenisers compared on the training text",
+      "section": "4.5",
+      "rows": 8,
+      "sha256": "6347d2110897cbf253d696ebc217b56d37305eabd4164d1576efff5f55a3ebca"
+    },
+    {
+      "no": 19,
+      "slug": "cleaning_variants",
+      "file": "tbl_19_cleaning_variants.csv",
+      "caption": "Cross-validated F1 of each text variant (training set, grouped folds)",
+      "section": "4.6",
+      "rows": 7,
+      "sha256": "d13e2507466cb20cc9dcc822fda5d459b1556f23d441871cbd8f1d6bdce6886b"
+    },
+    {
+      "no": 20,
+      "slug": "cleaning_ablation",
+      "file": "tbl_20_cleaning_ablation.csv",
+      "caption": "Change in F1 when one classical cleaning step is removed (screening on 5 folds)",
+      "section": "4.6",
+      "rows": 17,
+      "sha256": "9232a8b9c823bd07c986e45f96d2130ed10b0b9e7339a83fc4b3ec12218df9a0"
+    },
+    {
+      "no": 21,
+      "slug": "target_distribution",
+      "file": "tbl_21_target_distribution.csv",
+      "caption": "Training class counts, shares and Wilson 95% intervals",
+      "section": "5.1",
+      "rows": 2,
+      "sha256": "f1fb861156c3fcae330f03bb7bfb1b46887dfb2f860df29068e5dd3ef17c5649"
+    },
+    {
+      "no": 22,
+      "slug": "reference_classifiers",
+      "file": "tbl_22_reference_classifiers.csv",
+      "caption": "Accuracy, precision, recall and F1 of model-free reference classifiers (training mix)",
+      "section": "5.1",
+      "rows": 3,
+      "sha256": "8876f88964e119c0b41b99f13cc7fcd103d1039c26a2348ed9770d1b30549a03"
+    },
+    {
+      "no": 23,
+      "slug": "numeric_summary",
+      "file": "tbl_23_numeric_summary.csv",
+      "caption": "Summary statistics of the numeric meta-features (training partition)",
+      "section": "5.2",
+      "rows": 15,
+      "sha256": "63c2a408a7090b53ae5ee5c6fc28857b0068eba7afe3867f8314fe6a350e3442"
+    },
+    {
+      "no": 24,
+      "slug": "normality_tests",
+      "file": "tbl_24_normality_tests.csv",
+      "caption": "FDR-adjusted p-values of the three normality tests per numeric feature",
+      "section": "5.2",
+      "rows": 15,
+      "sha256": "66f450016a7ff6c73789b6cb95cd02c7d8e9f041e3d9d45b68a065d3fd1f5ffc"
+    },
+    {
+      "no": 25,
+      "slug": "dispersion_counts",
+      "file": "tbl_25_dispersion_counts.csv",
+      "caption": "Variance-to-mean ratio of the count features",
+      "section": "5.2",
+      "rows": 10,
+      "sha256": "1ed9db79b081dcea38f3855c648f25b93b536f7326e32d8164dc643fdae3f620"
+    },
+    {
+      "no": 26,
+      "slug": "transform_plan",
+      "file": "tbl_26_transform_plan.csv",
+      "caption": "Skewness before and after the transformation chosen for each numeric feature (training partition)",
+      "section": "5.2",
+      "rows": 15,
+      "sha256": "1efce479512ad06ec3e823d96fe0549569d93ea1fe8167e582307c781d094bd2"
+    },
+    {
+      "no": 27,
+      "slug": "outlier_methods",
+      "file": "tbl_27_outlier_methods.csv",
+      "caption": "Rows flagged by the IQR, Z-score and modified Z-score rules, and the agreement between them",
+      "section": "5.3",
+      "rows": 15,
+      "sha256": "9fd02ff488b9efb8441385212c8906a6093e0d84188f1c94dec77cd33cd81336"
+    },
+    {
+      "no": 28,
+      "slug": "outlier_examples",
+      "file": "tbl_28_outlier_examples.csv",
+      "caption": "The most extreme tweet for each numeric feature (largest modified Z-score)",
+      "section": "5.3",
+      "rows": 15,
+      "sha256": "ad50f4ef51889e763ab083303563c80eef397d7f91ed286dba2be78aa5c904f9"
+    },
+    {
+      "no": 29,
+      "slug": "winsor_policy",
+      "file": "tbl_29_winsor_policy.csv",
+      "caption": "Winsorisation bounds and the decision for each numeric feature (training partition)",
+      "section": "5.3",
+      "rows": 15,
+      "sha256": "f6880b08e87037aade5fde7bb277355c28db0b915d25b8f273a2724d3c69eb5a"
+    },
+    {
+      "no": 30,
+      "slug": "categorical_profiles",
+      "file": "tbl_30_categorical_profiles.csv",
+      "caption": "Frequency profile of keyword, keyword family, location region and location quality (training partition)",
+      "section": "5.4",
+      "rows": 4,
+      "sha256": "f77b89d8ab4860ed9dc07e9995eeeb348d5eb349bd61d32b4f00454aff3945d5"
+    },
+    {
+      "no": 31,
+      "slug": "keyword_frequency_extremes",
+      "file": "tbl_31_keyword_frequency_extremes.csv",
+      "caption": "The 20 most and 20 least frequent keywords in the training partition",
+      "section": "5.4",
+      "rows": 20,
+      "sha256": "dab3e4f97848bdb427de8c88b9264c96fcf5a1603069e014e1f9fc8582ac1b5e"
+    },
+    {
+      "no": 32,
+      "slug": "family_frequency_extremes",
+      "file": "tbl_32_family_frequency_extremes.csv",
+      "caption": "The 20 most and 20 least frequent keyword families in the training partition",
+      "section": "5.4",
+      "rows": 20,
+      "sha256": "5137dae835c048320a9601c2534ffab7d66984c90295061e7a1d2ed0fc157536"
+    },
+    {
+      "no": 33,
+      "slug": "status_frequencies",
+      "file": "tbl_33_status_frequencies.csv",
+      "caption": "Location region, location quality and keyword presence: counts, shares and Wilson 95% intervals",
+      "section": "5.4",
+      "rows": 21,
+      "sha256": "98f941af279f04d6a46f2fbccba27154ee96e6ab95b3c1f244c299e00d3f215c"
+    },
+    {
+      "no": 34,
+      "slug": "vocabulary_statistics",
+      "file": "tbl_34_vocabulary_statistics.csv",
+      "caption": "Vocabulary statistics of text_clean (training partition)",
+      "section": "5.5",
+      "rows": 13,
+      "sha256": "9f00c66c184dacb2248b18ea286a60b39869c2058a565cb7a878bd7f6ac99e89"
+    },
+    {
+      "no": 35,
+      "slug": "zipf_heaps",
+      "file": "tbl_35_zipf_heaps.csv",
+      "caption": "Zipf slope and Heaps exponent of the training vocabulary with 95% intervals",
+      "section": "5.5",
+      "rows": 3,
+      "sha256": "2d713b0ffa91a859de20ab0cd0e2b674a58b122211d57d57968818559ac747f1"
+    },
+    {
+      "no": 36,
+      "slug": "top_unigrams",
+      "file": "tbl_36_top_unigrams.csv",
+      "caption": "The 30 most frequent content unigrams in text_clean (training partition)",
+      "section": "5.5",
+      "rows": 30,
+      "sha256": "4e6dcf2e177448d8948b58dbe2af85e2a7fa7fc4058bc64df26b9e285bed73b1"
+    },
+    {
+      "no": 37,
+      "slug": "top_bigrams",
+      "file": "tbl_37_top_bigrams.csv",
+      "caption": "The 30 most frequent content bigrams in text_clean (training partition)",
+      "section": "5.5",
+      "rows": 30,
+      "sha256": "464664185b5dd09196877c04328a33254059d947d75481293d3dbecf09f65f7d"
+    },
+    {
+      "no": 38,
+      "slug": "top_trigrams",
+      "file": "tbl_38_top_trigrams.csv",
+      "caption": "The 30 most frequent content trigrams in text_clean (training partition)",
+      "section": "5.5",
+      "rows": 30,
+      "sha256": "a812de17c54c39cdef4f47c538f6fa856c65217af0f3fa3260474c514626037a"
+    },
+    {
+      "no": 39,
+      "slug": "top_char_ngrams",
+      "file": "tbl_39_top_char_ngrams.csv",
+      "caption": "The 15 most common character n-grams of length 3, 4 and 5 (training partition)",
+      "section": "5.5",
+      "rows": 45,
+      "sha256": "ea23cc392c55e750797e319c8666c173b567160ab2c258b0bf3763b5a0d59dfa"
+    },
+    {
+      "no": 40,
+      "slug": "pos_distribution",
+      "file": "tbl_40_pos_distribution.csv",
+      "caption": "Part-of-speech shares (spaCy universal tags) in the training tweets",
+      "section": "5.6",
+      "rows": 17,
+      "sha256": "680277468e9936f1377be6711bad85f3752f643871f25433884bfc875890321b"
+    },
+    {
+      "no": 41,
+      "slug": "entity_types",
+      "file": "tbl_41_entity_types.csv",
+      "caption": "Named-entity types: share of training tweets with at least one entity of each type (Wilson 95% intervals)",
+      "section": "5.6",
+      "rows": 18,
+      "sha256": "aca5c209ce531688ccf552eedc6e581e918c851258b573204f3a8294997aaba2"
+    },
+    {
+      "no": 42,
+      "slug": "vader_classes",
+      "file": "tbl_42_vader_classes.csv",
+      "caption": "VADER sentiment classes of the training tweets with Wilson 95% intervals",
+      "section": "5.6",
+      "rows": 3,
+      "sha256": "f150090be0ab8cd133357a7c8ab5ddb56ea82b5cd3c42a500a2e03544d0b1b26"
+    },
+    {
+      "no": 43,
+      "slug": "readability_summary",
+      "file": "tbl_43_readability_summary.csv",
+      "caption": "Flesch reading ease and Flesch-Kincaid grade of the training tweets",
+      "section": "5.6",
+      "rows": 2,
+      "sha256": "a943518d1e82fc6a320fba52d83dcd93054d7f7eb9d17d2c027d46ee29e0eff2"
+    },
+    {
+      "no": 44,
+      "slug": "style_profile",
+      "file": "tbl_44_style_profile.csv",
+      "caption": "Share of training tweets with each punctuation and capitalisation pattern (Wilson 95% intervals)",
+      "section": "5.6",
+      "rows": 13,
+      "sha256": "f49e09a33599a76f76d0fc7c959b46e3476f2f69fb675fc9ee4d0145ab6eed2f"
+    },
+    {
+      "no": 45,
+      "slug": "punctuation_marks",
+      "file": "tbl_45_punctuation_marks.csv",
+      "caption": "The 15 most frequent punctuation marks per 1,000 characters of raw text (training partition)",
+      "section": "5.6",
+      "rows": 15,
+      "sha256": "4174ae90795403b9fc3745963c16aaf0fb2438732ebfd5185e7f16a180a40f6d"
+    },
+    {
+      "no": 46,
+      "slug": "section5_synthesis",
+      "file": "tbl_46_section5_synthesis.csv",
+      "caption": "Findings of Section 5, the decision each drives and where that decision is applied",
+      "section": "5.7",
+      "rows": 14,
+      "sha256": "44c45ec0da5dcbe3425e50bbaaca40b802b624443c4679cfd6406728b3622631"
+    },
+    {
+      "no": 47,
+      "slug": "numeric_vs_target",
+      "file": "tbl_47_numeric_vs_target.csv",
+      "caption": "Numeric meta-features against the target: effect sizes, intervals and FDR adjusted p-values (training partition)",
+      "section": "6.1",
+      "rows": 15,
+      "sha256": "4c4b13ef2d6d85959b1b4320543e7cacf0f126220db6fb0e155dfad42939c75b"
+    },
+    {
+      "no": 49,
+      "slug": "count_trends",
+      "file": "tbl_49_count_trends.csv",
+      "caption": "Disaster rate by ordered count bin (0, 1, 2, 3 or more) with Wilson 95% intervals (training partition)",
+      "section": "6.2",
+      "rows": 12,
+      "sha256": "549e425c684d114fcdf77c47927af31101580586a86a1f20681ce704354ae0b1"
+    },
+    {
+      "no": 48,
+      "slug": "flags_vs_target",
+      "file": "tbl_48_flags_vs_target.csv",
+      "caption": "Binary flags against the target: disaster rates with Wilson intervals, odds ratio, relative risk, phi and FDR-adjusted p-values (training partition)",
+      "section": "6.2",
+      "rows": 24,
+      "sha256": "431cbc5b0916379df336687c035bdcf83e4709be3142c43799bac423e83a0ec8"
+    },
+    {
+      "no": 50,
+      "slug": "keyword_association",
+      "file": "tbl_50_keyword_association.csv",
+      "caption": "Association of keyword and keyword family with the target: Cramer's V, corrected mutual information and Theil's U (training partition)",
+      "section": "6.3",
+      "rows": 2,
+      "sha256": "7adf193662ab9218e00d1170ac4c5ad013c7d570faf7c6f124ff977515c62a30"
+    },
+    {
+      "no": 51,
+      "slug": "keyword_rates_train",
+      "file": "tbl_51_keyword_rates_train.csv",
+      "caption": "Per-keyword disaster rate with Wilson interval and empirical-Bayes shrunk rate (training partition)",
+      "section": "6.3",
+      "rows": 221,
+      "sha256": "e782350688b8c9bb2d3553ff7c2520282522a75a83491167097a8ebd833ff7b8"
+    },
+    {
+      "no": 52,
+      "slug": "family_rates_train",
+      "file": "tbl_52_family_rates_train.csv",
+      "caption": "Per-family disaster rate with Wilson interval and empirical-Bayes shrunk rate (training partition)",
+      "section": "6.3",
+      "rows": 144,
+      "sha256": "e821c3f603d041b38b522237235aaac8cad2f36b75f87d8f31972af01cbcc600"
+    },
+    {
+      "no": 53,
+      "slug": "ambiguous_keywords",
+      "file": "tbl_53_ambiguous_keywords.csv",
+      "caption": "Ambiguous keywords in the training data (30 to 70% disasters, at least 10 tweets): the evaluation slice for Section 11",
+      "section": "6.3",
+      "rows": 91,
+      "sha256": "1e72b5ea3f3997aa54f13803d4b986f759df64e02cf05a4ded6a32ba43cb53c3"
+    },
+    {
+      "no": 54,
+      "slug": "keyword_stability",
+      "file": "tbl_54_keyword_stability.csv",
+      "caption": "Stability of keyword disaster rates: Spearman correlation with Section 3.5 and between random halves of the training groups",
+      "section": "6.3",
+      "rows": 2,
+      "sha256": "e41dffbdcfe40b4c13ebafc38df06c4894ee9e6438a5230a150315c6750e08f2"
+    },
+    {
+      "no": 55,
+      "slug": "region_rates",
+      "file": "tbl_55_region_rates.csv",
+      "caption": "Disaster rate by location region with Wilson 95% intervals (training partition)",
+      "section": "6.4",
+      "rows": 12,
+      "sha256": "4bda30aa826c6b12bddc876a3cf5af40536ee456ed1bb22eeb3e314c061254b7"
+    },
+    {
+      "no": 56,
+      "slug": "location_effect",
+      "file": "tbl_56_location_effect.csv",
+      "caption": "Strength of association with the target: keyword against location variables (bias-corrected Cramer's V and Theil's U)",
+      "section": "6.4",
+      "rows": 4,
+      "sha256": "c649b721c2851bdb8fe781cf2c4cfe91a73a5fe9607bc8ebb2c2525ec2eaa0e3"
+    },
+    {
+      "no": 57,
+      "slug": "token_scores",
+      "file": "tbl_57_token_scores.csv",
+      "caption": "Unigram and bigram scores: Dirichlet log-odds z, chi-square, phi, FDR-adjusted p-value, PMI and mutual information (training partition)",
+      "section": "6.5",
+      "rows": 2200,
+      "sha256": "18185dc59f4efb39e195c0327637285a15828619d6d1bd9e4a140ce3841ec1a5"
+    },
+    {
+      "no": 58,
+      "slug": "class_vocabulary_overlap",
+      "file": "tbl_58_class_vocabulary_overlap.csv",
+      "caption": "Overlap (Jaccard) of the unigram vocabularies of disaster and non-disaster tweets (training partition)",
+      "section": "6.5",
+      "rows": 2,
+      "sha256": "1f9d8bc9db88e7c7f4cdd218af8bc32a004109a27b22cb3a6e4d3b6827f200f5"
+    },
+    {
+      "no": 59,
+      "slug": "keyword_echo_top",
+      "file": "tbl_59_keyword_echo_top.csv",
+      "caption": "Share of the most discriminative tokens that echo the keyword (training partition)",
+      "section": "6.5",
+      "rows": 4,
+      "sha256": "54b8adf32eb32b461e3995cf0a9ab70db6f865fcebaf7eeacc07ca7709078b84"
+    },
+    {
+      "no": 60,
+      "slug": "keyword_echo_mass",
+      "file": "tbl_60_keyword_echo_mass.csv",
+      "caption": "Share of the token signal (chi-square) carried by tokens that echo the keyword (training partition)",
+      "section": "6.5",
+      "rows": 3,
+      "sha256": "e0ea01c0763109d6e69ca6dbd4670ff26a37b3b45a8a849ce9c8d2a810460cf0"
+    },
+    {
+      "no": 61,
+      "slug": "top_tokens_by_class",
+      "file": "tbl_61_top_tokens_by_class.csv",
+      "caption": "The 25 most disaster-leaning and 25 most non-disaster-leaning tokens by Dirichlet log-odds z, with keyword-echo flag (training partition)",
+      "section": "6.5",
+      "rows": 50,
+      "sha256": "2d50a7a006d7d046c06037bb03f41f1aa005344aca3cce7ca1f9969da0e7c2e4"
+    },
+    {
+      "no": 62,
+      "slug": "top_context_tokens",
+      "file": "tbl_62_top_context_tokens.csv",
+      "caption": "Most discriminative context tokens after masking the keyword echo (training partition)",
+      "section": "6.5",
+      "rows": 60,
+      "sha256": "fc547972139d9ba24ce076f4d1e7eab9fab5fbbef58da92fb1f6333133687cc5"
+    },
+    {
+      "no": 63,
+      "slug": "token_stability_summary",
+      "file": "tbl_63_token_stability_summary.csv",
+      "caption": "Split-half stability of token log-odds scores: rank correlation and top-25 overlap over 200 random splits of the training groups",
+      "section": "6.5",
+      "rows": 5,
+      "sha256": "bb28b04a89afc55f7c9157602b2f3812592dac6f6ce7296e02cb9b9f3923055b"
+    },
+    {
+      "no": 64,
+      "slug": "lexicon_rank_tests",
+      "file": "tbl_64_lexicon_rank_tests.csv",
+      "caption": "Rank tests of the 20 linguistic features: Cliff's delta (disaster minus non-disaster) with group-bootstrap intervals",
+      "section": "6.6",
+      "rows": 20,
+      "sha256": "0b47cc1a087fabebde4fc25dab2374e7b08acd30ba4a6d623e30cf938f68f39e"
+    },
+    {
+      "no": 65,
+      "slug": "sentiment_bins",
+      "file": "tbl_65_sentiment_bins.csv",
+      "caption": "Disaster rate by sentiment bin (VADER cut-offs +-0.05) with Wilson 95% intervals",
+      "section": "6.6",
+      "rows": 3,
+      "sha256": "34ba5b18fd5e7c37fd3e03c770cadbb84bea6074ccff30e834e4073ebf35adf3"
+    },
+    {
+      "no": 66,
+      "slug": "entity_tests",
+      "file": "tbl_66_entity_tests.csv",
+      "caption": "Entity flags: rates with and without the entity, phi and odds ratios (Woolf and group-bootstrap intervals)",
+      "section": "6.6",
+      "rows": 18,
+      "sha256": "c189930f51015084e9ae3a0321035e9be71e3e84f3d5e71a0ec1afe58a461c71"
+    },
+    {
+      "no": 67,
+      "slug": "readability_sensitivity",
+      "file": "tbl_67_readability_sensitivity.csv",
+      "caption": "Readability scores: all tweets against tweets with at least 5 cleaned words",
+      "section": "6.6",
+      "rows": 2,
+      "sha256": "36203ad72ac68174c0f6aad743e84162534b5693c56938d04d8b1f80aa80c4e9"
+    },
+    {
+      "no": 68,
+      "slug": "lexicon_tests_all",
+      "file": "tbl_68_lexicon_tests_all.csv",
+      "caption": "All 39 tests of Section 6.6 with effect sizes, adjusted p-values and candidate status",
+      "section": "6.6",
+      "rows": 39,
+      "sha256": "443e024dd0b11eba62aa14d6b3a580a0fb755767b98a1941e1b88804429d84d8"
+    },
+    {
+      "no": 69,
+      "slug": "lexicon_redundancy",
+      "file": "tbl_69_lexicon_redundancy.csv",
+      "caption": "Spearman correlations of readability, pronoun share and sentiment with the 6.1 length features",
+      "section": "6.6",
+      "rows": 7,
+      "sha256": "57144af6dd200b871e60910eb014745ad9d506094c2a960240edf793675f3958"
+    },
+    {
+      "no": 70,
+      "slug": "calibration_variables",
+      "file": "tbl_70_calibration_variables.csv",
+      "caption": "Inflation of each re-run test by the near-duplicate groups, and its adjusted p-value (training partition)",
+      "section": "6.7",
+      "rows": 2277,
+      "sha256": "00194e5828841603cd267b98a64bac1677ab0de7d769d260cc2ccc2be6067e8f"
+    },
+    {
+      "no": 71,
+      "slug": "calibration_families",
+      "file": "tbl_71_calibration_families.csv",
+      "caption": "Inflation, false-positive rates and significant tests by family, logged against group-aware (training partition)",
+      "section": "6.7",
+      "rows": 5,
+      "sha256": "11c1d0e45d4ba23c7038ac5f9871467c05286b5b9fae8a596d20f6004c2fb277"
+    },
+    {
+      "no": 72,
+      "slug": "calibration_categories",
+      "file": "tbl_72_calibration_categories.csv",
+      "caption": "Keyword, keyword family and region chi-square against the group-aware null (training partition)",
+      "section": "6.7",
+      "rows": 4,
+      "sha256": "acd9a069ac89062df4c0993678cde73a6f7a1da9116588d816e80174336e5a8b"
+    },
+    {
+      "no": 73,
+      "slug": "power_flags_mde",
+      "file": "tbl_73_power_flags_mde.csv",
+      "caption": "Smallest disaster-rate rise a flag can show and still be detected with 80% power, by flag prevalence (training partition)",
+      "section": "6.7",
+      "rows": 18,
+      "sha256": "baf3494b877ad21145f22d2c3806b53dffe667afe80e66a4d69d8ab26c689e79"
+    },
+    {
+      "no": 74,
+      "slug": "power_rank_mde",
+      "file": "tbl_74_power_rank_mde.csv",
+      "caption": "Smallest Cliff's delta detected with 80% power by the Mann-Whitney test (training partition)",
+      "section": "6.7",
+      "rows": 3,
+      "sha256": "b5737210463a9bafc13cba025fc66cc1b334a6781e60f90c08581dd01422e3a4"
+    },
+    {
+      "no": 75,
+      "slug": "power_per_flag",
+      "file": "tbl_75_power_per_flag.csv",
+      "caption": "Power to detect a 10-point rise in the disaster rate, for each of the 42 flags (training partition)",
+      "section": "6.7",
+      "rows": 42,
+      "sha256": "98076a95cd62be57d128d3c96283f359b97b40f6fedcc5916597bce1fd1fdcfe"
+    },
+    {
+      "no": 76,
+      "slug": "group_size_rates",
+      "file": "tbl_76_group_size_rates.csv",
+      "caption": "Disaster rate by size of the near-duplicate group, with Wilson 95% intervals (training partition)",
+      "section": "6.7",
+      "rows": 4,
+      "sha256": "80af9fc9a73e7537e7574275ccaf9b907ee8e1add09ad800dfad9381db27631b"
+    },
+    {
+      "no": 77,
+      "slug": "section6_synthesis",
+      "file": "tbl_77_section6_synthesis.csv",
+      "caption": "Findings of Section 6, the decision each drives and where that decision is applied",
+      "section": "6.8",
+      "rows": 9,
+      "sha256": "f07d076717c0456a0ee07806e6e367ff7225a5b30858e76e1f9428ef13d37d3f"
+    },
+    {
+      "no": 78,
+      "slug": "multivariate_correlations",
+      "file": "tbl_78_multivariate_correlations.csv",
+      "caption": "All pairwise correlations between non-constant meta-features (training set).",
+      "section": "7.1",
+      "rows": 1053,
+      "sha256": "d59debc36a4d08d6504fe371035452947249cfab082de5e7fc78d91bb9bac3be"
+    },
+    {
+      "no": 79,
+      "slug": "collinear_groups",
+      "file": "tbl_79_collinear_groups.csv",
+      "caption": "Groups of overlapping meta-features and which member is kept for linear models.",
+      "section": "7.1",
+      "rows": 5,
+      "sha256": "72dd53da82df23a47fefcde0a31f90c497170c2828423527101d9edf2cd1f6c2"
+    },
+    {
+      "no": 80,
+      "slug": "vif_and_partial_correlations",
+      "file": "tbl_80_vif_and_partial_correlations.csv",
+      "caption": "VIF and partial correlation with the label (holding length fixed) per meta-feature.",
+      "section": "7.1",
+      "rows": 27,
+      "sha256": "e46ea7741efd13e4c24fe353e055e9bd29f5717853079f6c1d351a75e8cdf4db"
+    },
+    {
+      "no": 81,
+      "slug": "rates_link_hashtag",
+      "file": "tbl_81_rates_link_hashtag.csv",
+      "caption": "Disaster rate by link and hashtag (training set, Wilson 95% intervals).",
+      "section": "7.2",
+      "rows": 4,
+      "sha256": "17df5d557c4357dbcfafaf3752d9e3a5a641a07cfd12ec647317009131a8bee2"
+    },
+    {
+      "no": 82,
+      "slug": "rates_length_link",
+      "file": "tbl_82_rates_length_link.csv",
+      "caption": "Disaster rate by length quartile and link (training set, Wilson 95% intervals).",
+      "section": "7.2",
+      "rows": 8,
+      "sha256": "8bf18d45390431b1703ff2158ff1f73e1402973e8951423bc2e14d310595a5cb"
+    },
+    {
+      "no": 83,
+      "slug": "cmh_breslow_day",
+      "file": "tbl_83_cmh_breslow_day.csv",
+      "caption": "Cochran-Mantel-Haenszel and Breslow-Day tests for pairs of tweet features.",
+      "section": "7.2",
+      "rows": 9,
+      "sha256": "d286914e0ce2bd703386369b2f73a283b2aee8aa4f4f967da076429d2640358e"
+    },
+    {
+      "no": 84,
+      "slug": "interaction_lrt",
+      "file": "tbl_84_interaction_lrt.csv",
+      "caption": "Logistic-regression interactions: likelihood-ratio test, AIC, BIC and the keep decision.",
+      "section": "7.2",
+      "rows": 6,
+      "sha256": "f124c8aaaea3db9d80534194840fb7557179b4bcdd81e6e07feb718ac2c5bd12"
+    },
+    {
+      "no": 85,
+      "slug": "meta_logit_coefficients",
+      "file": "tbl_85_meta_logit_coefficients.csv",
+      "caption": "Odds ratios of the interpretable meta-feature logistic regression (training set; nonascii_ratio excluded due to extreme sparsity).",
+      "section": "7.3",
+      "rows": 21,
+      "sha256": "7ed4411f669c2c46e3f73c5184084f9e852d2691d4bc0f434778dd2208c540dc"
+    },
+    {
+      "no": 86,
+      "slug": "meta_logit_curvature",
+      "file": "tbl_86_meta_logit_curvature.csv",
+      "caption": "Likelihood-ratio tests for a squared term per continuous meta-feature in the reduced logistic model.",
+      "section": "7.3",
+      "rows": 10,
+      "sha256": "5a710067ad0bf883e5974981d956502691ce8681f88546241f463fa0925737a3"
+    },
+    {
+      "no": 87,
+      "slug": "meta_skewness",
+      "file": "tbl_87_meta_skewness.csv",
+      "caption": "Skewness of the continuous meta-features before and after log(1 + x).",
+      "section": "7.3",
+      "rows": 10,
+      "sha256": "0f2a063c040e759fb06ad3525a6bb4fefe80d8da18672d650343fb946215b573"
+    },
+    {
+      "no": 88,
+      "slug": "rates_word_length",
+      "file": "tbl_88_rates_word_length.csv",
+      "caption": "Disaster rate by average word length band (training set, Wilson 95% intervals).",
+      "section": "7.3",
+      "rows": 5,
+      "sha256": "cb1129f66533eff887e09679f70c201429c40844f34508be480943ef411c7302"
+    },
+    {
+      "no": 89,
+      "slug": "pca_meta_features",
+      "file": "tbl_89_pca_meta_features.csv",
+      "caption": "PCA of the standardised meta-features: eigenvalues, chance threshold, variance and association with the label.",
+      "section": "7.4",
+      "rows": 22,
+      "sha256": "01bb9f57fbb9217edc53a6a645e2b082c087644174214239410aa97ad888a4c8"
+    },
+    {
+      "no": 90,
+      "slug": "pca_loadings",
+      "file": "tbl_90_pca_loadings.csv",
+      "caption": "Correlation of each meta-feature with each principal component.",
+      "section": "7.4",
+      "rows": 22,
+      "sha256": "b6ad920231b7540efb210b9954d987bb5021f4d7c8d95beb0ca17aed5603799e"
+    },
+    {
+      "no": 91,
+      "slug": "lsa_grid",
+      "file": "tbl_91_lsa_grid.csv",
+      "caption": "LSA: explained variance and half-sample stability by number of components.",
+      "section": "7.4",
+      "rows": 6,
+      "sha256": "c967fc0982ede5bd22399d85206839119bc055d0fb294e83e26e420d763128ac"
+    },
+    {
+      "no": 92,
+      "slug": "lsa_components_label",
+      "file": "tbl_92_lsa_components_label.csv",
+      "caption": "LSA components: explained variance, AUC against the label, adjusted p-value and size.",
+      "section": "7.4",
+      "rows": 100,
+      "sha256": "99218e0a61d3869da3dc5b16f447b415caab7e2ca59a36f99101ef31cbabf608"
+    },
+    {
+      "no": 93,
+      "slug": "lsa_top_terms",
+      "file": "tbl_93_lsa_top_terms.csv",
+      "caption": "Top terms of the first eight LSA components.",
+      "section": "7.4",
+      "rows": 8,
+      "sha256": "969a6c279fb98bac87de3b610f50e0cfe8235bec073ce1c784dba2305aa81a89"
+    },
+    {
+      "no": 94,
+      "slug": "tsne_trustworthiness",
+      "file": "tbl_94_tsne_trustworthiness.csv",
+      "caption": "Trustworthiness and continuity of t-SNE, a linear 2-D map and a shuffled control.",
+      "section": "7.4",
+      "rows": 12,
+      "sha256": "76e3c243c22ab1923c608f47986d79066184cd59f38f4ef028ffd197b996b39d"
+    },
+    {
+      "no": 95,
+      "slug": "topic_grid",
+      "file": "tbl_95_topic_grid.csv",
+      "caption": "Document-level NPMI coherence of NMF and LDA by number of topics, with a random-word control.",
+      "section": "7.5",
+      "rows": 21,
+      "sha256": "c158ca9811338e1ae3078935cdcf090204b080d0c044850ee6d671cdafde30fc"
+    },
+    {
+      "no": 96,
+      "slug": "topic_stability",
+      "file": "tbl_96_topic_stability.csv",
+      "caption": "Matched Jaccard overlap of top words between the reference topics and each refit seed.",
+      "section": "7.5",
+      "rows": 10,
+      "sha256": "35d078eefcd3f1afcfd621503782fed4347354cc462cd6f8a4a26b4499eed6e3"
+    },
+    {
+      "no": 97,
+      "slug": "topic_words_examples",
+      "file": "tbl_97_topic_words_examples.csv",
+      "caption": "Top words, prevalence and example tweets of the 15 NMF topics (training set).",
+      "section": "7.5",
+      "rows": 15,
+      "sha256": "eaab602acb92526939d4c348fa697e0a69082b4558980429e25cfc7b1a28974a"
+    },
+    {
+      "no": 98,
+      "slug": "topic_label_association",
+      "file": "tbl_98_topic_label_association.csv",
+      "caption": "Topic weights against the label: mean weights, AUC with bootstrap interval, adjusted p-value and size.",
+      "section": "7.5",
+      "rows": 15,
+      "sha256": "7f58da4964d0db37b08147ff736962e56159c55f1f830e14bbd8d96cdf207b48"
+    },
+    {
+      "no": 99,
+      "slug": "topic_dominant_rates",
+      "file": "tbl_99_topic_dominant_rates.csv",
+      "caption": "Disaster rate when each topic dominates (Wilson 95% intervals).",
+      "section": "7.5",
+      "rows": 15,
+      "sha256": "6eb869d578101fe4f24bdcb5c12f9693b4e06a865bc58402a43bb933d2d5806a"
+    },
+    {
+      "no": 100,
+      "slug": "cluster_grid",
+      "file": "tbl_100_cluster_grid.csv",
+      "caption": "K-Means and Ward clustering of the LSA space: silhouette, Calinski-Harabasz, Davies-Bouldin, and agreement with the label by number of clusters.",
+      "section": "7.6",
+      "rows": 22,
+      "sha256": "6a1a89378e0a60d9bc604c297351d646231e5bbf18a051fb2812297152ef2db6"
+    },
+    {
+      "no": 101,
+      "slug": "cluster_gap",
+      "file": "tbl_101_cluster_gap.csv",
+      "caption": "Gap statistic for K-Means with uniform reference data (10 references).",
+      "section": "7.6",
+      "rows": 15,
+      "sha256": "b8632eaae84ad0a6135c14b4b200881bc827759cdeac6bb712a76445168a00dc"
+    },
+    {
+      "no": 102,
+      "slug": "cluster_label_agreement",
+      "file": "tbl_102_cluster_label_agreement.csv",
+      "caption": "Agreement of the k = 3 clusters with the label: ARI, NMI, purity, chi-square, with bootstrap intervals and permutation-test p-values.",
+      "section": "7.6",
+      "rows": 2,
+      "sha256": "229ad89f6271b08226d67aeb1fc683fc073bf4abc5dbcf068dfda07757de2acb"
+    },
+    {
+      "no": 103,
+      "slug": "cluster_stability",
+      "file": "tbl_103_cluster_stability.csv",
+      "caption": "Bootstrap stability (ARI between a resample refit and the full-data clusters) by method and number of clusters.",
+      "section": "7.6",
+      "rows": 14,
+      "sha256": "654159973755b043144e3ce1e445add733124b4da115dbeeb7c6aae3e121c5a5"
+    },
+    {
+      "no": 104,
+      "slug": "cluster_profile",
+      "file": "tbl_104_cluster_profile.csv",
+      "caption": "Profile of the k = 3 K-Means clusters: size, disaster rate, distinctive terms and meta-features.",
+      "section": "7.6",
+      "rows": 3,
+      "sha256": "5d4487a4b3f5f0c01a5777232079fe8c0e201396613fa7ea0482251b31297fd2"
+    },
+    {
+      "no": 105,
+      "slug": "outlier_agreement",
+      "file": "tbl_105_outlier_agreement.csv",
+      "caption": "Jaccard overlap of the tweets flagged by the three outlier detectors.",
+      "section": "7.7",
+      "rows": 3,
+      "sha256": "7516f8840d6a07ac959c1c322eaf086184431186519497ccfa5687e626a8887b"
+    },
+    {
+      "no": 106,
+      "slug": "outlier_label",
+      "file": "tbl_106_outlier_label.csv",
+      "caption": "Disaster rate of flagged tweets against the rest, with odds ratios.",
+      "section": "7.7",
+      "rows": 4,
+      "sha256": "1a215d5d1d03b05bf4a9419191976057294a6d7f20613504ab24330e1e965970"
+    },
+    {
+      "no": 107,
+      "slug": "strange_profile",
+      "file": "tbl_107_strange_profile.csv",
+      "caption": "Average standardised meta-feature values of strange tweets against the rest.",
+      "section": "7.7",
+      "rows": 22,
+      "sha256": "4a3b507f8b47d5f53e4c747098161b5cf5d5287d7a117ece0f1b9c995681a512"
+    },
+    {
+      "no": 108,
+      "slug": "strange_examples",
+      "file": "tbl_108_strange_examples.csv",
+      "caption": "The most extreme strange tweets (training set).",
+      "section": "7.7",
+      "rows": 20,
+      "sha256": "550d35b5edbe07f77f1a6637c63773d5db841bea7295d6c0e424b43d195a369c"
+    },
+    {
+      "no": 109,
+      "slug": "family_scores",
+      "file": "tbl_109_family_scores.csv",
+      "caption": "Out-of-fold ROC-AUC, PR-AUC and F1 of seven logistic regressions by feature family, with 95% bootstrap intervals.",
+      "section": "7.8",
+      "rows": 7,
+      "sha256": "de1e0cd0e9320e3cea29b3c67cc39b8eb109ae60b5d65013fd3172dd956a512d"
+    },
+    {
+      "no": 110,
+      "slug": "family_gains",
+      "file": "tbl_110_family_gains.csv",
+      "caption": "Incremental ROC-AUC gains with paired bootstrap intervals and adjusted p-values.",
+      "section": "7.8",
+      "rows": 6,
+      "sha256": "e3222ab57347db26e33eb3e845ecb0788c2cb61a1e72e666e77f972df84caf0d"
+    },
+    {
+      "no": 111,
+      "slug": "family_importance",
+      "file": "tbl_111_family_importance.csv",
+      "caption": "Permutation importance of each input in the full model (mean over 5 folds of the first repeat).",
+      "section": "7.8",
+      "rows": 28,
+      "sha256": "8c6e97552039bee0a5412cf13ea86cfaf6ed279504aad1549fea53ba910eaaec"
+    },
+    {
+      "no": 112,
+      "slug": "family_mutual_information",
+      "file": "tbl_112_family_mutual_information.csv",
+      "caption": "Mutual information with the label: meta-features, the keyword (bias-corrected) and the top terms.",
+      "section": "7.8",
+      "rows": 42,
+      "sha256": "7a45fa88d123e41a577e90f06287b1f260c47acaf996aea042a2c72cb061cfd5"
+    },
+    {
+      "no": 113,
+      "slug": "top_terms_mutual_information",
+      "file": "tbl_113_top_terms_mutual_information.csv",
+      "caption": "The 15 terms with the highest mutual information with the label.",
+      "section": "7.8",
+      "rows": 15,
+      "sha256": "62fa5e4d6ffd4e96f4a70ee63306defd3ac0131644cb34fd10a58bcb11561422"
+    },
+    {
+      "no": 114,
+      "slug": "association_matrix",
+      "file": "tbl_114_association_matrix.csv",
+      "caption": "Mixed-type association matrix (0 to 1) of meta-features, flags, keyword family, dominant topic, strange-tweet flag and the label.",
+      "section": "7.9",
+      "rows": 20,
+      "sha256": "1ca109d1f3c1b9bcf8dc294872d9b2e1c8566018c84181fe7bc50966780b4ddc"
+    },
+    {
+      "no": 115,
+      "slug": "association_with_label",
+      "file": "tbl_115_association_with_label.csv",
+      "caption": "Association of every variable with the label: strength, measure, adjusted p-value and size.",
+      "section": "7.9",
+      "rows": 19,
+      "sha256": "1a063755eabf52c2aa374dd3dd0a82e61403e0b04ee4d9cf98b494e64d112fff"
+    },
+    {
+      "no": 116,
+      "slug": "association_top_pairs",
+      "file": "tbl_116_association_top_pairs.csv",
+      "caption": "The 25 strongest associations between variables other than the label.",
+      "section": "7.9",
+      "rows": 25,
+      "sha256": "1624db4ee6b3ed50d029d61bf4968b6cd0bf8ad401cef2c90cf010937ba532bc"
+    },
+    {
+      "no": 117,
+      "slug": "association_noise_floor",
+      "file": "tbl_117_association_noise_floor.csv",
+      "caption": "Association strengths of high-cardinality variables after shuffling (the noise floor).",
+      "section": "7.9",
+      "rows": 4,
+      "sha256": "da97b1230e66f6a0cf9aab6449e985303311d47993f3c79eac274df07e4d26be"
+    },
+    {
+      "no": 118,
+      "slug": "eda_synthesis",
+      "file": "tbl_118_eda_synthesis.csv",
+      "caption": "Every decision of Sections 3 and 7: the question, the finding, the decision taken and where it is applied.",
+      "section": "7.10",
+      "rows": 51,
+      "sha256": "5fffc7ea688798fdd5cfbaf570e4f348002d221e0446e208e6ba46bec679ab9c"
+    },
+    {
+      "no": 119,
+      "slug": "section7_scoreboard",
+      "file": "tbl_119_section7_scoreboard.csv",
+      "caption": "What each subsection of Section 7 produced: tests, figures, tables, decisions and gate checks.",
+      "section": "7.10",
+      "rows": 10,
+      "sha256": "4d45eaab0ddc6094c621f09dc89a50ab87c5f48752a455020adb01b00f74e3c1"
+    }
+  ]
+}

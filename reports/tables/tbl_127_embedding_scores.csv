@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,f1_at_0.5,brier,pr_auc_sd,splits
+"Word2Vec, mean pooling",0.8221,0.7825,0.6726,0.165,0.0122,15
+"Word2Vec, TF-IDF-weighted pooling",0.8261,0.7894,0.6811,0.1627,0.0121,15
+View A (text and meta),0.8561,0.838,0.7233,0.1463,0.0139,15
+View A + Word2Vec (TF-IDF-weighted),0.8605,0.8409,0.7337,0.1425,0.0126,15

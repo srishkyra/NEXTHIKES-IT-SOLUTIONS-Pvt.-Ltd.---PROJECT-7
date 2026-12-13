@@ -1,0 +1,14 @@
+family,captures,needs_at_inference,available_at_inference,columns,stored_as,status
+"meta-features (26 columns, linear set)","length, punctuation, link / hashtag / mention counts, capitals and digits, with the 7.1 to 7.3 decisions",the tweet text,yes,26.0,sparse,implemented
+"bag of words (1 to 2 grams, counts)",which words and word pairs occur,the tweet text and the learned vocabulary,yes,10064.0,sparse,implemented
+"word TF-IDF (1 to 2 grams, sublinear tf)","which words and word pairs occur, weighted by how distinctive they are",the tweet text and the learned vocabulary,yes,10064.0,sparse,implemented
+character TF-IDF (3 to 5 grams),"spelling patterns, robust to typos and slang",the tweet text and the learned character vocabulary,yes,15793.0,sparse,implemented
+lexicon sentiment (VADER),"negative, neutral, positive and compound sentiment",the tweet text; the lexicon ships inside the package,yes,4.0,dense,implemented
+part-of-speech shares (NLTK),"share of nouns, proper nouns, verbs, adjectives, adverbs, pronouns, numbers, interjections",the tweet text; NLTK tokenizer and tagger data must be installed,yes,8.0,dense,implemented
+keyword: none,nothing (view A),nothing,yes,0.0,sparse,implemented
+keyword: one-hot,which keyword,"the keyword, if the caller supplies one",optional,222.0,sparse,implemented
+keyword: smoothed target encoding (out-of-fold),how often the keyword goes with real disasters,"the keyword, if the caller supplies one; missing means the prior",optional,1.0,dense,implemented
+keyword: family-level target encoding,the same for one of 144 keyword families,"the keyword, if supplied",optional,1.0,dense,implemented
+region (one-hot of a coarse region),"where the tweet comes from, from free-text location","the location field, mostly missing or unusable",no (not core),12.0,sparse,implemented
+entity counts (named entities),"people, places and organisations mentioned",a named-entity model,yes if a model is installed,,-,SKIPPED: NLTK's named-entity chunker needs about 0.4 s per tweet (roughly 35 minutes for the training set) and no spaCy model is installed; the capitalised-word share (upper_ratio) stays as a proxy
+"embeddings: GloVe Twitter (mean and TF-IDF-weighted), Word2Vec on training text, optional sentence-transformer",meaning beyond exact words,the embedding files,yes (files must ship with the app),,dense,"DEFERRED to 8.5, where they are implemented and diagnosed"

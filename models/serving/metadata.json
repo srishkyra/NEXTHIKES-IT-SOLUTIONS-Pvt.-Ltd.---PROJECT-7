@@ -1,0 +1,128 @@
+{
+  "artifact_file": "tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib",
+  "artifact_sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+  "config_hash": "3cf87d08db0d43d2a4210e94761b9d784385001bd9f37f971b2a7b6a379826f8",
+  "data_hash": "4f4d5e9a57c3cf3e6658d6009f666633955c14c2d0b6a4bb19475f3400b5c01a",
+  "environment_fingerprint": "313a45ce906610d8bda8ca0e235457e87ab5b015393381016ffcf9054c029446",
+  "library_versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "metrics": {
+    "Brier": {
+      "bootstrap_se": 0.005946615520626982,
+      "ci95_high": 0.1584626894606142,
+      "ci95_low": 0.1353994373802214,
+      "estimate": 0.1468428206733081
+    },
+    "Cohen kappa": {
+      "bootstrap_se": 0.027411466046535694,
+      "ci95_high": 0.5947136932617811,
+      "ci95_low": 0.4904813065718261,
+      "estimate": 0.5420388487168581
+    },
+    "ECE (10 bins)": {
+      "bootstrap_se": 0.009212311257490453,
+      "ci95_high": 0.06529722605543531,
+      "ci95_low": 0.029110676773299506,
+      "estimate": 0.04080208464112119
+    },
+    "F1": {
+      "bootstrap_se": 0.016991212299082174,
+      "ci95_high": 0.7677810335061653,
+      "ci95_low": 0.7030278402934067,
+      "estimate": 0.7347294938917975
+    },
+    "F2": {
+      "bootstrap_se": 0.016579971345552485,
+      "ci95_high": 0.784520823232776,
+      "ci95_low": 0.7199812783357636,
+      "estimate": 0.7512491077801571
+    },
+    "MCC": {
+      "bootstrap_se": 0.02707918768086031,
+      "ci95_high": 0.5955350793912191,
+      "ci95_low": 0.492588196631607,
+      "estimate": 0.5431270655451547
+    },
+    "PR-AUC": {
+      "bootstrap_se": 0.014009384011671303,
+      "ci95_high": 0.8644576308916814,
+      "ci95_low": 0.8103189227645602,
+      "estimate": 0.8365004287219556
+    },
+    "ROC-AUC": {
+      "bootstrap_se": 0.011143168696826416,
+      "ci95_high": 0.8747450287084431,
+      "ci95_low": 0.8324151737650373,
+      "estimate": 0.8534312670397475
+    },
+    "accuracy": {
+      "bootstrap_se": 0.013586021870877141,
+      "ci95_high": 0.8020857954545455,
+      "ci95_low": 0.7496337514417081,
+      "estimate": 0.7764705882352941
+    },
+    "accuracy on automatic labels": {
+      "bootstrap_se": 0.012419902974435541,
+      "ci95_high": 0.9199372056514914,
+      "ci95_low": 0.8713786748730951,
+      "estimate": 0.8958333333333334
+    },
+    "coverage of automatic labels": {
+      "bootstrap_se": 0.015030692364338006,
+      "ci95_high": 0.4885129578878841,
+      "ci95_low": 0.4295200526146971,
+      "estimate": 0.4588235294117647
+    },
+    "false-positive rate": {
+      "bootstrap_se": 0.019207148002522025,
+      "ci95_high": 0.25498575262189677,
+      "ci95_low": 0.1776619925514572,
+      "estimate": 0.21410891089108908
+    },
+    "log-loss": {
+      "bootstrap_se": 0.015902372602296766,
+      "ci95_high": 0.48709135740839565,
+      "ci95_low": 0.424981185731296,
+      "estimate": 0.45658954927765244
+    },
+    "precision": {
+      "bootstrap_se": 0.02360648365851629,
+      "ci95_high": 0.7552133163477538,
+      "ci95_low": 0.6614348817326874,
+      "estimate": 0.7087542087542088
+    },
+    "recall": {
+      "bootstrap_se": 0.01867461774652455,
+      "ci95_high": 0.7996542553191488,
+      "ci95_low": 0.7271024844720496,
+      "estimate": 0.7626811594202898
+    },
+    "specificity": {
+      "bootstrap_se": 0.019207148002522025,
+      "ci95_high": 0.8223380074485428,
+      "ci95_low": 0.7450142473781032,
+      "estimate": 0.7858910891089109
+    }
+  },
+  "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+  "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+  "schema_version": "1.0",
+  "seed": 42,
+  "selected_features": 10000,
+  "source": {
+    "notebook_model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+    "results_sha256": "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e"
+  },
+  "split_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+  "threshold": 0.42,
+  "training_rows": 5436,
+  "uncertain_band": [
+    0.10666666666666667,
+    0.7366666666666667
+  ]
+}

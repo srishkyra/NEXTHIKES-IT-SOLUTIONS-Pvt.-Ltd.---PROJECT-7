@@ -1,0 +1,3 @@
+model,"parameters (published, millions)","FLOPs per epoch per split (training, 6 x parameters x tokens)",hours for 5 splits x 3 epochs (estimate),hours relative to the TextCNN run of 10.4
+BERTweet,135.0,85256318264900.69,0.8657850006721693,15.369772297388382
+DistilBERT,66.0,41680866707284.78,0.4232726669952829,7.5141109009454325

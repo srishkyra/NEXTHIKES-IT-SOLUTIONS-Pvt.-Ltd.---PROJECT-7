@@ -1,0 +1,11 @@
+index,train_shape,valid_shape,n_names,sparse
+meta,"(4349, 19)","(1087, 19)",19,False
+word tfidf,"(4349, 14225)","(1087, 14225)",14225,True
+char tfidf,"(4349, 51188)","(1087, 51188)",51188,True
+counts,"(4349, 10917)","(1087, 10917)",10917,True
+keyword target,"(4349, 1)","(1087, 1)",1,False
+keyword onehot,"(4349, 221)","(1087, 221)",221,True
+keyword family,"(4349, 1)","(1087, 1)",1,False
+keyword flag,"(4349, 1)","(1087, 1)",1,False
+sentiment,"(4349, 5)","(1087, 5)",5,False
+pos and entities,"(4349, 30)","(1087, 30)",30,False

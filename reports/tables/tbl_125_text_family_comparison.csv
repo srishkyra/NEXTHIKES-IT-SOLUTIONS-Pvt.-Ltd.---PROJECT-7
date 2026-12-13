@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,f1_at_0.5,brier,pr_auc_sd,splits
+words only,0.8463,0.8215,0.7135,0.1559,0.0142,15
+characters only,0.8534,0.8358,0.7175,0.1553,0.0109,15
+words and characters,0.8592,0.8413,0.7318,0.1458,0.0131,15

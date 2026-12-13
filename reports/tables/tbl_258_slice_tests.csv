@@ -1,0 +1,49 @@
+data,dimension,rate,groups in the test,tweets in the test,statistic,p,method,effect size,adjusted p,test_id
+sealed test set,region of the location,error rate,8,1360,20.686668786043267,0.004262659146947897,chi-square,0.12333201478971564,0.017050636587791587,11.9-test-1-1
+sealed test set,region of the location,predicted-disaster rate,8,1360,51.647366492164295,6.851421821548379e-09,chi-square,0.1948743307202111,1.3702843643096758e-07,11.9-test-1-2
+sealed test set,region of the location,false-positive rate,4,719,8.259021192149998,0.04095111759292902,chi-square,0.1071765677698678,0.08231844377346015,11.9-test-1-3
+sealed test set,region of the location,false-negative rate,4,465,1.9394719607389574,0.5850640728371401,chi-square,0.06458256299071267,0.6766316428265883,11.9-test-1-4
+sealed test set,United States against other identified places,error rate,2,534,0.26167976036364404,0.6089684785439294,chi-square (continuity-corrected),1.1350841020075964,0.6766316428265883,11.9-test-2-1
+sealed test set,United States against other identified places,predicted-disaster rate,2,534,3.182420248163113,0.07443440255542333,chi-square (continuity-corrected),0.7203419890651565,0.12405733759237221,11.9-test-2-2
+sealed test set,United States against other identified places,false-positive rate,2,293,0.7891837909935018,0.3743470433169065,chi-square (continuity-corrected),0.7591174422963637,0.5686853959946141,11.9-test-2-3
+sealed test set,United States against other identified places,false-negative rate,2,241,4.16944739806212,0.041159221886730074,chi-square (continuity-corrected),2.1236306729264474,0.08231844377346015,11.9-test-2-4
+sealed test set,location given,error rate,2,1360,0.5507383031567156,0.45801618071612094,chi-square (continuity-corrected),0.8934479280628956,0.5725202258951512,11.9-test-3-1
+sealed test set,location given,predicted-disaster rate,2,1360,0.6957259887153135,0.40422356148505134,chi-square (continuity-corrected),1.1091172843223767,0.5686853959946141,11.9-test-3-2
+sealed test set,location given,false-positive rate,2,808,0.06464388972581875,0.7993011682489184,chi-square (continuity-corrected),0.9374728111133668,0.7993011682489184,11.9-test-3-3
+sealed test set,location given,false-negative rate,2,552,0.6322968961569332,0.4265140469959606,chi-square (continuity-corrected),0.8230564003059758,0.5686853959946141,11.9-test-3-4
+sealed test set,location resolved to a place,error rate,2,1360,0.08099781924817738,0.7759497238183553,chi-square (continuity-corrected),1.0487505188875053,0.7993011682489184,11.9-test-4-1
+sealed test set,location resolved to a place,predicted-disaster rate,2,1360,15.589535597570865,7.868887376297387e-05,chi-square (continuity-corrected),1.5639187574671445,0.0005245924917531591,11.9-test-4-2
+sealed test set,location resolved to a place,false-positive rate,2,808,4.405585872152271,0.035821418412338775,chi-square (continuity-corrected),1.4645889718779403,0.08231844377346015,11.9-test-4-3
+sealed test set,location resolved to a place,false-negative rate,2,552,3.8236502161993107,0.050534034876952835,chi-square (continuity-corrected),0.6575044492782282,0.09188006341264153,11.9-test-4-4
+sealed test set,language (the notebook 1 flag),error rate,1,1352,,,not tested (fewer than two groups with 30 tweets),,,
+sealed test set,language (the notebook 1 flag),predicted-disaster rate,1,1352,,,not tested (fewer than two groups with 30 tweets),,,
+sealed test set,language (the notebook 1 flag),false-positive rate,1,804,,,not tested (fewer than two groups with 30 tweets),,,
+sealed test set,language (the notebook 1 flag),false-negative rate,1,548,,,not tested (fewer than two groups with 30 tweets),,,
+sealed test set,length,error rate,4,1360,9.395506159407898,0.024469380433173094,chi-square,0.08311714871992022,0.06991251552335169,11.9-test-6-1
+sealed test set,length,predicted-disaster rate,4,1360,31.983850490290063,5.274641333344145e-07,chi-square,0.1533542862955362,5.274641333344145e-06,11.9-test-6-2
+sealed test set,length,false-positive rate,4,808,12.651177731206552,0.005455019063427614,chi-square,0.1251295256211991,0.018183396878092048,11.9-test-6-3
+sealed test set,length,false-negative rate,4,552,17.196042469641775,0.0006440668729293188,chi-square,0.17650000241019917,0.0032203343646465938,11.9-test-6-4
+out-of-fold training rows,region of the location,error rate,8,5436,5.6944177718111755,0.5758486210868471,chi-square,0.03236569513314446,0.6661568406310491,11.9-oof-1-1
+out-of-fold training rows,region of the location,predicted-disaster rate,8,5436,122.52779400736503,2.2785220678039602e-23,chi-square,0.15013349100972662,4.55704413560792e-22,11.9-oof-1-2
+out-of-fold training rows,region of the location,false-positive rate,8,3231,32.42088717050099,3.3930445817556884e-05,chi-square,0.10017145186143996,9.694413090730538e-05,11.9-oof-1-3
+out-of-fold training rows,region of the location,false-negative rate,8,2205,46.3445047927713,7.491096463565915e-08,chi-square,0.14497557037581185,2.996438585426366e-07,11.9-oof-1-4
+out-of-fold training rows,United States against other identified places,error rate,2,2124,2.147227171221832,0.14282763356510264,chi-square (continuity-corrected),1.1811096678419002,0.2040394765215752,11.9-oof-2-1
+out-of-fold training rows,United States against other identified places,predicted-disaster rate,2,2124,2.854146775761939,0.09113858328970012,chi-square (continuity-corrected),0.8558979357466151,0.16570651507218204,11.9-oof-2-2
+out-of-fold training rows,United States against other identified places,false-positive rate,2,1185,0.260906357732839,0.6094981576594269,chi-square (continuity-corrected),1.0875657072814275,0.6661568406310491,11.9-oof-2-3
+out-of-fold training rows,United States against other identified places,false-negative rate,2,939,2.2539549929419556,0.1332733955873328,chi-square (continuity-corrected),1.2982686016135545,0.2040394765215752,11.9-oof-2-4
+out-of-fold training rows,location given,error rate,2,5436,1.2095300964453228,0.2714252050578184,chi-square (continuity-corrected),1.0834077951653844,0.33928150632227305,11.9-oof-3-1
+out-of-fold training rows,location given,predicted-disaster rate,2,5436,2.1814741214058615,0.13968061726439054,chi-square (continuity-corrected),1.0922788434100652,0.2040394765215752,11.9-oof-3-2
+out-of-fold training rows,location given,false-positive rate,2,3231,1.2596050276960753,0.26172586669278863,chi-square (continuity-corrected),1.1177895461423555,0.33928150632227305,11.9-oof-3-3
+out-of-fold training rows,location given,false-negative rate,2,2205,0.03076782292826764,0.860759376420329,chi-square (continuity-corrected),1.023455023067241,0.8607593764203291,11.9-oof-3-4
+out-of-fold training rows,location resolved to a place,error rate,2,5436,0.22821708133903895,0.6328489985994966,chi-square (continuity-corrected),1.0355428413415608,0.6661568406310491,11.9-oof-4-1
+out-of-fold training rows,location resolved to a place,predicted-disaster rate,2,5436,44.198927486476705,2.9664377136126914e-11,chi-square (continuity-corrected),1.455040600053228,1.9776251424084608e-10,11.9-oof-4-2
+out-of-fold training rows,location resolved to a place,false-positive rate,2,3231,12.82128450518025,0.0003426983681354257,chi-square (continuity-corrected),1.3921210919426268,0.0008567459203385642,11.9-oof-4-3
+out-of-fold training rows,location resolved to a place,false-negative rate,2,2205,12.489509764000973,0.0004092435735367551,chi-square (continuity-corrected),0.6955287540166285,0.0009094301634150113,11.9-oof-4-4
+out-of-fold training rows,language (the notebook 1 flag),error rate,1,5407,,,not tested (fewer than two groups with 30 tweets),,,
+out-of-fold training rows,language (the notebook 1 flag),predicted-disaster rate,1,5407,,,not tested (fewer than two groups with 30 tweets),,,
+out-of-fold training rows,language (the notebook 1 flag),false-positive rate,1,3211,,,not tested (fewer than two groups with 30 tweets),,,
+out-of-fold training rows,language (the notebook 1 flag),false-negative rate,1,2196,,,not tested (fewer than two groups with 30 tweets),,,
+out-of-fold training rows,length,error rate,4,5436,9.939314573353778,0.01908909027972265,chi-square,0.0427600785131489,0.0381781805594453,11.9-oof-6-1
+out-of-fold training rows,length,predicted-disaster rate,4,5436,106.5696459487598,6.004427228522478e-23,chi-square,0.14001579719344504,6.004427228522479e-22,11.9-oof-6-2
+out-of-fold training rows,length,false-positive rate,4,3231,39.34378120197552,1.4676753163733947e-08,chi-square,0.1103492965783259,7.338376581866974e-08,11.9-oof-6-3
+out-of-fold training rows,length,false-negative rate,4,2205,34.69309006293298,1.414391882260873e-07,chi-square,0.12543455541811485,4.714639607536243e-07,11.9-oof-6-4

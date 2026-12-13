@@ -1,0 +1,5 @@
+set,rows,labelled disaster,confident band
+test set,1360,0.43676470588235294,0.4588235294117647
+fixture: edge case,75,0.44,0.36
+fixture: test tweet near a decision boundary or extreme,280,0.4857142857142857,0.525
+fixture: template,145,0.8827586206896552,0.6758620689655173

@@ -1,0 +1,88 @@
+{
+  "files": {
+    "configs/cleaning_config.json": {
+      "bytes": 1535,
+      "role": "cleaning configuration used by clean_for_model",
+      "sha256": "1b0181ebdc9fb91bce3819d9efd40aa853df9405a1af0a7cfb6eb1f7cc51b672"
+    },
+    "configs/handoff_7_to_8.json": {
+      "bytes": 5021,
+      "role": "every choice Section 7 made (feature sets, transformations, text settings)",
+      "sha256": "85f9ddfa91e0f12baf6aff34d3d7cccda9845ab80fbccd4fd1f1bf28203aa8d8"
+    },
+    "configs/state_nb1.json": {
+      "bytes": 59475,
+      "role": "in-memory state of notebook 1 (audit, open items, gate log, decisions)",
+      "sha256": "0455bb4327a8a9c33f8d1154fbdcaf2e3e8ae5a6b4915920bd4c6bcb05a8e2aa"
+    },
+    "configs/stream_ledger.json": {
+      "bytes": 3290,
+      "role": "random-stream ledger",
+      "sha256": "cdd3f56cf9d3bf1f80a1ab3cf15d06681fbb5df76629b6589b1e7cb81eac0f8d"
+    },
+    "data/processed/meta_features.csv": {
+      "bytes": 646303,
+      "role": "meta-features (Section 4.2)",
+      "sha256": "ae53e85dad12665e12d16d24b182cf4ad7c38eb17f4cb87ba90a9367d927e89c"
+    },
+    "data/processed/row_audit.csv": {
+      "bytes": 1547896,
+      "role": "row-level audit of the raw file (Section 3)",
+      "sha256": "e78be9ec3d28fda5b03ad8a1096fdedf9b65f6be0b6759186c284869e9219f0a"
+    },
+    "data/processed/strange_tweets.csv": {
+      "bytes": 53434,
+      "role": "consensus strange tweets (Section 7)",
+      "sha256": "a10d05261d0c1cfe2cf59553c819b279b75bbca19992ecc7006584e1ff3dcaf1"
+    },
+    "data/processed/texts_clean.csv": {
+      "bytes": 2414481,
+      "role": "cleaned text columns (Section 4.3)",
+      "sha256": "092fdb9f44f95d6c6135a871d04b342d1e3bf773279e98a781840608b915c09c"
+    },
+    "data/processed/working.csv": {
+      "bytes": 1940760,
+      "role": "working dataset (all rows, after the Section 4.1 decisions)",
+      "sha256": "01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b"
+    },
+    "data/splits/cv_folds.csv": {
+      "bytes": 118651,
+      "role": "cross-validation folds: 5 x 3 grouped, plus keyword-family folds",
+      "sha256": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+    },
+    "data/splits/test_ids.csv": {
+      "bytes": 6771,
+      "role": "sealed test ids (ids only, never opened before Section 11)",
+      "sha256": "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814"
+    },
+    "data/splits/train_ids.csv": {
+      "bytes": 27094,
+      "role": "training ids (sealed split, Section 4.4)",
+      "sha256": "952b42cee53bf8d0d19338dd842ce6897c553587dc40e097f1ce93cb0dc031c3"
+    },
+    "reports/tables/artifact_registry.json": {
+      "bytes": 60135,
+      "role": "figure and table registry",
+      "sha256": "9f2c8981cec4ee8794d7d477f8677bf74b1ad79874831a65a10d0fa85c3df6a7"
+    },
+    "reports/tables/decision_log.csv": {
+      "bytes": 43424,
+      "role": "every decision, with the evidence behind it",
+      "sha256": "e9fd6a988b1fb6f7363a3c31abcf9e9b8fc9f825383b3b44b974a11dd725d140"
+    },
+    "reports/tables/test_registry.csv": {
+      "bytes": 814565,
+      "role": "every statistical test, with family-wise FDR adjustment",
+      "sha256": "24fa023dde085ead0e11c559aa328b989b8bc39423051dccb3956ee6c0a07e2f"
+    }
+  },
+  "next_free_random_stream": 81,
+  "notebook": "notebook 1 (Sections 1 to 7)",
+  "split": {
+    "folds_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+    "n_test_sealed": 1360,
+    "n_train": 5436,
+    "test_sha256": "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814"
+  },
+  "test_set_opened": 0
+}

@@ -1,0 +1,7 @@
+model,stage 1 random draws,stage 2 Optuna trials,nested inner draws
+mnb,30,0,12
+cnb,30,0,12
+logreg_l2,30,0,12
+linear_svm,30,0,12
+extra_trees,5,12,5
+xgboost,5,12,5

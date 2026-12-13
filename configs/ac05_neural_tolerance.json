@@ -1,0 +1,12 @@
+{
+  "rule": "two runs of the same neural model with different seeds should differ by at most 1.96 x sqrt(2) x the pooled SD across seeds (per split), and that divided by sqrt(15) for the mean of 15 splits",
+  "model": "TextCNN (word2vec init)",
+  "pooled_sd_across_seeds": 0.00674,
+  "tolerance_pr_auc_per_split": 0.02,
+  "tolerance_pr_auc_mean_of_15_splits": 0.005,
+  "same_seed_same_machine_tolerance": 1e-06,
+  "hardware_record": "configs/hardware_record.json",
+  "protocol_sha256": "6ba4b6d6675ec05d808a971c89ec8dbf9c1581c98106e0e1e73e376061b5f17e",
+  "seeds_used": 3,
+  "splits_used": 5
+}

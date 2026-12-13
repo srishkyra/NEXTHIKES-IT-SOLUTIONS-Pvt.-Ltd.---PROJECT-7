@@ -1,0 +1,12 @@
+placeholder,occurrences,tweets with it,single token in the vocabulary of split 1
+<allcaps>,3595,1345,True
+<url>,3084,2629,True
+<hashtag>,2303,1258,True
+<user>,2025,1509,True
+<number>,1697,1040,True
+<repeat>,1575,1333,True
+<elong>,84,80,True
+<smile>,38,37,True
+<sadface>,9,9,True
+<heart>,7,6,True
+<lolface>,6,6,True

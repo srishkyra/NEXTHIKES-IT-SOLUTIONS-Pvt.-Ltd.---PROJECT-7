@@ -1,0 +1,149 @@
+# Continuous integration. Every third-party action is pinned to a commit (the tag is in the comment); the default token is read-only.
+# CI machines have no GPU. Notebook 2 is frozen and has no fast mode, so the notebook job runs the whole notebook on CPU either way;
+# the neural-network parts of Section 10 make that run long (a GPU machine shortens it).
+# The reference predictions were made on the project owner's computer. On another operating system the compiled numerical libraries differ,
+# so CI requires equal labels and probabilities within 1e-9 (the reload check on the owner's own machine stays bitwise).
+# Deployment: the public app runs on Streamlit Community Cloud (Section 12.9), which deploys from GitHub; CI has no deployment job.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      notebook_mode:
+        description: "fast or full: notebook 2 has no fast mode, so both run the complete notebook (long on CPU; no GPU on hosted runners)"
+        type: choice
+        options: [fast, full]
+        default: fast
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.13"
+
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-ci.lock }
+      - run: python -m pip install --require-hashes --no-deps -r requirements-ci.lock
+      - run: ruff check src scripts tests
+      - run: black --check src scripts tests
+      - run: mypy
+      - run: lint-imports
+        env: { PYTHONPATH: src }
+
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }      # gitleaks reads the whole history
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-ci.lock }
+      - run: python -m pip install --require-hashes --no-deps -r requirements-ci.lock
+      - run: bandit -q -r src -ll
+      - run: pip-audit --require-hashes --disable-pip -r requirements.lock
+      - uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-ci.lock }
+      - run: python -m pip install --require-hashes --no-deps -r requirements-ci.lock
+      - run: python -m playwright install --with-deps chromium
+      - name: tests with the coverage gate
+        run: python -m pytest tests -m "not perf" -p no:cacheprovider --cov=tweetclf --cov-branch --cov-fail-under=90 --cov-report=term-missing --junitxml=reports/tests/junit_ci.xml
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: junit, path: reports/tests/junit_ci.xml, if-no-files-found: warn }
+
+  reload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: lean environment with exactly the libraries of the reference run
+        run: |
+          python -m venv .venv-lean
+          python scripts/reload_check.py --print-pins > pins.txt
+          .venv-lean/bin/pip install --quiet -r pins.txt
+      - name: reload in a fresh isolated process (bitwise)
+        run: python scripts/reload_check.py --python .venv-lean/bin/python --tolerance 1e-9 --report reports/reload_report.json
+      - name: reload through the HTTP service
+        run: python scripts/reload_check.py --mode http --start-server --tolerance 1e-9 --report reports/reload_report_http.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: reload-reports, path: "reports/reload_report*.json" }
+
+  notebook:
+    # 3 to 4 hours per run on CPU: only on a manual run (Actions -> ci -> Run workflow), never on a push
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: the notebook environment (the hash-locked list made by `make lock-notebook`)
+        run: |
+          test -f requirements-notebook.lock || { echo "requirements-notebook.lock is missing: run 'make lock-notebook' on the machine that runs the notebook and commit it"; exit 1; }
+          python -m pip install --require-hashes --no-deps -r requirements-notebook.lock
+          python -m pip install nbclient nbformat ipykernel
+          python -m ipykernel install --user --name python3
+      - name: run the notebook twice in fresh copies (AC-04, AC-05)
+        run: >
+          python scripts/reproduce.py --notebook "NextHikes Solutions - Notebook - 2.ipynb"
+          --env NEXTHIKES_FAST_MODE=${{ github.event.inputs.notebook_mode == 'full' && '0' || '1' }}
+          --keep-executed reports/executed
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: notebook-run, path: "reports/reproduce_report.json" }
+
+  docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - uses: aquasecurity/setup-trivy@81e514348e19b6112ce2a7e3ecbafe19c1e1f567 # v0.3.1
+      - name: build the image and verify the container (health, answers, hardening, shutdown, load, contents, Trivy)
+        run: python scripts/container_verify.py --build --require-all --tolerance 1e-9
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: container-report, path: reports/container_report.json }
+
+  consistency:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "${{ env.PYTHON_VERSION }}", cache: pip, cache-dependency-path: requirements-ci.lock }
+      - run: python -m pip install --require-hashes --no-deps -r requirements-ci.lock
+      - name: the locks equal the reference run, the recipe is intact, and the same answer comes however the question is asked
+        run: python -m pytest tests/test_docker_recipe.py tests/test_consistency.py -q -p no:cacheprovider

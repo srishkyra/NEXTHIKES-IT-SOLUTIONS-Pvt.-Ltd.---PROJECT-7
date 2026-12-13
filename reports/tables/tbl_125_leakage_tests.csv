@@ -1,0 +1,9 @@
+test,expectation,observed,passed
+T1 fit on training plus 5 validation rows,LeakageError raised,raised,True
+T2 fit on training plus 1 sealed test id,LeakageError raised,raised,True
+"T3 shuffled labels, selection inside the fold",ROC-AUC within 0.04 of 0.5,0.489,True
+"T4 shuffled labels, selection that sees validation labels",ROC-AUC at least 0.03 above the honest value,0.708,True
+"T5 shuffled labels, keyword encoder",ROC-AUC within 0.04 of 0.5,0.503,True
+T6 independent recomputation of fold 0 (View A),equals the harness ROC-AUC to 1e-9,0.881163 vs 0.881163,True
+T7 no duplicate-group shared by a training and a validation part,0 of 20 splits share a group,0 split(s),True
+T8 the sealed test set is unopened and no sealed id is in the training frame,"0 opens, 0 shared ids","0 opens, 0 shared",True

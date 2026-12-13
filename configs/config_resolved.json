@@ -1,0 +1,11 @@
+{
+  "alpha": 0.05,
+  "cv_folds": 5,
+  "cv_repeats": 3,
+  "fast_mode": true,
+  "n_bootstrap": 2000,
+  "n_permutations": 5000,
+  "raw_filename": "twitter_disaster.xlsx",
+  "seed": 42,
+  "test_size": 0.2
+}

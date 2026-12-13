@@ -1,0 +1,3 @@
+model,single tweet median (ms),single tweet p95 (ms),batch throughput (tweets per second),meets the proposed 50 ms limit,meets the proposed 100 tweets/s limit
+LR-L2,6.403062499884982,7.291470849850157,9466.133002015082,True,True
+"TextCNN (word2vec init) (untrained, same shape)",0.19412499932514038,0.26246904917570635,800.9234318548944,True,True

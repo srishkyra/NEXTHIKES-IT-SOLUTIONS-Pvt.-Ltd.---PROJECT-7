@@ -1,0 +1,118 @@
+{
+  "section": "10 -> 11",
+  "final_model": {
+    "model": "LR-L2",
+    "run": "LR-L2 + sigmoid",
+    "view": "linear_A",
+    "params": {
+      "C": 1.0
+    },
+    "calibration": "sigmoid",
+    "threshold": 0.42,
+    "band_low": 0.1067,
+    "band_high": 0.7367,
+    "objective": "F1",
+    "band_target": 0.9,
+    "cost_ratio_assumption": 3.0
+  },
+  "decision": "keep the selected model; no neural model or blend is adopted",
+  "decision_id": "D-10.9-final-model",
+  "neural_runs": {
+    "TextCNN (scratch embeddings)": {
+      "mean_pr_auc_15_splits": 0.8232,
+      "difference_to_selected": -0.0177,
+      "corrected_se": 0.0041
+    },
+    "BiLSTM (scratch embeddings)": {
+      "mean_pr_auc_15_splits": 0.8185,
+      "difference_to_selected": -0.0225,
+      "corrected_se": 0.0052
+    },
+    "TextCNN (word2vec init)": {
+      "mean_pr_auc_15_splits": 0.8293,
+      "difference_to_selected": -0.0116,
+      "corrected_se": 0.0025
+    },
+    "BiLSTM (word2vec init)": {
+      "mean_pr_auc_15_splits": 0.8249,
+      "difference_to_selected": -0.0161,
+      "corrected_se": 0.0047
+    }
+  },
+  "blend_observation": {
+    "difference_to_selected": 0.0031,
+    "corrected_se": 0.0013,
+    "adjusted_p": 0.0438,
+    "adopted": false
+  },
+  "unseen_keywords_pr_auc": {
+    "best_neural": 0.7727,
+    "selected": 0.7943
+  },
+  "neural_tolerance_file": "configs/ac05_neural_tolerance.json",
+  "neural_tolerance_sha256": "82e25bac8229d31757e2eff852a6429c103350c109446ddba44155b5cee55435",
+  "neural_protocol_sha256": "6ba4b6d6675ec05d808a971c89ec8dbf9c1581c98106e0e1e73e376061b5f17e",
+  "hardware_record": "configs/hardware_record.json",
+  "tier_c": {
+    "status": "written, not executed",
+    "protocol_file": "configs/tier_c_protocol.json"
+  },
+  "latency_on_development_machine": {
+    "LR-L2": {
+      "single tweet median (ms)": 6.4,
+      "single tweet p95 (ms)": 7.29,
+      "batch throughput (tweets per second)": 9466.13
+    },
+    "TextCNN (word2vec init) (untrained, same shape)": {
+      "single tweet median (ms)": 0.19,
+      "single tweet p95 (ms)": 0.26,
+      "batch throughput (tweets per second)": 800.92
+    }
+  },
+  "ac10_status": "limits unchanged and still proposed; to be confirmed on the serving machine in Section 12",
+  "acceptance_criteria_sha256": "b130ca6f9bd2cf1afb1a45d000c96068feeb2eba19d18ff8feb3f6a5d7df5be2",
+  "data_hash": "4f4d5e9a57c3cf3e6658d6009f666633955c14c2d0b6a4bb19475f3400b5c01a",
+  "split_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+  "test_set_sealed": true,
+  "test_set_opened_count": 0,
+  "next_free_random_stream": 224,
+  "section_10_gates": {
+    "10.1": {
+      "checks": 8,
+      "passed": 8
+    },
+    "10.2": {
+      "checks": 8,
+      "passed": 8
+    },
+    "10.3": {
+      "checks": 7,
+      "passed": 7
+    },
+    "10.4": {
+      "checks": 7,
+      "passed": 7
+    },
+    "10.5": {
+      "checks": 8,
+      "passed": 8
+    },
+    "10.6": {
+      "checks": 8,
+      "passed": 8
+    },
+    "10.7": {
+      "checks": 8,
+      "passed": 8
+    },
+    "10.8": {
+      "checks": 7,
+      "passed": 7
+    }
+  },
+  "to_do_in_section_11": [
+    "open the sealed test set once (TEST_GUARD), after fitting the selected model on all training rows",
+    "apply the locked operating point and the locked limits of AC-07 to AC-09 and report each against its limit",
+    "report intervals and the gaps of AC-08; no model or threshold changes after the test set is opened"
+  ]
+}

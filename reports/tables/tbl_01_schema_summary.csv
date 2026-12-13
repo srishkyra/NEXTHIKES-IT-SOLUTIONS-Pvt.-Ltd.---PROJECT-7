@@ -1,0 +1,6 @@
+column,dtype,non_null,missing,missing_pct,unique,example
+id,int64,7613,0,0.0,7613,1
+keyword,str,7552,61,0.8,221,ablaze
+location,object,5079,2534,33.29,3293,Birmingham
+text,str,7613,0,0.0,7503,Our Deeds are the Reason of this #earthquake May ALLAH Forgi
+target,int64,7613,0,0.0,2,1

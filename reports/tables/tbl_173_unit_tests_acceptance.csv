@@ -1,0 +1,7 @@
+section,test,passed,detail
+9.11,the rounding helpers floor and ceil to 0.01 without floating-point slips,True,
+9.11,"the F1 floor of AC-07 reproduces from the interval, the two sample sizes and the rule written out by hand",True,floor 0.71
+9.11,the acceptance file on disk has the recorded hash and contains every locked and proposed limit,True,13 limits
+9.11,the acceptance file reads back with the five criteria in order and the same F1 floor,True,
+9.11,no limit is impossible: every cross-validated estimate passes its own floor or ceiling,True,
+9.11,the hand-off file reloads with the same operating point and the hash of the acceptance file,True,

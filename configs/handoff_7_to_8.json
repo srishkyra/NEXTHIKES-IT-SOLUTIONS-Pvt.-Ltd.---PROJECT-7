@@ -1,0 +1,223 @@
+{
+  "baselines_untuned_logistic_oof": {
+    "keyword": {
+      "f1_at_0.5": 0.6301,
+      "pr_auc": 0.709,
+      "roc_auc": 0.7755,
+      "roc_auc_high": 0.7885,
+      "roc_auc_low": 0.7633
+    },
+    "meta": {
+      "f1_at_0.5": 0.5738,
+      "pr_auc": 0.6336,
+      "roc_auc": 0.7202,
+      "roc_auc_high": 0.7337,
+      "roc_auc_low": 0.7067
+    },
+    "meta+keyword": {
+      "f1_at_0.5": 0.6805,
+      "pr_auc": 0.7637,
+      "roc_auc": 0.8086,
+      "roc_auc_high": 0.82,
+      "roc_auc_low": 0.797
+    },
+    "meta+tfidf": {
+      "f1_at_0.5": 0.6985,
+      "pr_auc": 0.8149,
+      "roc_auc": 0.8361,
+      "roc_auc_high": 0.8476,
+      "roc_auc_low": 0.8249
+    },
+    "meta+tfidf+keyword": {
+      "f1_at_0.5": 0.7244,
+      "pr_auc": 0.8218,
+      "roc_auc": 0.847,
+      "roc_auc_high": 0.8582,
+      "roc_auc_low": 0.8362
+    },
+    "tfidf": {
+      "f1_at_0.5": 0.7071,
+      "pr_auc": 0.8229,
+      "roc_auc": 0.8447,
+      "roc_auc_high": 0.8557,
+      "roc_auc_low": 0.8341
+    },
+    "tfidf+keyword": {
+      "f1_at_0.5": 0.7187,
+      "pr_auc": 0.8113,
+      "roc_auc": 0.8427,
+      "roc_auc_high": 0.854,
+      "roc_auc_low": 0.8319
+    }
+  },
+  "collinear_groups": [
+    [
+      "has_hashtag",
+      "n_hashtags"
+    ],
+    [
+      "has_location",
+      "location_usable"
+    ],
+    [
+      "has_mention",
+      "n_mentions"
+    ],
+    [
+      "has_url",
+      "n_urls"
+    ],
+    [
+      "n_chars",
+      "n_words"
+    ]
+  ],
+  "feature_sets": {
+    "linear": [
+      "n_chars",
+      "avg_word_len",
+      "has_url",
+      "has_hashtag",
+      "has_mention",
+      "is_retweet",
+      "upper_ratio",
+      "n_allcaps_words",
+      "n_exclamations",
+      "n_questions",
+      "n_digits",
+      "n_elongated_words",
+      "nonascii_ratio",
+      "lexical_diversity",
+      "stopword_ratio",
+      "keyword_missing",
+      "keyword_in_text",
+      "has_location",
+      "has_encoding_artefact",
+      "has_html_entity",
+      "has_qmark_run",
+      "is_truncated"
+    ],
+    "meta_columns_for_8_1": [
+      "n_chars",
+      "avg_word_len",
+      "has_url",
+      "has_hashtag",
+      "has_mention",
+      "is_retweet",
+      "upper_ratio",
+      "n_allcaps_words",
+      "n_exclamations",
+      "n_questions",
+      "n_digits",
+      "n_elongated_words",
+      "nonascii_ratio",
+      "lexical_diversity",
+      "stopword_ratio",
+      "keyword_missing",
+      "keyword_in_text",
+      "has_location",
+      "has_encoding_artefact",
+      "has_html_entity",
+      "has_qmark_run",
+      "is_truncated",
+      "avg_word_len^2",
+      "n_allcaps_words^2",
+      "n_exclamations^2",
+      "stopword_ratio^2"
+    ],
+    "tree": [
+      "n_chars",
+      "n_words",
+      "avg_word_len",
+      "n_urls",
+      "has_url",
+      "n_hashtags",
+      "has_hashtag",
+      "n_mentions",
+      "has_mention",
+      "is_retweet",
+      "upper_ratio",
+      "n_allcaps_words",
+      "n_exclamations",
+      "n_questions",
+      "n_digits",
+      "n_elongated_words",
+      "nonascii_ratio",
+      "lexical_diversity",
+      "stopword_ratio",
+      "keyword_missing",
+      "keyword_in_text",
+      "has_location",
+      "location_usable",
+      "has_encoding_artefact",
+      "has_html_entity",
+      "has_qmark_run",
+      "is_truncated"
+    ]
+  },
+  "keyword_encoding": {
+    "inner_folds": 5,
+    "method": "out-of-fold smoothed target encoding",
+    "smoothing": 20
+  },
+  "label_noise_note": "differences smaller than the noise band from Section 3 are unresolved",
+  "next_free_random_stream": 81,
+  "not_used": [
+    "cluster membership (7.6)",
+    "outlier removal (7.7)",
+    "location (3.6)",
+    "data-defect flags as features (7.9)"
+  ],
+  "split": {
+    "cv": "5 folds x 3 repeats, stratified, grouped by split_group",
+    "folds_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+    "n_test_sealed": 1360,
+    "n_train": 5436,
+    "test_sha256": "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814"
+  },
+  "strange_tweets": {
+    "consensus_tweets": 66,
+    "file": "data/processed/strange_tweets.csv",
+    "sha256": "a10d05261d0c1cfe2cf59553c819b279b75bbca19992ecc7006584e1ff3dcaf1"
+  },
+  "text": {
+    "lsa_components": 100,
+    "lsa_stability": 0.3998763080835054,
+    "tfidf_starting_point": {
+      "max_df": 1.0,
+      "min_df": 2,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "stop_words": null,
+      "sublinear_tf": true
+    },
+    "topic_model": {
+      "coherence_measure": "npmi",
+      "model": "NMF",
+      "seed": 1979419157,
+      "stable_topics": 13,
+      "topics": 15
+    }
+  },
+  "transformations": {
+    "interactions": [],
+    "log1p": [
+      "n_allcaps_words",
+      "n_exclamations",
+      "n_questions",
+      "n_digits"
+    ],
+    "squared_terms": [
+      "avg_word_len",
+      "n_allcaps_words",
+      "n_exclamations",
+      "stopword_ratio"
+    ]
+  },
+  "views": {
+    "A": "text and meta-features, no keyword (primary; the final model must hold up here)",
+    "B": "adds the keyword (always reported beside A)"
+  }
+}

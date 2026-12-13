@@ -1,0 +1,109 @@
+{
+  "section": "9 -> 10",
+  "operating_point": {
+    "model": "LR-L2",
+    "run": "LR-L2 + sigmoid",
+    "view": "linear_A",
+    "params": {
+      "C": 1.0
+    },
+    "calibration": "sigmoid",
+    "threshold": 0.42,
+    "band_low": 0.1067,
+    "band_high": 0.7367,
+    "objective": "F1",
+    "band_target": 0.9,
+    "cost_ratio_assumption": 3.0
+  },
+  "benchmark_to_beat": {
+    "protocol": "15 grouped splits (3 repeats x 5 folds), the same splits as Section 9",
+    "cv_pr_auc": 0.841,
+    "cv_pr_auc_interval_cluster_bootstrap": [
+      0.8248,
+      0.8538
+    ],
+    "cv_f1_at_operating_threshold": 0.7412,
+    "cv_f1_interval": [
+      0.7267,
+      0.7574
+    ],
+    "cv_brier": 0.1445,
+    "cv_log_loss": 0.4526,
+    "one_se_rule": "a neural model is preferred only if it beats the selected model by more than its corrected SE",
+    "ceiling_comment": "SGD-log, LinearSVM and MultinomialNB are within one critical difference of the selected model"
+  },
+  "stress_to_repeat_in_section_10": {
+    "unseen_keyword_f1": 0.6997,
+    "keyword_removed_f1_drop": 0.0456
+  },
+  "acceptance_criteria_file": "configs/acceptance_criteria.yaml",
+  "acceptance_criteria_sha256": "b130ca6f9bd2cf1afb1a45d000c96068feeb2eba19d18ff8feb3f6a5d7df5be2",
+  "data_hash": "4f4d5e9a57c3cf3e6658d6009f666633955c14c2d0b6a4bb19475f3400b5c01a",
+  "split_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+  "test_set_sealed": true,
+  "test_set_opened_count": 0,
+  "section_9_gates": {
+    "9.1": {
+      "checks": 6,
+      "passed": 6,
+      "timestamp_utc": "2026-12-12T17:20:48+00:00"
+    },
+    "9.2": {
+      "checks": 7,
+      "passed": 7,
+      "timestamp_utc": "2026-12-12T17:34:17+00:00"
+    },
+    "9.3": {
+      "checks": 6,
+      "passed": 6,
+      "timestamp_utc": "2026-12-12T17:34:17+00:00"
+    },
+    "9.4": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-12T18:47:00+00:00"
+    },
+    "9.5": {
+      "checks": 9,
+      "passed": 9,
+      "timestamp_utc": "2026-12-12T18:47:14+00:00"
+    },
+    "9.6": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-12T18:50:28+00:00"
+    },
+    "9.7": {
+      "checks": 8,
+      "passed": 8,
+      "timestamp_utc": "2026-12-12T18:55:03+00:00"
+    },
+    "9.8": {
+      "checks": 9,
+      "passed": 9,
+      "timestamp_utc": "2026-12-12T18:55:26+00:00"
+    },
+    "9.9": {
+      "checks": 10,
+      "passed": 10,
+      "timestamp_utc": "2026-12-12T18:56:58+00:00"
+    },
+    "9.10": {
+      "checks": 9,
+      "passed": 9,
+      "timestamp_utc": "2026-12-12T18:57:11+00:00"
+    }
+  },
+  "next_free_random_stream": 221,
+  "tier_c_neural_status": "written in Section 10 and marked not executed where the packages are not installed",
+  "skipped_earlier": [
+    [
+      "8.1",
+      "sentence-transformer embeddings (optional)"
+    ],
+    [
+      "8.5",
+      "pretrained Twitter GloVe vectors"
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+scenario,outcome,refused as expected
+one byte of the model file changed,refused: the model file does not match the hash in metadata.json,True
+the pinned hash does not match,refused: the model file does not match the pinned hash,True
+the metadata has another schema version,"refused: metadata schema '9.9', this code reads '1.0'",True
+the metadata misses a required field,refused: metadata.json is incomplete: ['threshold'],True
+the metadata points outside the folder,refused: artifact_file must be a plain file name,True
+the model file is missing,refused: /var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/tmpdqbbj2qw/m/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib not found,True
+a library version differs (strict mode),"refused: scikit-learn: model exported with 0.0.1, running 1.9.1",True

@@ -1,0 +1,10 @@
+section,test,passed,detail
+10.3,"TextCNN: gives one finite logit per tweet, and padding the batch from 20 to 80 columns changes no logit (largest change 2.6e-08)",True,
+10.3,TextCNN: a tweet scored alone gets the same logit as in a batch (largest difference 7.5e-09),True,
+10.3,"TextCNN: after one backward pass every parameter has a gradient, the padding row of the embedding gets none, and its row stays zero",True,
+10.3,"BiLSTM: gives one finite logit per tweet, and padding the batch from 20 to 80 columns changes no logit (largest change 0.0e+00)",True,
+10.3,BiLSTM: a tweet scored alone gets the same logit as in a batch (largest difference 1.1e-08),True,
+10.3,"BiLSTM: after one backward pass every parameter has a gradient, the padding row of the embedding gets none, and its row stays zero",True,
+10.3,the same seed gives identical starting weights and another seed does not; dropout is active in training mode and off in evaluation mode,True,
+10.3,"an initial embedding matrix is honoured for every word, and the padding row is still zero (tier B uses this)",True,
+10.3,"the parameter counts equal the formulas (convolutions 3 kernels of 2, 3 and 4 tokens; BiLSTM two directions of 4 gates)",True,

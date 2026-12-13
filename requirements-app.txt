@@ -1,0 +1,4 @@
+# The web service: the lean inference runtime plus Flask and gunicorn.
+-r requirements-inference.txt
+flask>=3.0,<4
+gunicorn>=22

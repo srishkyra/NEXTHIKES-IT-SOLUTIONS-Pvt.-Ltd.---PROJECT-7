@@ -1,0 +1,9 @@
+section,test,passed,detail
+9.6,SMOTE balances the classes by adding exactly the missing minority rows,True,4349 -> 5170
+9.6,undersampling balances the classes by removing majority rows only,True,
+9.6,every synthetic SMOTE row lies inside the range of the real minority rows in every column,True,
+9.6,the original fit rows come first and are unchanged after SMOTE,True,
+9.6,"the validation matrix of the fold is untouched by resampling (same rows, same shape as the fold cache)",True,
+9.6,"SMOTE is used only on the dense tree views: the linear text view is more than 98% empty, and the tree view is at least 10 times denser",True,"linear density 0.0110, tree density 0.471, ratio 43"
+9.6,every resampled run has a prediction for every training row and one registry line,True,
+9.6,the same resampler seed gives the same resampled rows (reproducible),True,

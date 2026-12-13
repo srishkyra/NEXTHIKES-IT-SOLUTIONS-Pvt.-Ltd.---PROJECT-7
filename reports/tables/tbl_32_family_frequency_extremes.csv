@@ -1,0 +1,21 @@
+rank,most frequent family,rows (top),least frequent family,rows (bottom)
+1,bomb,137,threat,7
+2,bush fires,103,radiation emergency,8
+3,ablaze,85,epicentre,9
+4,dead,85,sandstorm,12
+5,destroy,82,razed,13
+6,evacuate,82,loud bang,14
+7,drown,81,mayhem,17
+8,flood,80,battle,17
+9,body bag,79,refugees,18
+10,explode,79,outbreak,18
+11,fatal,79,engulfed,18
+12,derail,78,war zone,19
+13,injured,78,typhoon,19
+14,screamed,77,rubble,19
+15,bridge collapse,74,hellfire,19
+16,wreck,74,volcano,20
+17,buildings burning,72,pandemonium,20
+18,demolish,71,tsunami,21
+19,survive,69,seismic,21
+20,weapon,63,oil spill,21

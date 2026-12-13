@@ -1,0 +1,49 @@
+{
+  "section": "8 -> 9",
+  "views": {
+    "linear_A": {
+      "builder": "models/artifacts/feature_builder_linear_A.joblib",
+      "families": "text",
+      "columns": 10000,
+      "matrix_sha256": "d49ae52eed8abfbdbe8d4f08a929b0292735c329bca4841a86b54f35867b7485"
+    },
+    "linear_B": {
+      "builder": "models/artifacts/feature_builder_linear_B.joblib",
+      "families": "text + keyword (family-level encoding)",
+      "columns": 10001,
+      "matrix_sha256": "decdfc3cde21b5058e6f13dc430451278bbe92027fb47362df808060d427dfbb"
+    },
+    "tree_A": {
+      "builder": "models/artifacts/feature_builder_tree_A.joblib",
+      "families": "meta + text_top + lsa + embeddings + sentiment + pos_entity",
+      "columns": 554,
+      "matrix_sha256": "2b12580ae9a35124002ad0ea37a89b922c9479977dd66823158886f825281ed7"
+    },
+    "tree_B": {
+      "builder": "models/artifacts/feature_builder_tree_B.joblib",
+      "families": "meta + text_top + lsa + embeddings + sentiment + pos_entity + keyword (family-level encoding)",
+      "columns": 555,
+      "matrix_sha256": "7730af4f2ee0c17c0f54fa370a2e0c43269481c55c7e899bc6afbe6fdc853f00"
+    }
+  },
+  "primary_view": "A",
+  "use_B_only_as_comparison": true,
+  "linear_view_for": "logistic regression, linear SVM, naive Bayes",
+  "tree_view_for": "random forest, gradient boosting",
+  "unit_tests": {
+    "passed": 79,
+    "total": 79
+  },
+  "skipped": [
+    [
+      "8.1",
+      "sentence-transformer embeddings (optional)",
+      "pip install sentence-transformers"
+    ],
+    [
+      "8.5",
+      "pretrained Twitter GloVe vectors",
+      "no glove.twitter.27B file in data/raw, and the workspace could not download one"
+    ]
+  ]
+}

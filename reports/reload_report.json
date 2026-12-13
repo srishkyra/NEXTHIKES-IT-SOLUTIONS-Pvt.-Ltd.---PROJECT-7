@@ -1,0 +1,58 @@
+{
+  "artifact_sha256_of_file": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+  "command": "python -I scripts/reload_check.py --child ...",
+  "executable": "/Users/kyra/Downloads/Project - 7/.venv-lean/bin/python",
+  "failures": [],
+  "hash_probe": 5069006601059519840,
+  "libraries": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "mode": "process",
+  "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+  "parent_hash_probe": 4924856221073885031,
+  "passed": true,
+  "policy_path": {
+    "rejected": 3,
+    "repaired": 20,
+    "repaired_label_equal": 20,
+    "unchanged": 1837,
+    "unchanged_bitwise_equal": 1837
+  },
+  "python_flags": {
+    "hash_randomization": 1,
+    "isolated": 1
+  },
+  "returncode": 0,
+  "scored": {
+    "fixtures": {
+      "bad_rows": [],
+      "bitwise_equal": 500,
+      "labels_equal": 500,
+      "largest_difference": 0.0,
+      "rows": 500,
+      "tolerance": 0.0
+    },
+    "test set": {
+      "bad_rows": [],
+      "bitwise_equal": 1360,
+      "labels_equal": 1360,
+      "largest_difference": 0.0,
+      "rows": 1360,
+      "tolerance": 0.0
+    }
+  },
+  "seconds": 2.57,
+  "thread_pools": [
+    {
+      "api": "openmp",
+      "threads": 3
+    }
+  ],
+  "tolerance": 0.0,
+  "warnings": [],
+  "working_folder": "/private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/reload-check-v7m08vl4"
+}

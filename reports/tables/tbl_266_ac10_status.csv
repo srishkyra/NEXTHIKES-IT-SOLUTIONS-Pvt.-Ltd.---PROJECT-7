@@ -1,0 +1,3 @@
+criterion,locked limit,direction,measured,95% interval,worst case in the measurement,margin (limit / measured),status
+"p95 latency per tweet, one tweet per call (ms)",50.0,at most,10.385548249999998,9.71 to 11.40,11.39894359374999,4.81438233171754,met
+"batch throughput, lowest of the batch sizes 1, 32 and 256 (tweets per second, slowest repeat)",100.0,at least,149.39994704817389,slowest repeat 144,143.71544511451634,1.4939994704817388,met

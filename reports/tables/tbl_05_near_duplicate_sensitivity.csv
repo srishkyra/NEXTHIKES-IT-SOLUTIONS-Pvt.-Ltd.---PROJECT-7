@@ -1,0 +1,4 @@
+jaccard_threshold,similar_pairs,groups_with_2plus_rows,rows_in_those_groups,largest_group,groups_with_label_disagreement
+0.7,844,215,643,16,44
+0.8,511,169,456,16,24
+0.9,153,59,154,12,9

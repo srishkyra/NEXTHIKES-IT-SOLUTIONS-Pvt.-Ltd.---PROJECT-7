@@ -1,0 +1,106 @@
+{
+  "passed": 20,
+  "total": 20,
+  "checks": [
+    {
+      "check": "the page loads with its title and heading",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the first tab is selected and the other panels are hidden",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "an empty submission shows a message and no result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the clear disaster example is labelled a disaster without review, with gold words",
+      "passed": true,
+      "detail": "{'verdict': 'Disaster', 'review': False, 'now': 0.9656, 'fact': '96.6%', 'gold': 8, 'blue': 1}"
+    },
+    {
+      "check": "the clear non-disaster example is labelled not a disaster without review, with blue words",
+      "passed": true,
+      "detail": "{'verdict': 'Not a disaster', 'review': False, 'now': 0.1041, 'fact': '10.4%', 'gold': 5, 'blue': 9}"
+    },
+    {
+      "check": "the ambiguous metaphor lands in the uncertain band and is sent to a person",
+      "passed": true,
+      "detail": "{'verdict': 'Disaster', 'review': True, 'now': 0.5483, 'fact': '54.8%', 'gold': 5, 'blue': 7}"
+    },
+    {
+      "check": "the gauge value equals the printed probability for all three examples",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ctrl+Enter submits from the text box",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the arrow keys move between tabs and show the matching panel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the focused tab shows a visible outline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "markup in a tweet is shown as text and never runs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the batch tab scores the file and summarises it",
+      "passed": true,
+      "detail": "{'Rows scored': '4', 'Rejected (not scorable)': '1', 'Labelled a disaster': '1', 'Need a person to check': '1'}"
+    },
+    {
+      "check": "the downloaded CSV is complete and formula cells start with an apostrophe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "submitting the batch form without a file shows a message",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the About tab lists the test metrics with intervals and the limitations",
+      "passed": true,
+      "detail": "11 metrics, 6 limitations"
+    },
+    {
+      "check": "the About tab names the model that is running",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "axe finds no violation on the three tabs and on the phone layout",
+      "passed": true,
+      "detail": "{\"one tweet with a result\": [], \"one tweet with a result (rules run)\": 47, \"batch with a result\": [], \"batch with a result (rules run)\": 41, \"about\": [], \"about (rules run)\": 45, \"phone width\": []}"
+    },
+    {
+      "check": "axe ran a real rule set (colour contrast included) on every tab",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "the phone layout has no horizontal scrolling",
+      "passed": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "check": "no console error, warning, page error or CSP violation occurred during the whole session",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

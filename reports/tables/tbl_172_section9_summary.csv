@@ -1,0 +1,11 @@
+measure,value
+Selected model (one-standard-error rule),"LR-L2, view A, C = 1.0"
+Cross-validated PR-AUC (15 splits),0.841
+"Cross-validated PR-AUC, cluster-bootstrap 95% interval",0.825 to 0.854
+Calibration,sigmoid (Brier 0.145)
+Threshold and uncertain band,0.42; 0.11 to 0.74
+"F1 at the threshold, 95% interval","0.741 [0.727, 0.757]"
+F1 on unseen keyword families,0.700
+F1 with the keyword removed (refitted),0.701
+Train-to-validation PR-AUC gap,0.087
+Single-tweet p95 latency on this machine (ms),11.2

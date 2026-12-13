@@ -1,0 +1,2 @@
+# Accepted Trivy findings, one identifier per line, each with the reason and the person who accepted it.
+# The file is empty on purpose: a finding is fixed by updating the base image (make pin-base) or a locked package (make lock).

@@ -1,0 +1,9 @@
+section,test,passed,detail
+10.4,training split 1 again with the same seed reproduces the stored probabilities (to the tolerance of 10.1) and the same best epoch,True,largest difference 0.0e+00
+10.4,"in all 15 splits the inner validation rows (the only rows early stopping sees) share no group with the inner training rows, are 8% to 12% of the fit rows, and keep the class mix within 0.03",True,
+10.4,"early stopping restored the best epoch in every split: the best epoch has the highest inner PR-AUC, and training ran exactly patience epochs past it or to the epoch limit",True,
+10.4,"every training row has a predicted probability in every repeat, all strictly between 0 and 1",True,
+10.4,the PR-AUC of every split in the run table is reproduced from the stored out-of-fold probabilities,True,
+10.4,"the run is registered once with 15 splits and its protocol hash, in the registry, the run log and the runs file",True,
+10.4,the 15 split seeds are distinct and follow from the first claimed training seed,True,
+10.4,learning happens: the training loss falls over the first three epochs in every split,True,

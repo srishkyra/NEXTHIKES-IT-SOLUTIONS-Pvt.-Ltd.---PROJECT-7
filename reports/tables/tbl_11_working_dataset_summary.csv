@@ -1,0 +1,9 @@
+item,value
+Rows in the working dataset,"6,796"
+Non-disaster / disaster,"4,039 (59.4%) / 2,757 (40.6%)"
+Split groups,"6,509 (largest 16 rows)"
+Tweets with a keyword,"6,746 (99.3%)"
+Keyword families,144
+Tweets with usable location text,"4,350 (64.0%)"
+Labels changed by majority vote,15
+Working file SHA-256,01724685ba4e36a2c82f0c573ac066f7123d939b7f9151cfa54eab3839323e0b

@@ -1,0 +1,73 @@
+comparison,side,term,z,errors containing it,others containing it,survives the family-wise threshold
+all errors against correct predictions,over-represented in the errors,appears,3.4867667488013434,14,3,False
+all errors against correct predictions,over-represented in the errors,appears to,3.344389321526063,13,3,False
+all errors against correct predictions,over-represented in the errors,in what,3.344389321526063,13,3,False
+all errors against correct predictions,over-represented in the errors,bang nearby,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,be blast,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,heard loud,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,blast of,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,of wind,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,unconfirmed,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,unconfirmed just,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,neighbour's ass,3.343502320318247,13,3,False
+all errors against correct predictions,over-represented in the errors,neighbour's,3.343502320318247,13,3,False
+all errors against correct predictions,under-represented in the errors,the,-4.750939670089273,98,326,False
+all errors against correct predictions,under-represented in the errors,user,-4.307903767731034,93,300,False
+all errors against correct predictions,under-represented in the errors,and,-3.7908225149980197,46,175,False
+all errors against correct predictions,under-represented in the errors,for,-3.777232786571808,24,116,False
+all errors against correct predictions,under-represented in the errors,in,-3.709988054482985,75,242,False
+all errors against correct predictions,under-represented in the errors,with,-3.1909519346762414,16,80,False
+all errors against correct predictions,under-represented in the errors,are,-3.1738746797090323,9,59,False
+all errors against correct predictions,under-represented in the errors,on,-3.0439058596561868,29,113,False
+all errors against correct predictions,under-represented in the errors,you,-2.9960012998398597,17,81,False
+all errors against correct predictions,under-represented in the errors,of,-2.889227421661113,71,212,False
+all errors against correct predictions,under-represented in the errors,up,-2.8872906774219977,6,45,False
+all errors against correct predictions,under-represented in the errors,this,-2.731018923526192,16,71,False
+false positives against true negatives,over-represented in the errors,news,3.723779609466066,17,3,False
+false positives against true negatives,over-represented in the errors,ass,3.2893930083772753,14,3,False
+false positives against true negatives,over-represented in the errors,heard,3.2023464980946903,13,2,False
+false positives against true negatives,over-represented in the errors,loud bang,3.1889244556428364,13,2,False
+false positives against true negatives,over-represented in the errors,from,3.1851932352617705,27,18,False
+false positives against true negatives,over-represented in the errors,from my,3.1348000335261417,13,3,False
+false positives against true negatives,over-represented in the errors,wind,3.0861404687878164,13,1,False
+false positives against true negatives,over-represented in the errors,breaking,3.072314592242742,13,1,False
+false positives against true negatives,over-represented in the errors,nearby,3.0161042921832943,13,1,False
+false positives against true negatives,over-represented in the errors,bang,3.0054380630274014,13,4,False
+false positives against true negatives,over-represented in the errors,just heard,2.9990793572162513,13,1,False
+false positives against true negatives,over-represented in the errors,loud,2.838178829474645,13,5,False
+false positives against true negatives,under-represented in the errors,user,-6.68340381085035,44,218,True
+false positives against true negatives,under-represented in the errors,and,-6.240159827252578,12,132,False
+false positives against true negatives,under-represented in the errors,the,-5.037884877189576,59,212,False
+false positives against true negatives,under-represented in the errors,you,-4.908635764686082,4,76,False
+false positives against true negatives,under-represented in the errors,my,-4.527317279957894,15,92,False
+false positives against true negatives,under-represented in the errors,it,-3.876199797134628,8,62,False
+false positives against true negatives,under-represented in the errors,your,-3.523063067920922,0,39,False
+false positives against true negatives,under-represented in the errors,with,-3.5227931065896105,10,61,False
+false positives against true negatives,under-represented in the errors,to,-3.445891118319992,43,141,False
+false positives against true negatives,under-represented in the errors,are,-3.4315552848506403,3,41,False
+false positives against true negatives,under-represented in the errors,up,-3.408844345597709,1,36,False
+false positives against true negatives,under-represented in the errors,like,-3.367036505235725,4,42,False
+false negatives against true positives,over-represented in the errors,my,3.252254518644077,19,6,False
+false negatives against true positives,over-represented in the errors,you,2.490469362315393,13,5,False
+false negatives against true positives,over-represented in the errors,like,2.346230455163253,11,4,False
+false negatives against true positives,over-represented in the errors,if,2.1824047327131986,9,3,False
+false negatives against true positives,over-represented in the errors,get,1.99721277353453,7,2,False
+false negatives against true positives,over-represented in the errors,your,1.9915680982558233,7,2,False
+false negatives against true positives,over-represented in the errors,me,1.9534677217591239,9,4,False
+false negatives against true positives,over-represented in the errors,to get,1.8900175780733868,5,0,False
+false negatives against true positives,over-represented in the errors,looks,1.8512864038401184,5,0,False
+false negatives against true positives,over-represented in the errors,mudslide,1.7824013513457742,5,0,False
+false negatives against true positives,over-represented in the errors,don't,1.7514816204915094,7,3,False
+false negatives against true positives,over-represented in the errors,but,1.7459659678738388,10,6,False
+false negatives against true positives,under-represented in the errors,in,-7.298838207964619,21,157,True
+false negatives against true positives,under-represented in the errors,of,-6.01344897612151,16,118,True
+false negatives against true positives,under-represented in the errors,at,-3.651185651924176,4,42,False
+false negatives against true positives,under-represented in the errors,the,-3.191340795437019,39,114,False
+false negatives against true positives,under-represented in the errors,news,-3.1013190405675113,0,28,False
+false negatives against true positives,under-represented in the errors,for,-3.0572005561685804,9,47,False
+false negatives against true positives,under-represented in the errors,fires,-2.8196454610292823,1,22,False
+false negatives against true positives,under-represented in the errors,more,-2.758773806555685,1,21,False
+false negatives against true positives,under-represented in the errors,fire,-2.6411881844843914,3,24,False
+false negatives against true positives,under-represented in the errors,after,-2.56253247332012,3,23,False
+false negatives against true positives,under-represented in the errors,police,-2.5399669750338076,0,18,False
+false negatives against true positives,under-represented in the errors,from,-2.502435434063493,7,32,False

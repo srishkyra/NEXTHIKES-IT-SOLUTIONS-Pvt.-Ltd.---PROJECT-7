@@ -1,0 +1,7 @@
+estimate,value,95% interval,how to read it
+Repeated-text groups with unanimous labels,76.0%,"[71.2%, 80.2%]",263 of 346 groups (Wilson CI)
+Pairwise label agreement between copies,86.8%,"[79.8%, 92.3%]",Group-level bootstrap
+Implied label-noise rate (independent flips),7.1%,"[4.0%, 11.4%]",Rough; only for repeated tweets
+Best possible accuracy on repeated tweets,90.7%,,"105 of 1,124 rows must be wrong whatever the model predicts"
+Lower bound on error rate over all rows,1.4%,,"105 unavoidable errors / 7,613 rows (from exact conflicts alone)"
+Near-duplicate groups that disagree (Jaccard >= 0.8),24,,"Different wording, same story, different label"

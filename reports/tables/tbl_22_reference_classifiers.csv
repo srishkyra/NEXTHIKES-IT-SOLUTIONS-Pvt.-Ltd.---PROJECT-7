@@ -1,0 +1,4 @@
+reference classifier,accuracy,precision_disaster,recall_disaster,f1_disaster
+Always predict non-disaster,0.5943708609271523,0.0,0.0,0.0
+Always predict disaster,0.4056291390728477,0.4056291390728477,1.0,0.5771495877502945
+Random guess with the training class mix,0.5178117187842638,0.4056291390728477,0.4056291390728477,0.4056291390728477

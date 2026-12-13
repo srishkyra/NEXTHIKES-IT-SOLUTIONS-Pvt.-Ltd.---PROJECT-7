@@ -1,0 +1,4 @@
+tokens,n,share_that_echo,share_of_chi2_from_echo,share_of_significant_that_echo,mean_abs_phi_echo,mean_abs_phi_context
+unigrams,1891,0.1375,0.2427,0.2333,0.0137,0.0094
+bigrams,309,0.466,0.4875,0.4211,0.0372,0.0371
+all tokens,2200,0.1836,0.2819,0.259,0.0221,0.0119

@@ -1,0 +1,137 @@
+{
+  "artifact_sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+  "checks": [
+    {
+      "check": "the image builds from the Dockerfile (hash-locked install, model hash verified at build)",
+      "detail": "0 s",
+      "status": "passed"
+    },
+    {
+      "check": "negative control: a build with another model hash is refused",
+      "detail": "stopped by scripts/verify_model.py",
+      "status": "passed"
+    },
+    {
+      "check": "the container becomes healthy within the time limit",
+      "detail": "5.6 s of 60 s",
+      "status": "passed"
+    },
+    {
+      "check": "/health reports the reference model hash, the pinned file hash, no load warnings and a match with results.json",
+      "detail": "/health reports model a0a9c6c396eb, file 2906ef6ff775",
+      "status": "passed"
+    },
+    {
+      "check": "the reload reference (1,860 rows) gives the same answers through the container (probabilities within 1e-09, labels equal)",
+      "detail": "1837 of 1837 unchanged rows bitwise equal, 20 of 20 repaired rows keep their label, 3 rejected",
+      "report": {
+        "batch": {
+          "rejected": 3,
+          "repaired": 20,
+          "repaired_label_equal": 20,
+          "unchanged": 1837,
+          "unchanged_bitwise_equal": 1837
+        },
+        "failures": [],
+        "health": {
+          "model_matches_results": true,
+          "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+          "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+          "status": "ok"
+        },
+        "mode": "http",
+        "passed": true,
+        "single_requests": {
+          "checked": 60,
+          "different_from_batch": 0
+        },
+        "tolerance": 1e-09,
+        "url": "http://127.0.0.1:63525",
+        "warnings": []
+      },
+      "status": "passed"
+    },
+    {
+      "check": "the 50 golden predictions are reproduced through the container",
+      "detail": "50 golden tweets: 0 labels differ, largest probability difference 2.78e-17",
+      "status": "passed"
+    },
+    {
+      "check": "the container runs as a non-root user on a read-only filesystem with memory, CPU, process and capability limits",
+      "detail": "user app (uid 10001), read-only root True, memory 512 MiB, 1 CPU, all capabilities dropped; writing to /app fails, /tmp works",
+      "facts": {
+        "cap_drop": [
+          "ALL"
+        ],
+        "memory_bytes": 536870912,
+        "nano_cpus": 1000000000,
+        "pids_limit": 128,
+        "read_only_root": true,
+        "security_opt": [
+          "no-new-privileges:true"
+        ],
+        "uid": "10001",
+        "user": "app"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "load test: no errors and no memory growth",
+      "detail": "2000 + 2000 requests, 8 threads, 80 requests/s, p95 188 ms, errors 0; memory 150 -> 153 -> 154 MiB (growth between the last two +1.2 MiB, limit 10.0 MiB)",
+      "memory_mib": [
+        150.1,
+        152.8,
+        154.0
+      ],
+      "p95_ms": 187.9,
+      "requests_per_second": 80.4,
+      "status": "passed"
+    },
+    {
+      "check": "graceful SIGTERM: an uploaded batch is still answered, the container stops within the grace period with exit code 0",
+      "detail": "batch of 1860 rows answered (200) while the stop was requested (in flight at the time: True); stopped in 1.5 s with exit code 0",
+      "exit_code": 0,
+      "request_in_flight_at_stop": true,
+      "status": "passed",
+      "stopped_seconds": 1.54
+    },
+    {
+      "check": "the model hash is verified again at start: a wrong TWEETCLF_EXPECTED_SHA256 stops the container",
+      "detail": "the service did not start with a wrong pinned hash (exit code 1): Error: the model file does not match the pinned hash",
+      "status": "passed"
+    },
+    {
+      "check": "the image holds no repository history, notebook, test data, credentials or other reports",
+      "detail": "12,462 files checked, none of the forbidden kinds",
+      "status": "passed"
+    },
+    {
+      "check": "the image holds exactly one model file",
+      "detail": "app/models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib",
+      "status": "passed"
+    },
+    {
+      "check": "no secrets in the layers: no credential pattern in the build history or in 146 text files of the image",
+      "detail": "no match",
+      "status": "passed"
+    },
+    {
+      "check": "Trivy scan: no unresolved high or critical findings (fixed ones only; accepted ones are in .trivyignore with a reason)",
+      "detail": "0 findings",
+      "findings": [],
+      "status": "passed"
+    }
+  ],
+  "counts": {
+    "failed": 0,
+    "not_executed": 0,
+    "passed": 14
+  },
+  "docker_network": "bridge",
+  "docker_version": "29.10.1",
+  "dockerfile": "/Users/kyra/Downloads/Project - 7/Dockerfile",
+  "image": "tweetclf:local",
+  "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+  "not_executed": [],
+  "passed": true
+}

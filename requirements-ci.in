@@ -1,0 +1,13 @@
+# Everything the CI jobs and the local checks need on top of the service: tests, UI tests, lint, type check, security scans.
+-r requirements-app.txt
+pytest>=8
+pytest-cov
+playwright
+ruff
+black
+mypy
+bandit
+pip-audit
+import-linter>=2.0
+pyyaml
+uv

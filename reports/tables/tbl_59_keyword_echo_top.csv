@@ -1,0 +1,5 @@
+top N per class,"echo share, disaster-leaning","echo share, non-disaster-leaning","echo share, both"
+10,0.6,0.2,0.4
+25,0.56,0.36,0.46
+50,0.58,0.5,0.54
+100,0.45,0.46,0.455

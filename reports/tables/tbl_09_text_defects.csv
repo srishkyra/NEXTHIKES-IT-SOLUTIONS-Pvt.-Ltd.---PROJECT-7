@@ -1,0 +1,10 @@
+defect,rows,share_pct,treatment (applied in Section 4)
+Encoding artefacts (mis-decoded punctuation),697,9.16,"Repair known sequences, drop the rest"
+HTML entities (&amp; &lt; &gt;),359,4.72,Decode with html.unescape
+Runs of '???' (non-Latin text or emoji lost upstream),271,3.56,Keep as text; flag only (not recoverable)
+Truncated tweets (end in '...'),902,11.85,Keep; flag only
+Line breaks or tabs inside the tweet,435,5.71,Collapse to one space
+Repeated spaces,555,7.29,Collapse to one space
+Leading or trailing spaces,2,0.03,Strip
+Longer than 140 characters (raw),488,6.41,Re-measure after repair
+Shorter than 20 characters (raw),69,0.91,Keep; report

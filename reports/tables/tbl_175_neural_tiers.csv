@@ -1,0 +1,4 @@
+tier,models,status,why
+A,"TextCNN and BiLSTM, word embeddings learned from scratch on the fit rows","executed on the 15 grouped splits (10.4, 10.5)",the neural baselines; cheap enough for CPU and for seed variance
+B,"The same two networks, embeddings initialised from word2vec trained on the fit rows of each split (a budgeted stand-in for the pretrained GloVe vectors that 8.5 skipped)",executed (10.6),"tests whether unsupervised word vectors help with 4,300 training tweets"
+C,BERTweet fine-tuned for classification (and DistilBERT as a second reference),written and marked not executed (10.8),"needs the transformers package, a model download and hours of CPU time per fit; the code is complete so it can be run later or on a GPU"

@@ -1,0 +1,12 @@
+# gitleaks: every default rule stays on. One reviewed false positive is excused, with its reason.
+title = "NextHikes Project 7"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "manifests/runs.jsonl: run_key is the hash of a notebook run's settings that identifies the run, not a credential (reviewed 13 Dec 2026)"
+condition = "AND"
+paths = ['''^manifests/runs\.jsonl$''']
+regexTarget = "line"
+regexes = ['''"run_key":\s*"[^"]+"''']

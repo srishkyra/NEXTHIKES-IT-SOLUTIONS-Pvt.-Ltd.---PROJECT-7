@@ -1,0 +1,9 @@
+section,test,passed,detail
+9.9,removing URLs leaves no web address in any of 300 tweets that had one,True,
+9.9,removing hashtags and mentions leaves none in 300 tweets that had them,True,
+9.9,"keyword removal deletes the keyword word and its endings but not an unrelated word, and leaves a tweet without a keyword unchanged",True,
+9.9,"typos swap two neighbouring letters inside a word only: same word count, same letters per word, and the same seed gives the same text",True,
+9.9,"about 10% of eligible words are changed (between 8% and 12% in 4,000 words)",True,0.101
+9.9,no keyword family lies on both sides of any keyword fold,True,5 folds
+9.9,the refitted pipeline reproduces the stored repeat-0 predictions of the final model exactly on the validation rows of the five folds,True,max difference 0.0e+00
+9.9,"every stress scenario scored all five folds, and the McNemar counts against the keyword baseline reproduce from the stored predictions",True,

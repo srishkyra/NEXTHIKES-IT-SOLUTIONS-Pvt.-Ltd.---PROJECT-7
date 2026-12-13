@@ -1,0 +1,6 @@
+family,tests,median_inflation,max_inflation,effective_n,plain_null_variance,false_positive_plain,false_positive_group,median_null_shift,max_null_shift,significant_logged,significant_group_aware,lost,leading,leading_lost
+6.1 numeric (Mann-Whitney),15,1.0286,1.0982,5285.1021,1.0011,0.0468,0.0496,0.6949,1.8748,12,12,0,4,0
+6.6 linguistic rank features (Mann-Whitney),20,1.012,1.125,5371.3681,1.0042,0.0508,0.0524,0.7447,1.5682,19,19,0,8,0
+6.2 binary flags,24,1.0045,1.0646,5411.4757,0.9844,0.047,0.0484,0.4211,2.0093,15,15,0,8,0
+6.6 entity flags,18,1.0299,1.2563,5277.9881,0.9886,0.0446,0.0563,0.1844,0.7705,13,13,0,4,0
+6.5 tokens,2200,1.0385,11.4736,5234.6791,1.0655,0.0536,0.0767,0.157,3.2114,556,334,222,0,0

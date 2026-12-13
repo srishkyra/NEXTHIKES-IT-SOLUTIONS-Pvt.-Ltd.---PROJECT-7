@@ -1,0 +1,7 @@
+statistic,estimate,95% lo,95% hi
+"median latency, one tweet per call (ms)",6.9816875,6.9370626875,7.022542
+"p90 latency, one tweet per call (ms)",8.7755206,8.555516700000002,9.018104245
+"p95 latency, one tweet per call (ms)",10.385548249999998,9.705673199999994,11.39894359374999
+"p99 latency, one tweet per call (ms)",24.051667060000078,16.064042,32.470378000000274
+maximum latency (ms),154.554625,,
+"first call after loading (ms, median of 7 loads)",7.403999999951338,7.013916998403147,9.382249998452608

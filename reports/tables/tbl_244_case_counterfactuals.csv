@@ -1,0 +1,17 @@
+id,error,deleted words,deletions,label reached,final probability
+143,false negative,fucking,1,True,0.717
+336,false positive,were,1,True,0.306
+884,false positive,"in, bioterrorism, fight, http",4,False,0.452
+1071,false positive,wild,1,True,0.348
+1889,false positive,"home, from, burning, man, that",5,False,0.458
+1925,false negative,they,1,True,0.5
+3288,false positive,building,1,True,0.2
+3949,false negative,"i, you, feeling, is, now",5,False,0.119
+4476,false negative,"i, my, let, soon, get",5,False,0.413
+5175,false negative,co,1,True,0.421
+6697,false positive,american,1,True,0.318
+7793,false positive,"police, south, at, after, 2",5,False,0.669
+8125,false negative,"they, why, weren, once",4,True,0.422
+8363,false negative,ruin,1,True,0.559
+8585,false positive,"obama, http",2,True,0.288
+10823,false negative,"you, wrecked, get, again",4,False,0.322

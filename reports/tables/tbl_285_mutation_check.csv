@@ -1,0 +1,17 @@
+mutant,file,killed,first_failing_test,seconds
+M01 non-ASCII characters are deleted instead of replaced by a space,src/tweetclf/preprocessing.py,True,,3.5
+M02 entity decoding stops after one round,src/tweetclf/preprocessing.py,True,,19.6
+M03 the threshold is exclusive,src/tweetclf/models.py,True,,19.3
+M04 the lower band edge is treated as confident,src/tweetclf/models.py,True,,19.4
+M05 a text of exactly the limit is truncated,src/tweetclf/inference/validation.py,True,,19.2
+M06 mostly-non-ASCII needs 90 percent instead of 50,src/tweetclf/inference/validation.py,True,,19.2
+M07 a leading @ is not neutralised in result files,src/tweetclf/app/csvio.py,True,,17.0
+M08 the nosniff header is wrong,src/tweetclf/app/security.py,True,,17.0
+M09 the rate limit allows one request too many,src/tweetclf/app/security.py,True,,2.9
+M10 the model file hash is not compared with the metadata,src/tweetclf/io.py,True,,16.0
+M11 the uncertain band no longer sends a text to a person,src/tweetclf/inference/predict.py,True,,4.0
+M12 word and character columns are joined in the other order,src/tweetclf/features.py,True,,2.9
+M13 the explained probability is the sigmoid of the mean log-odds,src/tweetclf/inference/explain.py,True,,6.3
+M14 a zero rate limit count is accepted,src/tweetclf/app/config.py,True,,21.0
+M15 empty histogram bins are not floored,src/tweetclf/inference/drift.py,True,,20.8
+M16 a path in the artifact name is accepted,src/tweetclf/io.py,True,,18.2

@@ -1,0 +1,9 @@
+section,test,passed,detail
+10.9,"the corrected t-test of the word2vec TextCNN against the selected model reproduces from the per-split differences, the two sample sizes and the formula written out by hand",True,t = -4.7437
+10.9,"the blend is the plain average of the two models' out-of-fold probabilities, and its mean PR-AUC reproduces",True,
+10.9,"every training tweet has exactly one out-of-fold neural probability on the keyword folds, in (0, 1), and no keyword family is on both sides of a fold",True,"5436 of 5436 tweets, 145 keyword families"
+10.9,"the unseen-keyword difference is the PR-AUC of the neural out-of-fold probabilities minus the selected model's, and its bootstrap interval contains it",True,"-0.0217 in [-0.0324, -0.0104]"
+10.9,"the family holds nine tests (eight per-split comparisons and the unseen-keyword test), each with an adjusted p-value that is at least its raw p and an effect size",True,9 tests
+10.9,"the one-SE column agrees with the rule (mean difference above its corrected SE), recomputed from the per-split values",True,
+10.9,"the hand-off file reloads with the same hash of the acceptance file, an unopened test set, the tolerance file hash and the next free stream",True,
+10.9,the benchmark has six rows and the networks have the parameter counts of their architectures (the same with and without the word2vec start),True,

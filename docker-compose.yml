@@ -1,0 +1,29 @@
+# Local run of the service with the same limits that the container checks verify.
+#   export MODEL_ARTIFACT_SHA256=$(python -c "import json;print(json.load(open('models/serving/metadata.json'))['artifact_sha256'])")
+#   docker compose up --build
+services:
+  tweetclf:
+    build:
+      context: .
+      args:
+        MODEL_ARTIFACT_SHA256: ${MODEL_ARTIFACT_SHA256:?set MODEL_ARTIFACT_SHA256 (see the comment at the top of this file)}
+    image: tweetclf:local
+    init: true
+    ports:
+      - "127.0.0.1:${HOST_PORT:-8000}:8000"
+    environment:
+      WEB_CONCURRENCY: "2"
+      TWEETCLF_RATE_LIMIT: ${TWEETCLF_RATE_LIMIT:-60/60}
+      TWEETCLF_BATCH_RATE_LIMIT: ${TWEETCLF_BATCH_RATE_LIMIT:-6/60}
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 128
+    restart: unless-stopped
+    stop_grace_period: 25s

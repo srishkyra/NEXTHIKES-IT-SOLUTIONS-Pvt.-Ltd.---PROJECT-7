@@ -1,0 +1,5 @@
+version,vocabulary,mean_tokens,median_tokens,empty_pct,under_3_tokens_pct
+raw,26719.0,15.0,15.0,0.0,0.47
+light,20698.0,15.0,15.0,0.0,0.47
+classical,12204.0,8.48,8.0,0.03,5.06
+embed,15396.0,17.87,18.0,0.0,0.29

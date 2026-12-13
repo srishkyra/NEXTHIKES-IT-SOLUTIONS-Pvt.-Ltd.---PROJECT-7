@@ -1,0 +1,11 @@
+feature,variance_over_mean,effect_magnitude,p_adj
+n_chars,11.595593992427547,over-dispersed,0.0
+n_words,2.3002005114314903,over-dispersed,0.0
+n_urls,0.7376057331247605,under-dispersed,1.990266930199125e-51
+n_hashtags,2.5316501295658123,over-dispersed,0.0
+n_mentions,1.3951475007666356,over-dispersed,2.175507971374516e-75
+n_allcaps_words,6.0224840879138375,over-dispersed,0.0
+n_exclamations,2.4637969450992205,over-dispersed,0.0
+n_questions,7.181225470405643,over-dispersed,0.0
+n_digits,7.695940254362075,over-dispersed,0.0
+n_elongated_words,1.0813158798949245,near Poisson,3.540568549785404e-05

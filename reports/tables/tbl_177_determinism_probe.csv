@@ -1,0 +1,4 @@
+comparison,largest difference in the logits
+"same seed, same threads",0.0
+"same seed, 1 thread against 2 threads",0.0
+different seed,3.186515048146248

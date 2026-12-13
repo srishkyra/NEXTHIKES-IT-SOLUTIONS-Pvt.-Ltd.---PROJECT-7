@@ -1,0 +1,5 @@
+tiny notebook,AC-04 expected,AC-04 got,AC-05 expected,AC-05 got,as expected
+good,True,True,True,True,True
+error cell,False,False,True,True,True
+unseeded number,True,True,False,False,True
+writes into the original project,False,False,True,True,True

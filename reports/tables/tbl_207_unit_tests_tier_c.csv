@@ -1,0 +1,9 @@
+section,test,passed,detail
+10.8,"the training loop runs end to end on a stub with the interface of a transformer and gives one probability in (0, 1) per validation tweet",True,200 probabilities between 0.489 and 0.510
+10.8,"the same seed reproduces the same probabilities, the same inner rows and the same best epoch",True,largest difference 0.0e+00
+10.8,"the best epoch is the epoch with the highest inner PR-AUC among those run, and at most the allowed number of epochs were run",True,best epoch 3 of 3 run
+10.8,"the inner validation rows are disjoint from the training rows, share no near-duplicate group with them, and are about a tenth of the fit rows",True,60 of 600 rows
+10.8,"the learning-rate schedule rises to 1 over the warm-up steps and then falls to a small positive value, never below 0 or above 1",True,"first 0.10, peak 1.00, last 0.011"
+10.8,"the transformers library is imported only inside load_transformer, which fails there (and nowhere else) when the library is missing; tier C is switched off",True,ModuleNotFoundError
+10.8,"no tier C run is registered, no tier C result exists, and the protocol file says not executed",True,
+10.8,"the cost estimate follows from its inputs written out by hand (6 x parameters x tokens x fit rows x 5 splits x 3 epochs, divided by the usable speed), and the status table lists both transformers as not executed",True,

@@ -1,0 +1,9 @@
+section,test,passed,detail
+9.8,"precision, recall, F1, F2 and accuracy at a threshold equal the scikit-learn values",True,
+9.8,MCC at a threshold equals the scikit-learn value,True,
+9.8,expected cost per tweet equals (3 x missed disasters + false alarms) / n computed by hand,True,
+9.8,the F1-optimal threshold of a curve is the arg-max of its F1 column,True,
+9.8,perfectly separated scores give no uncertain band: full coverage and perfect accuracy on automatic labels,True,"limits 0.90, 0.11"
+9.8,the threshold for a held-out fold is chosen on rows that exclude that fold entirely,True,
+9.8,"every chosen threshold is on the grid and inside [0.05, 0.95]; the band contains the F1-optimal threshold",True,
+9.8,"the 2,000 bootstrap resamples drew whole groups: every group is used as a unit",True,

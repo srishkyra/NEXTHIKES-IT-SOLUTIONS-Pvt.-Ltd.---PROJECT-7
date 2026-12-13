@@ -1,0 +1,41 @@
+{
+ "models": [
+  "cnb_tuned|A",
+  "cnb|A",
+  "cnb|B",
+  "dummy_most_frequent",
+  "dummy_stratified",
+  "extra_trees_tuned|A",
+  "extra_trees|A",
+  "extra_trees|B",
+  "keyword_only",
+  "lightgbm|A",
+  "lightgbm|B",
+  "linear_svm_tuned|A",
+  "linear_svm|A",
+  "linear_svm|B",
+  "logreg_l1|A",
+  "logreg_l1|B",
+  "logreg_l2_tuned|A",
+  "logreg_l2|A",
+  "logreg_l2|B",
+  "meta_only_logreg",
+  "mnb_tuned|A",
+  "mnb|A",
+  "mnb|B",
+  "random_forest|A",
+  "random_forest|B",
+  "sgd|A",
+  "sgd|B",
+  "xgboost_tuned|A",
+  "xgboost|A",
+  "xgboost|B"
+ ],
+ "shape": [
+  30,
+  3,
+  5436
+ ],
+ "train_ids_sha256": "b9f332280f863aeee81ec0d9a901dccbc76ffc736dfd84ade25d9c5d6d1e8334",
+ "folds_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2"
+}

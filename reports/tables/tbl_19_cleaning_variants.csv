@@ -1,0 +1,8 @@
+variant,steps,f1_mean,f1_sd,accuracy_mean,f1_gap_to_best,se_of_gap,t_p,mcnemar_p
+"classical, stemming instead",19,0.7316,0.011,0.7812,0.0,,,
+"classical, minimal (no stop-word removal, no lemmatisation)",17,0.7308,0.0145,0.7821,0.0008,0.0063,0.9036,0.4364
+"classical, keep stop words",18,0.7307,0.0149,0.7826,0.0009,0.0054,0.8733,0.6202
+classical (full),19,0.7289,0.0172,0.779,0.0027,0.0058,0.6481,0.9011
+"classical, no lemmatisation",18,0.7281,0.0176,0.7804,0.0035,0.0051,0.5103,0.96
+raw,2,0.7271,0.0143,0.7771,0.0045,0.0053,0.4121,0.8355
+light,5,0.7249,0.0186,0.7774,0.0067,0.007,0.3604,0.8868

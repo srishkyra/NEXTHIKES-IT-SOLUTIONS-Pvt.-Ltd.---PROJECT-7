@@ -1,0 +1,6 @@
+measure,mean_over_200_splits,p2.5,p97.5,tokens
+"Spearman correlation of z-scores, all tokens",0.7106,0.684,0.7351,1038
+"Spearman correlation, unigrams",0.7069,0.6825,0.7332,1038
+"Spearman correlation, bigrams",0.7058,0.6224,0.7798,1038
+Overlap (Jaccard) of the top 25 disaster-leaning tokens,0.3658,0.2812,0.4296,1038
+Overlap (Jaccard) of the top 25 non-disaster-leaning tokens,0.2796,0.1905,0.3514,1038

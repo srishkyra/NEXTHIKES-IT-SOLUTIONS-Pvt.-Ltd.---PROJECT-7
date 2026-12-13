@@ -1,0 +1,8 @@
+measure,value
+model file size (MB),2.3664979934692383
+"load time with hash check (s, median of 7)",0.059104166999532026
+"load time, slowest of 7 (s)",0.06665608299954329
+"resident memory added by loading a second copy (MB, median of 7)",0.0
+"peak extra memory while scoring a batch of 256 (MB, tracemalloc)",2.2379446029663086
+tweets per second per core at batch size 256,8576.049891259432
+tweets per day per core at batch size 256,740970710.6048149

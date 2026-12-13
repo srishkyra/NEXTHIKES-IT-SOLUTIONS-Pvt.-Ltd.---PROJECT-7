@@ -1,0 +1,39 @@
+{
+  "models": {
+    "BERTweet": {
+      "checkpoint": "vinai/bertweet-base",
+      "text_column": "text_light",
+      "tokenizer_args": {
+        "normalization": true,
+        "use_fast": false
+      }
+    },
+    "DistilBERT": {
+      "checkpoint": "distilbert-base-uncased",
+      "text_column": "text_light",
+      "tokenizer_args": {}
+    }
+  },
+  "protocol": {
+    "max_length": 96,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_share": 0.1,
+    "max_epochs": 3,
+    "patience": 1,
+    "inner_validation_share": 0.1,
+    "early_stopping_metric": "PR-AUC on the inner validation rows",
+    "gradient_clip": 1.0,
+    "splits": "the five repeat-0 splits (budgeted: 5 of 15)",
+    "seeds": 1,
+    "executed": false
+  },
+  "status": "written, not executed",
+  "run_it_with": "RUN_TIER_C = True in 10.8",
+  "needs": [
+    "transformers",
+    "internet access to download the checkpoints",
+    "hours of CPU time or a GPU"
+  ]
+}

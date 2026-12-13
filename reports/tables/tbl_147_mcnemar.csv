@@ -1,0 +1,5 @@
+rival,"selected right, rival wrong","selected wrong, rival right",accuracy difference,method,p,adjusted p
+LightGBM,271,225,0.008462104488594555,chi-square (continuity-corrected),0.04332536966546334,0.05776715955395112
+SGD-log,28,32,-0.0007358351729212656,chi-square (continuity-corrected),0.6985353583033387,0.6985353583033387
+MultinomialNB,273,205,0.012509197939661517,chi-square (continuity-corrected),0.0021802785473157334,0.008721114189262934
+ExtraTrees,307,241,0.012141280353200883,chi-square (continuity-corrected),0.005492019296010177,0.010984038592020354

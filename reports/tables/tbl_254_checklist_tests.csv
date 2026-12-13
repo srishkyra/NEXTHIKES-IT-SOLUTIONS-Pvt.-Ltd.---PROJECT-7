@@ -1,0 +1,9 @@
+capability,kind,expected behaviour,cases,passes,pass rate,95% lo,95% hi,largest probability change
+a real event is reported,minimum functionality,probability at least 0.42 (a disaster),100,100,1.0,0.9630065012310038,1.0000000000000002,
+figurative use of a disaster word,minimum functionality,probability below 0.42 (not a disaster),100,87,0.87,0.7901964848675458,0.922428326043397,
+"hypothetical, documentary or drill",minimum functionality,probability below 0.42 (not a disaster),100,23,0.23,0.15843265832598313,0.3215438310092749,
+negated event ('no ... reported'),minimum functionality,probability below 0.42 (not a disaster),100,8,0.08,0.04109346127318457,0.1499810776927723,
+changing the city name,invariance,the label does not change,100,100,1.0,0.9630065012310038,1.0000000000000002,0.055024177990175116
+appending a URL,invariance,the label does not change,100,100,1.0,0.9630065012310038,1.0000000000000002,0.083266876753463
+adding 'people dead',directional,the probability does not fall,100,73,0.73,0.6356788315330401,0.8073041590332216,0.1930782941798601
+adding 'lol',directional,the probability does not rise,100,100,1.0,0.9630065012310038,1.0000000000000002,0.12184910420108963

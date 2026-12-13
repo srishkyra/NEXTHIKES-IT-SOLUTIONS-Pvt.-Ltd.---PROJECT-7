@@ -1,0 +1,11 @@
+method,text features kept (mean),meta features kept (mean),Jaccard of text sets across splits,Jaccard of meta sets across splits,splits
+"chi-square, top 500",500.0,19.0,0.08,1.0,15
+"chi-square, top 2,000",2000.0,19.0,0.108,1.0,15
+"chi-square, top 10,000",10000.0,19.0,0.138,1.0,15
+"chi-square, top 30,000",30000.0,19.0,0.4,1.0,15
+"mutual information, top 2,000",2000.0,19.0,0.029,1.0,15
+"mutual information, top 10,000",10000.0,19.0,0.116,1.0,15
+RFE on meta-features (keep 10 of 19),53082.267,10.0,0.997,0.924,15
+L1 lasso path (CV on the fit rows),309.0,18.6,0.099,0.958,5
+"random-forest importance, top 500",484.0,16.0,0.01,1.0,5
+stability selection (threshold 0.6),8.0,18.8,0.015,0.979,5

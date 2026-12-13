@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tweetclf"
+version = "1.0.0"
+description = "Disaster-tweet classifier: shared text preparation, training code, inference package and Flask service"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.0,<3",
+    "scipy>=1.13,<2",
+    "scikit-learn>=1.5,<2",
+    "joblib>=1.4,<2",
+]
+
+[project.optional-dependencies]
+app = ["flask>=3.0,<4", "gunicorn>=22"]
+train = ["pandas>=2.2,<4"]
+dev = ["pytest>=8", "pytest-cov", "import-linter>=2.0", "ruff", "black", "mypy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tweetclf = ["app/templates/*.html", "app/static/*"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config -m 'not perf and not slow'"   # performance and slow tests run on request: -m perf, -m slow, or -m "not perf"
+markers = [
+    "unit: one function against a hand calculation",
+    "integration: several parts working together",
+    "regression: golden predictions and snapshots that must not change",
+    "api: the HTTP routes",
+    "validation: inputs, edge cases and uploaded files",
+    "serialization: the model file, its metadata and its refusals",
+    "consistency: the same answer however the question is asked",
+    "ui: the page in a real browser (Playwright)",
+    "security: headers, injection, upload handling, secrets, container",
+    "perf: latency, throughput and memory (run separately)",
+    "smoke: a quick check that the whole thing is alive",
+    "slow: takes several seconds (live server, refits)",
+    "req(id): the requirement this test supports, for example req('R-18')",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["tweetclf"]
+
+[tool.coverage.report]
+show_missing = true
+exclude_lines = ["pragma: no cover", "if __name__ == .__main__.:", "if TYPE_CHECKING:"]
+
+[tool.black]
+line-length = 250
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 250
+target-version = "py311"
+extend-exclude = [".venv-lean", ".venv-repro", "reports"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+# E501 is left to black. One-line statements (E701, E702) and assigned lambdas (E731) are the project's style in short helpers, not defects.
+ignore = ["E501", "E701", "E702", "E731"]
+
+[tool.mypy]
+python_version = "3.13"
+files = ["src/tweetclf"]
+warn_unused_ignores = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "scipy.*", "joblib.*"]
+ignore_missing_imports = true    # these libraries do not ship type information

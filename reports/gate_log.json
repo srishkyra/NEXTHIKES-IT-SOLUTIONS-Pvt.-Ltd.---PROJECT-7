@@ -1,0 +1,362 @@
+{
+  "1": {
+    "checks": 7,
+    "passed": 7
+  },
+  "10.1": {
+    "checks": 8,
+    "passed": 8
+  },
+  "10.2": {
+    "checks": 8,
+    "passed": 8
+  },
+  "10.3": {
+    "checks": 7,
+    "passed": 7
+  },
+  "10.4": {
+    "checks": 7,
+    "passed": 7
+  },
+  "10.5": {
+    "checks": 8,
+    "passed": 8
+  },
+  "10.6": {
+    "checks": 8,
+    "passed": 8
+  },
+  "10.7": {
+    "checks": 8,
+    "passed": 8
+  },
+  "10.8": {
+    "checks": 7,
+    "passed": 7
+  },
+  "10.9": {
+    "checks": 13,
+    "passed": 13
+  },
+  "11": {
+    "checks": 8,
+    "passed": 8
+  },
+  "11.1": {
+    "checks": 8,
+    "passed": 8
+  },
+  "11.10": {
+    "checks": 7,
+    "passed": 7
+  },
+  "11.11": {
+    "checks": 8,
+    "passed": 8
+  },
+  "11.2": {
+    "checks": 8,
+    "passed": 8
+  },
+  "11.3": {
+    "checks": 8,
+    "passed": 8
+  },
+  "11.4": {
+    "checks": 7,
+    "passed": 7
+  },
+  "11.5": {
+    "checks": 9,
+    "passed": 9
+  },
+  "11.6": {
+    "checks": 9,
+    "passed": 9
+  },
+  "11.7": {
+    "checks": 9,
+    "passed": 9
+  },
+  "11.8": {
+    "checks": 8,
+    "passed": 8
+  },
+  "11.9": {
+    "checks": 8,
+    "passed": 8
+  },
+  "12.0": {
+    "checks": 10,
+    "passed": 10
+  },
+  "12.1": {
+    "checks": 8,
+    "passed": 8
+  },
+  "12.2": {
+    "checks": 6,
+    "passed": 6
+  },
+  "12.3": {
+    "checks": 7,
+    "passed": 7
+  },
+  "12.4": {
+    "checks": 7,
+    "passed": 7
+  },
+  "12.5": {
+    "checks": 8,
+    "passed": 8
+  },
+  "2": {
+    "checks": 27,
+    "passed": 27
+  },
+  "3": {
+    "checks": 16,
+    "passed": 16
+  },
+  "3.1": {
+    "checks": 7,
+    "passed": 7
+  },
+  "3.2": {
+    "checks": 10,
+    "passed": 10
+  },
+  "3.3": {
+    "checks": 15,
+    "passed": 15
+  },
+  "3.4": {
+    "checks": 11,
+    "passed": 11
+  },
+  "3.5": {
+    "checks": 14,
+    "passed": 14
+  },
+  "3.6": {
+    "checks": 11,
+    "passed": 11
+  },
+  "3.7": {
+    "checks": 13,
+    "passed": 13
+  },
+  "4": {
+    "checks": 13,
+    "passed": 13
+  },
+  "4.1": {
+    "checks": 16,
+    "passed": 16
+  },
+  "4.2": {
+    "checks": 17,
+    "passed": 17
+  },
+  "4.3": {
+    "checks": 19,
+    "passed": 19
+  },
+  "4.4": {
+    "checks": 20,
+    "passed": 20
+  },
+  "4.5": {
+    "checks": 12,
+    "passed": 12
+  },
+  "4.6": {
+    "checks": 13,
+    "passed": 13
+  },
+  "5": {
+    "checks": 18,
+    "passed": 18
+  },
+  "5.1": {
+    "checks": 16,
+    "passed": 16
+  },
+  "5.2": {
+    "checks": 14,
+    "passed": 14
+  },
+  "5.3": {
+    "checks": 13,
+    "passed": 13
+  },
+  "5.4": {
+    "checks": 14,
+    "passed": 14
+  },
+  "5.5": {
+    "checks": 18,
+    "passed": 18
+  },
+  "5.6": {
+    "checks": 16,
+    "passed": 16
+  },
+  "6": {
+    "checks": 21,
+    "passed": 21
+  },
+  "6.1": {
+    "checks": 15,
+    "passed": 15
+  },
+  "6.2": {
+    "checks": 16,
+    "passed": 16
+  },
+  "6.3": {
+    "checks": 19,
+    "passed": 19
+  },
+  "6.4": {
+    "checks": 14,
+    "passed": 14
+  },
+  "6.5": {
+    "checks": 19,
+    "passed": 19
+  },
+  "6.6": {
+    "checks": 20,
+    "passed": 20
+  },
+  "6.7": {
+    "checks": 26,
+    "passed": 26
+  },
+  "7": {
+    "checks": 11,
+    "passed": 11
+  },
+  "7.1": {
+    "checks": 13,
+    "passed": 13
+  },
+  "7.2": {
+    "checks": 13,
+    "passed": 13
+  },
+  "7.3": {
+    "checks": 17,
+    "passed": 17
+  },
+  "7.4": {
+    "checks": 23,
+    "passed": 23
+  },
+  "7.5": {
+    "checks": 16,
+    "passed": 16
+  },
+  "7.6": {
+    "checks": 18,
+    "passed": 18
+  },
+  "7.7": {
+    "checks": 13,
+    "passed": 13
+  },
+  "7.8": {
+    "checks": 15,
+    "passed": 15
+  },
+  "7.9": {
+    "checks": 10,
+    "passed": 10
+  },
+  "8": {
+    "checks": 12,
+    "passed": 12
+  },
+  "8.0": {
+    "checks": 6,
+    "passed": 6
+  },
+  "8.1": {
+    "checks": 10,
+    "passed": 10
+  },
+  "8.2": {
+    "checks": 8,
+    "passed": 8
+  },
+  "8.3": {
+    "checks": 8,
+    "passed": 8
+  },
+  "8.4": {
+    "checks": 9,
+    "passed": 9
+  },
+  "8.5": {
+    "checks": 8,
+    "passed": 8
+  },
+  "8.6": {
+    "checks": 9,
+    "passed": 9
+  },
+  "8.7": {
+    "checks": 8,
+    "passed": 8
+  },
+  "8.8": {
+    "checks": 8,
+    "passed": 8
+  },
+  "9.1": {
+    "checks": 6,
+    "passed": 6
+  },
+  "9.10": {
+    "checks": 9,
+    "passed": 9
+  },
+  "9.11": {
+    "checks": 10,
+    "passed": 10
+  },
+  "9.2": {
+    "checks": 7,
+    "passed": 7
+  },
+  "9.3": {
+    "checks": 6,
+    "passed": 6
+  },
+  "9.4": {
+    "checks": 8,
+    "passed": 8
+  },
+  "9.5": {
+    "checks": 9,
+    "passed": 9
+  },
+  "9.6": {
+    "checks": 8,
+    "passed": 8
+  },
+  "9.7": {
+    "checks": 8,
+    "passed": 8
+  },
+  "9.8": {
+    "checks": 9,
+    "passed": 9
+  },
+  "9.9": {
+    "checks": 10,
+    "passed": 10
+  }
+}

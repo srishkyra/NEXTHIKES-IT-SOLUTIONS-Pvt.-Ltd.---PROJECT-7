@@ -1,0 +1,12 @@
+family,definition,block,what is learned,available at inference,role
+meta-features,"15 counts, ratios and flags from Section 7 (+4 squares), without keyword, location and data-defect columns",MetaBlock,statistics from fit rows,yes,core
+bag-of-words counts,"raw word counts, 1 to 2 grams","TfidfBlock(use_idf=False, norm=None)",vocabulary from fit rows,yes,compared in 8.3
+TF-IDF word n-grams,"1 to 3 grams, sublinear tf",TfidfBlock(analyzer='word'),vocabulary and idf from fit rows,yes,core
+TF-IDF character n-grams,char_wb 2 to 5 grams,TfidfBlock(analyzer='char_wb'),vocabulary and idf from fit rows,yes,core
+sentiment and lexicon,"VADER compound, positive, negative, neutral; negation count",SentimentBlock,pretrained lexicon,yes,tested in 8.7
+part of speech and entities,"17 POS shares, 13 entity counts (spaCy)",LinguisticBlock,pretrained model,yes,tested in 8.7
+keyword encodings,"none, one-hot, out-of-fold target, family-level, in-text flag",KeywordBlock,category means from fit rows,optional: only if the user gives a keyword,view B only
+region,region of the location text,(not built),-,no: the web app does not collect location,not in the core set
+GloVe embeddings,"Twitter GloVe, mean and TF-IDF-weighted pooling",EmbeddingBlock,pretrained vectors,yes,compared in 8.5
+Word2Vec embeddings,skip-gram trained on the fit rows only,EmbeddingBlock,trained on fit rows,yes,compared in 8.5
+sentence-transformer embeddings,optional pretrained sentence encoder,(optional),pretrained model,yes,"optional, skipped if not installed"

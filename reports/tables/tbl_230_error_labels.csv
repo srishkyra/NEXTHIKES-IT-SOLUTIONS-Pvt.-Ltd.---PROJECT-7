@@ -1,0 +1,345 @@
+id,kind,probability,label,keyword,ambiguous_keyword,category,text
+143,false negative,0.41025629382484,1,accident,True,real incident told in plain personal words,only had a car for not even a week and got in a fucking car accident .. Mfs can't fucking drive .
+274,false negative,0.10378015454475885,1,ambulance,True,likely label noise,when you don't know which way an ambulance is coming from &lt;&lt;
+328,false negative,0.0978011674582346,1,annihilated,True,likely label noise,Ready to get annihilated for the BUCS game
+354,false negative,0.20316525060256752,1,annihilation,False,likely label noise,:StarMade: :Stardate 3: :Planetary Annihilation:: http://t.co/I2hHvIUmTm via @YouTube
+397,false negative,0.1901077201634455,1,apocalypse,True,likely label noise,ohH NO FUKURODANI DIDN'T SURVIVE THE APOCALYPSE BOKUTO FEELS HORRIBLE  my poor boy my ppor child
+418,false negative,0.14890625954356151,1,apocalypse,True,real incident told in plain personal words,And so it begins.. day one of the snow apocalypse
+424,false negative,0.21367497949968647,1,apocalypse,True,likely label noise,Dad bought a DVD that looks like a science doc on the front but I read the back and it's actually about the impending biblical apocalypse
+551,false negative,0.397072036565149,1,arson,True,news about past events,Thousands attend a rally organized by Peace Now protesting the arson attack that took the life of an http://t.co/bvCKd9pdTi
+556,false negative,0.3364771094501792,1,arson,True,real incident told in plain personal words,Another fake hate crime Lesbians burn their own house down. What else Is new :http://t.co/66oBQmxImb
+791,false negative,0.1606328014048046,1,avalanche,False,likely label noise,Avalanche City - Sunset http://t.co/48h3tLvLXr #nowplay #listen #radio
+794,false negative,0.3344274368173841,1,avalanche,False,likely label noise,Chevrolet : Avalanche LT 2011 lt used 5.3 l v 8 16 v automatic 4 wd pickup truck premium b_x0089_Û_ http://t.co/OBkY8Pc89H http://t.co/dXIRnTdSrd
+1190,false negative,0.11320065397922947,1,blizzard,False,likely label noise,@Ashayo @MsMiggi Hi Ashayo! I believe there will be VODs on YouTube after the presentation but there is nothing like seeing it live :)
+1269,false negative,0.2774453571684566,1,blood,False,likely label noise,Private thirsty night?SAD BLOOD ROCK'N ROLL? #??
+1473,false negative,0.05704700288307878,1,body bagging,False,likely label noise,_x0089_ÛÏ@MacDaddy_Leo: ?????? No Caption Needed ??. Freshman... http://t.co/k8ughv2aif_x0089_Û_x009d_my nigga Stacey body bagging niggas! ????
+1560,false negative,0.10079477379199041,1,bomb,True,likely label noise,If I fall is men GOD @Praiz8 is d bomb well av always known dat since 2008 bigger u I pray sir
+1603,false negative,0.30952201489523173,1,bombed,True,likely label noise,Shadowflame and the Wraith: Bombed http://t.co/LDBaO0rSuz via @amazon
+1883,false negative,0.2194213650264302,1,burning,False,likely label noise,_x0089_ÛÓ bulletproof and black like a funeral; the world around us is burning but we're so cold. http://t.co/uqssnAAtTu
+1899,false negative,0.17104805461458109,1,burning,False,likely label noise,My hand is burning
+1925,false negative,0.4140885006069556,1,burning buildings,True,likely label noise,the mv should just be them strutting like they mean it while buildings are burning up in the bg and flames everywhere how cool would that be
+2073,false negative,0.17798792969084473,1,casualty,True,likely label noise,Benzema increasingly looks to be a casualty of Benitez's new look squad. Arsenal bound? 50-50 chance I think
+2078,false negative,0.31744995197815834,1,casualty,True,likely label noise,@ScriptetteSar @katiecool447 btw the 30th is actually next year casualty began 6th September 1986 so 2016 marks 30 years
+2109,false negative,0.0780488981824279,1,catastrophe,False,likely label noise,.@robdelaney  Catastrophe is anything but! I literally have been unable to stop ejaculating.
+2282,false negative,0.16594531776698007,1,cliff fall,False,likely label noise,I accidentally killed an 87 day snap streak and now I wanna accidentally fall off a cliff ????????????????????
+2358,false negative,0.1993374508021888,1,collapsed,True,real incident told in plain personal words,I was on my way to Gary but all the Chicago entrances was closed due to a bridge collapsed ?????? I hope they let us through tomorrow
+2399,false negative,0.24229195209546997,1,collapsed,True,likely label noise,@xDescry I was wrong to call it trusty actually.. considering it spontaneously collapsed on me that's not very trusty.
+2432,false negative,0.3130466035071239,1,collide,False,likely label noise,@tackettdc Like a scene from When Worlds Collide ......
+2463,false negative,0.2534609391156584,1,collided,True,likely label noise,I scored 111020 points in PUNCH QUEST stopped when a squeaky bat collided into my skull. http://t.co/aEtgbxm1pL
+2478,false negative,0.1553170957097255,1,collided,True,real incident told in plain personal words,The 2 cars right in front of me collided and If I hadnt stopped in time it would've been me too. #ButGod ????
+2538,false negative,0.1292688254636504,1,collision,True,likely label noise,"my favorite lady came to our volunteer meeting
+hopefully joining her youth collision and i am excite http://t.co/Ij0wQ490cS"
+2657,false negative,0.03443637897687984,1,crush,False,likely label noise,@jorrynja: 6. @ your bf/gf/crush ??' @Ter_ell ??
+2664,false negative,0.09626338520343468,1,crush,False,likely label noise,Ina Buted Girl Crush??
+2871,false negative,0.21994896918379028,1,damage,True,likely label noise,"@Drothvader @CM_Nevalistis you can keep this please!!!!! Arachys
+    [2 Pieces] - Now deals 4000% weapon damage (up from 2500%)"
+3058,false negative,0.35867872842614784,1,deaths,True,news about past events,This why BSF Jawans died Fidayeen has AKs and they bloody #INSAS! INSAS rifles not to blame for soldiers' deaths MoD http://t.co/1Lk1EQwyUW
+3252,false negative,0.15109605489555353,1,deluged,False,likely label noise,They've come back!! &gt;&gt; Flying ant day: Capital deluged by annual swarm of winged insects http://t.co/mNkoYZ76Cp
+3253,false negative,0.12181798489937427,1,demolish,False,likely label noise,Rand Paul's Debate Strategy 'demolish Some other bad ideas out there or point out maybe that there are some em... http://t.co/qzdqRBr4Lh
+3318,false negative,0.04860121340286685,1,demolished,True,likely label noise,Got my first gamer troll I just demolished a kid from Philly with Toronto on MLB and he was upset #BacktoBack #ChargedUp ??????
+3370,false negative,0.19094709119063116,1,demolition,False,likely label noise,Demolition Means Progress: Flint Michigan and the Fate of the American Metropolis Highsmith https://t.co/ZvoBMDxHGP
+3376,false negative,0.29414786552569105,1,demolition,False,likely label noise,Delmont's 'Onion House' Purchased After Plans For Demolition http://t.co/yojKfQeJ6s
+3484,false negative,0.1752797850221819,1,derailed,True,real incident told in plain personal words,So a train derailed and instead of me getting to work early like I would've I'm now late as fuck
+3554,false negative,0.20894057461579438,1,desolate,False,likely label noise,Thanks a lot roadworks men cos a tube strike wasn't disruptive enough so having to walk the desolate route from Tottenham to .....
+3572,false negative,0.2281496299298118,1,desolate,False,likely label noise,I totally agree. They rape kill destroy and leave land desolate. Action needs to happen before the swarm swells. https://t.co/Twcds433YI
+3724,false negative,0.18952706097582275,1,destroyed,False,likely label noise,@freeMurphy Your hot take on Canada's hitchhiking garbage-bot (destroyed in Philly) was sorely needed.
+3949,false negative,0.014326029866235115,1,devastation,True,likely label noise,I'm in utter shock and devastation you don't go to work to be left feeling how I do now. Life really is too short ??
+3970,false negative,0.3010014842500008,1,devastation,True,likely label noise,@Pam_Palmater i agree with @perrybellegarde to get out &amp; vote. Look at devastation @pmharper caused #FirstNations #IdleNoMore #cndpoli #yyj
+4150,false negative,0.25799553280176496,1,drown,False,likely label noise,.@karijobe and her band killed it tonight.  It was almost loud enough to drown out the tambourine behind me..... @codycarnes @AG_USA
+4233,false negative,0.4001231572073391,1,drowned,True,news about past events,Jacksonville  family bands together as memorial is planned for  ... http://t.co/tilgurKv7Z
+4273,false negative,0.18729228181766858,1,drowning,True,likely label noise,@NigelTanner1 Believe it or not we've had too MUCH rain here. Our newly planted maple trees are actually drowning.
+4441,false negative,0.20212111421174916,1,electrocute,False,likely label noise,"@FoxNews He still has his beard - has he been visited by any1 while in prison? If he keeps that hideous beard electrocute him! 
+#UglyPeople"
+4459,false negative,0.3515986372565601,1,electrocuted,True,news about past events,Youth electrocuted in Khulna  | http://t.co/3EnyNdXpPm https://t.co/GQpi7jMKan via @sharethis
+4476,false negative,0.051085393893544134,1,electrocuted,True,real incident told in plain personal words,I was blow drying my hair &amp; the cable caught on fire. I let go of it as soon as I realized. Just before I could get electrocuted ??
+4491,false negative,0.3086161410801817,1,electrocuted,True,real incident told in plain personal words,"Worked in factory pressing designs onto T-shirts was electrocuted 
+d/t faulty ground. Boss docked my pay while I was at ER #WorstSummerJob"
+4590,false negative,0.359534298937771,1,emergency plan,True,"hypothetical, warning, drill or forecast",A big issue left undone is HOW to get home if adverse weather hits. @GoTriangle has no real emergency plan in place https://t.co/s7xdXuudcy
+4608,false negative,0.3138297907693601,1,emergency services,True,likely label noise,We're #hiring! Click to apply: RN II/EMERGENCY SERVICES/FT/7P-7A - http://t.co/NV3Uxv9IMX #Nursing #Houston TX http://t.co/ej30IhrEA9
+4725,false negative,0.3839981969133584,1,evacuate,True,likely label noise,Disregard my snap story there is an angry white girl riot happening as we speak. #evacuate
+4753,false negative,0.22693818487763642,1,evacuate,True,"song, film, game, sport or fiction",@MeetKakarotto 'Don't bother while you were offline I managed to evacuate everyone out of here including Hinata so so go ahead and cause--
+4895,false negative,0.041128484656887794,1,explode,False,likely label noise,@allen_enbot If you mess up it's gonna explode...
+4945,false negative,0.27854671474782583,1,exploded,True,"song, film, game, sport or fiction",Kai Forbath just demolished a weather station set up on a drill field with a missed field goal. Thing just exploded into metal bits.
+4982,false negative,0.12425130213616582,1,explosion,True,likely label noise,@colinhoffman29 I hope he does. And I hope you die in the explosion too
+5106,false negative,0.36413682668715763,1,famine,True,news about past events,Maratha raiders scorched their lands &amp; Punjab refused them food aid during the 1943 famine wonder if Bengalis harbor some 'hard feelings'
+5175,false negative,0.41855287547839737,1,fatalities,True,other,"#Seattle's deadliest red light runner intersections revealed
+ http://t.co/gHk9Xup6E0"
+5186,false negative,0.10497012119283766,1,fatalities,True,"song, film, game, sport or fiction","-??-
+; kitana
+? her fatalities slay me
+_x0089_ÛÓkody? (Vine by @KOMBATFANS33) https://t.co/uMajwSNLUF"
+5278,false negative,0.06936917061923949,1,fear,False,likely label noise,"The Opposite of Love is Fear Here_x0089_Ûªs Why
+http://t.co/r5bXZzhXkm"
+5461,false negative,0.09292849862754719,1,flames,True,likely label noise,New Giant Flames (GIANT FULL BLACK PANTOFEL) info/order sms:087809233445 pin:23928835 http://t.co/dthNEezupe  pic.twitter.com/pNPiZoDY
+5479,false negative,0.18482367170737346,1,flames,True,likely label noise,@gilderoy i wish i was good enough to add flames to my nails im on fire
+5497,false negative,0.18200963082081442,1,flames,True,likely label noise,@selmoooooo @_edvinnn @imTariik @dzafic_haris selmo u not catching flames from me  im just gonna be witnessing the slaughter
+5713,false negative,0.3544815486067246,1,forest fire,False,"song, film, game, sport or fiction",I added a video to a @YouTube playlist http://t.co/bcjYleRRYX Ori and the Bind forest ep 6 'Fire and death'
+5789,false negative,0.3359726796696781,1,hail,True,likely label noise,"GREAT MICHIGAN TECHNIQUE CAMP
+B1G THANKS TO @bmurph1019 
+@hail_Youtsey . @termn8r13 
+#GoBlue #WrestleOn http://t.co/OasKgki6Qj"
+5955,false negative,0.23804040693974246,1,hazard,False,"song, film, game, sport or fiction",CONFIRMED: Sanchez Hazard and Bolasie will be out for the rest of the season. https://t.co/7Ct01nEptL
+6061,false negative,0.23747339083135033,1,heat wave,True,real incident told in plain personal words,It's kinda cool tonight. Is the heat wave finally over?? ???? 7amdollela 3la kulli 7aal
+6126,false negative,0.14799599446964215,1,hellfire,False,"song, film, game, sport or fiction",Fel Lord Zakuun is about to DIE ! #Hellfire #WOD http://t.co/x1oNV3d5uX
+6135,false negative,0.3377590378951103,1,hijack,True,likely label noise,Tension In Bayelsa As Patience Jonathan Plans To Hijack APC PDP - http://t.co/ComLG0VdbV
+6140,false negative,0.40511404920367333,1,hijack,True,likely label noise,@dreamoforgonon @TeeEss not to hijack but as a bona fide cislady I can confirm this as true; incidental homosexuality =/= gay/bi for women.
+6164,false negative,0.39694231725113704,1,hijack,True,likely label noise,{:en}Tension In Bayelsa As Patience Jonathan Plans To Hijack APCåÊPDP{:} http://t.co/W1ufeibALa http://t.co/bIULQpRxke
+6170,false negative,0.32975878827749544,1,hijack,True,likely label noise,#LatestNews: Tension In Bayelsa As Patience Jonathan Plans To Hijack APC PDP
+6271,false negative,0.23043131391877003,1,hijacking,False,news about past events,@Drsarwatzaib070 come on. IK will face MCourt for attacking parliment and hijacking TV station.
+6315,false negative,0.21717886750282187,1,hostage,True,real incident told in plain personal words,Murfreesboro peeps- I'm hearing Walmart on S Rutherford is on lockdown with a hostage is that true or a rumor?
+6394,false negative,0.04672281722070467,1,hurricane,True,likely label noise,@Hurricane_Dame ???????? I don't have them they out here
+6429,false negative,0.33762621499151696,1,hurricane,True,likely label noise,@Hurricane_Dolce no prob
+6434,false negative,0.36851482664127916,1,hurricane,True,likely label noise,Ashley and I on going to hurricane harbor Friday. ?? http://t.co/ScEfPFvAEU
+6495,false negative,0.34034647975408294,1,injuries,False,real incident told in plain personal words,My baby girls car wreak this afternoon thank God no serious injuries and she was wearing her seatbelt!!!... http://t.co/NJQV45ndS2
+6624,false negative,0.28332499551919654,1,inundated,False,likely label noise,This is set to become a huge one month wonder. (And then Pornhub will be inundated....) http://t.co/gghfx8PzMh
+6702,false negative,0.33676135787490624,1,lava,False,likely label noise,The sunset looked like an erupting volcano .... My initial thought was the Pixar short Lava http://t.co/g4sChqFEsT
+6814,false negative,0.31700499782066616,1,loud bang,False,likely label noise,Nearly had a heart attack just now; loud bang against window next to me_x0089_Û_turns out it was two birds flying into the glass.
+6857,false negative,0.3119005962124209,1,mass murder,False,likely label noise,We have different moral systems. Mine rejects the mass murder of innocents yours explicitly endorses such behavior. https://t.co/qadRKEJZ9T
+6916,false negative,0.14574139622756113,1,mass murderer,True,likely label noise,You happen to conveniently 'forget' about how you Zionists revere and 'honour' mass murderer Baruch Goldstein.  https://t.co/3KOB7xBeA0
+7147,false negative,0.09827945124742875,1,mudslide,False,likely label noise,It looks like a mudslide!' And #GBBO is back with a belter!
+7160,false negative,0.22426597416999672,1,mudslide,False,likely label noise,It looks like a mudslide' poor thing! ?? #greatbritishbakeoff
+7167,false negative,0.08384764222897766,1,mudslide,False,likely label noise,@SophieWisey I couldn't. #mudslide
+7179,false negative,0.25914012352227345,1,mudslide,False,likely label noise,@UrufuSanRagu a Mudslide?
+7183,false negative,0.2945602922613697,1,mudslide,False,likely label noise,@new_hart2010 #mudslide... nuff said #GBBO
+7294,false negative,0.14042692371733664,1,nuclear disaster,False,sarcasm or humour,Chernobyl disaster - Wikipedia the free encyclopedia don't you just love the nuclear technology it's so glorious  https://t.co/GHucazjSxB
+7425,false negative,0.16965287174069046,1,obliterated,False,"hypothetical, warning, drill or forecast",WACKOS like #MicheleBachman predict the WORLD will SOON be OBLITERATED by a burning firey INFERNO but cant accept #GlobalWarming!! HELLO!!!
+7463,false negative,0.06700620229813654,1,obliteration,False,likely label noise,@tiggr_ why only Squad Obliteration?
+7611,false negative,0.032162649299300794,1,pandemonium,False,likely label noise,Pandemonium use to be my fav cd ?? I had to get it http://t.co/6WhUgaeM3C
+7698,false negative,0.05854607370429776,1,panicking,False,likely label noise,@Dirk_NoMissSki yea but if someone faints why are they panicking?.. thats basic stuff ??
+7984,false negative,0.3422219596775917,1,razed,False,likely label noise,@DavidVonderhaar At least you were sincere ??
+8125,false negative,0.18405680396951707,1,rescued,True,likely label noise,Why weren't they taken back to Africa once rescued? #c4news
+8234,false negative,0.20271273546356947,1,riot,False,news about past events,@DavidJordan88 @Stephanenny Except we don't know who started the riot or if it even makes sense to credit any particular individuals...
+8279,false negative,0.24270134199727442,1,rioting,True,news about past events,The last time a high profile name was due to be signing for #nffc the City was rioting! Wesley Verhoek now a household name! #don'tpanic
+8363,false negative,0.3973782691872218,1,ruin,False,likely label noise,Four Things That May Ruin Your Personal Injury Accident Claim http://t.co/ZU9YYdF5DI
+8408,false negative,0.3179841886293022,1,sandstorm,False,"song, film, game, sport or fiction",SANDSTORM!!! WOO HOO!!
+8448,false negative,0.16070541320164905,1,screamed,False,"song, film, game, sport or fiction",@GodOf_Mischief_ -of Loki's daggers she pulled it out and jammed it into Mina's thigh. When Mina screamed and grabbed at her leg sif-
+8450,false negative,0.05081421373042919,1,screamed,False,likely label noise,"OMFG??
+Didnt expect Drag Me Down to be the first song Pandora played 
+
+OMFG I SCREAMED SO LOUD
+My coworker is scared http://t.co/VzcvAdkcQp"
+8584,false negative,0.025789784198692347,1,screams,False,likely label noise,When you go to a concert and someone screams in your ear... Does it look like I wanna loose my hearing anytime soon???
+8643,false negative,0.20845927061110125,1,sinkhole,True,sarcasm or humour,MRW when a sinkhole opens up beneath my friends and I... #gif #funny #lol #comedy #iFunny #video #image #RT http://t.co/XiYdYfptru
+8693,false negative,0.3723604618453316,1,sinking,False,metaphor or idiom,After a Few Years Afloat Pension Plans Start Sinking Again http://t.co/4cEEuzWHvf
+8816,false negative,0.05935766955093777,1,sirens,False,real incident told in plain personal words,@TravelElixir Any idea what's going on? I hear no sirens but this damn helo is flying so low my apt is shaking!
+8825,false negative,0.19916436556484304,1,sirens,False,likely label noise,Photoset: hakogaku: ?åÊI am a kurd. i was born on a battlefield. raised on a battlefield. gunfire sirens... http://t.co/obp595W7tm
+8872,false negative,0.25303387848310216,1,smoke,False,real incident told in plain personal words,@BillMcCabe  sky looks clear.... No smoke from the fires. Enjoy your time in Tahoe. One of my favorite places!
+9040,false negative,0.04082273779023852,1,stretcher,False,likely label noise,@Stretcher @witter @Rexyy @Towel show me a picture of it
+9574,false negative,0.21300341230588507,1,thunder,True,likely label noise,@OriginalFunko @Spencers THUNDER BUDDYS!!!! THUNDER BUDDYS!!!!
+9589,false negative,0.1748228173323245,1,thunder,True,likely label noise,I hear lightening and see thunder
+9709,false negative,0.2919621624445455,1,tragedy,True,likely label noise,shit is hard to get over but sometimes the tragedy means it's over soulja..
+9764,false negative,0.18503080872740116,1,trapped,False,"song, film, game, sport or fiction",@onihimedesu the whole city is trapped! You can't leave the city! This was supposed to be a normal sports manga wit a love triangle (c)
+9828,false negative,0.38020927553199396,1,trauma,True,likely label noise,Butt Trauma Extraordinaire
+9933,false negative,0.3411808018629113,1,trouble,False,likely label noise,Strawberries are in big trouble. Scientists race to find solution. http://t.co/MqydXRLae7 http://t.co/EpJjkB4Be9
+9972,false negative,0.2354991905381695,1,tsunami,False,metaphor or idiom,"Crptotech tsunami and banks.
+ http://t.co/KHzTeVeDja #Banking #tech #bitcoing #blockchain"
+9988,false negative,0.2297244271671256,1,tsunami,False,metaphor or idiom,@slone did the First World War Ever Truly End? The Ripples Are With Still and have been compound into low level Tsunami
+10012,false negative,0.03537054404749737,1,twister,False,"song, film, game, sport or fiction","950. If a landslide tumbles down todayI'm on your side
+
+And if a twister sweeps it all away-
+
+YOU'RE ON YOUR OWN BITCH!*runs into distance*"
+10127,false negative,0.1657440723306369,1,upheaval,False,likely label noise,"How long O Lord (Study 3)
+ The sixth seal opens the events of Revelation 12. The political upheaval in the Roman... http://t.co/GW0CXoOJyV"
+10239,false negative,0.22947633254223485,1,volcano,True,likely label noise,@alextucker VOLCANO BOWL DRINK
+10270,false negative,0.37274993954975133,1,war zone,True,news about past events,#WorldWatchesFerguson #Florida @GovJayNixon @clairecmc How dare you turn our streets into a war zone -a war against CITIZENS?
+10288,false negative,0.27621809797716157,1,weapon,True,likely label noise,Abe government said the missiles were not 'weapon' so JSDF could provide them to the ally when collective self defense right was exercised.
+10366,false negative,0.176734220726383,1,weapons,True,"song, film, game, sport or fiction",#Battlefield 1942 forgotten hope secret weapons
+10390,false negative,0.11954006116818748,1,whirlwind,True,likely label noise,A quarter whirlwind. They don't see it coming.
+10412,false negative,0.31865446996252383,1,whirlwind,True,likely label noise,@byuwnbeki The sad eyes and tacit stories in your heart that night in which the whirlwind was raging
+10536,false negative,0.40538990441474265,1,windstorm,True,slang or out-of-vocabulary words,Windstorm lastingness perquisite - acquiesce in a twister retreat: ZiUW http://t.co/iRt4kkgsJx
+10601,false negative,0.182090620670562,1,wounded,True,likely label noise,Let's not forget our wounded female veterans. http://t.co/rZ7fbr10xw
+10626,false negative,0.2842322900548699,1,wounded,True,likely label noise,.@wwp is serving more than 75k veterans. 52k OIF/OEF vets have physical wounds; many more have invisible ones http://t.co/sHHLV4dPlz #client
+10680,false negative,0.09573587630947505,1,wounds,True,likely label noise,"Crawling in my skin
+These wounds they will not hea"
+10823,false negative,0.02443820114044885,1,wrecked,False,likely label noise,@Kirafrog @mount_wario Did you get wrecked again?
+76,false positive,0.625330914406573,0,ablaze,True,"report on a non-emergency (policy, business, crime, product)",SANTA CRUZ _x0089_ÛÓ Head of the St Elizabeth Police Superintendent Lanford Salmon has r ... - http://t.co/vplR5Hka2u http://t.co/SxHW2TNNLf
+86,false positive,0.5014589675607025,0,ablaze,True,metaphor or idiom,"Progressive greetings!
+
+In about a month students would have set their pens ablaze in The Torch Publications'... http://t.co/9FxPiXQuJt"
+316,false positive,0.6035766023145214,0,annihilated,True,"hypothetical, warning, drill or forecast",One thing for sure-God has promised Israel will not be annihilated. But...the horror of Iran w/nukes. https://t.co/xn09Mx6sxy
+336,false positive,0.4232563290385129,0,annihilated,True,"song, film, game, sport or fiction",@TomcatArts 'who then were annihilated by the legion itself. The survivors of the imperfect hybrid project quickly formed a new secret cell
+349,false positive,0.7380131314994958,0,annihilation,False,"report on a non-emergency (policy, business, crime, product)",U.S National Park Services Tonto National Forest: Stop the Annihilation of the Salt River Wild Horse... http://t.co/6LoJOoROuk via @Change
+386,false positive,0.4740444383812152,0,annihilation,False,"report on a non-emergency (policy, business, crime, product)",Please sign &amp; RT to save #SaltRiverWildHorses http://t.co/IKUAYUSEqt http://t.co/BQBHUyfmE9
+420,false positive,0.6789276003860687,0,apocalypse,True,"song, film, game, sport or fiction",candylit: Imagine sarumi in a zombie apocalypse Fighting back to back Heart to heart conversations over the... http://t.co/xIZkjffF29
+489,false positive,0.6257037882415314,0,armageddon,False,metaphor or idiom,9 Charts Prove Financial Crisis Part 2 Has BEGUN!: The Financial Armageddon Economic Collapse Blog tracks tren... http://t.co/vHCXTvCINr
+520,false positive,0.5990450066913308,0,army,False,"report on a non-emergency (policy, business, crime, product)",".: .: .: .: .: .: .: .: .: .: .: .: .: .: .: .: .: .: .: .: .: RT DrAyesha4: #IndiaKoMunTorJawabDo
+
+Indian Army ki_x0089_Û_ http://t.co/WJLJq3yA4g"
+574,false positive,0.8755646242681322,0,arson,True,likely label noise,Mourning notices for stabbing arson victims stir _x0089_Û÷politics of grief_x0089_Ûª in Israel: Posters for Shira Banki and A... http://t.co/3GZ5zQQTHe
+615,false positive,0.8108447140188696,0,arsonist,False,likely label noise,Video Captures Man Removing American Flag From Long Beach CA Home Burning It; Arsonist Sought http://t.co/JP2QlrunjJ http://t.co/jbpgkGOwSi
+679,false positive,0.4792103575112095,0,attack,True,metaphor or idiom,@CaIxxum5SOS thanks for the damn heart attack
+687,false positive,0.48769711318101594,0,attack,True,"report on a non-emergency (policy, business, crime, product)",Heart disease prevention: What about secondhand smoke? http://t.co/YdgMGBrYL2
+806,false positive,0.5374723796000552,0,battle,False,"song, film, game, sport or fiction",What really happened in the Taken King Story Trailer. A space battle that ripped a hole in Saturn. @EyTay @neur0sis http://t.co/ZYRZX6dfki
+826,false positive,0.43369856687264235,0,battle,False,news about past events,"#LonePine remembered around Australia as 'descendants' grow via @666canberra #Gallipoli #WW1
+http://t.co/T4fvVnRPc5 http://t.co/0zZnbVFUVO"
+841,false positive,0.42712628102051076,0,bioterror,True,"report on a non-emergency (policy, business, crime, product)",FedEx no longer will ship potential bioterror pathogens http://t.co/CHORr2XOVp via @AtlBizChron
+842,false positive,0.6116124867042863,0,bioterror,True,"report on a non-emergency (policy, business, crime, product)",#frontpage: #Bioterror lab faced secret sanctions. #RickPerry doesn't make the cut for @FoxNews #GOPDebate http://t.co/fZujg7sXJg @USATODAY
+884,false positive,0.9363202775693606,0,bioterrorism,True,"report on a non-emergency (policy, business, crime, product)",Firepower in the lab [electronic resource] : automation in the fight against infectious diseases and bioterrorism /_x0089_Û_ http://t.co/KvpbybglSR
+903,false positive,0.8106187089733211,0,bioterrorism,True,"hypothetical, warning, drill or forecast",Does This Prepare Us? HHS Selects 9 Regional Special #Pathogen Treatment Centers #Bioterrorism #Infectious #Ebola http://t.co/Qmo1TxxDkj
+952,false positive,0.6084264679028963,0,blaze,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",What Dems do. Blaze covered months ago.Chicago police detained thousands of black Americans at interrogation facility http://t.co/UWItVBsbnC
+997,false positive,0.7641479441098896,0,blazing,False,other,"S3XLEAK!!!
+Ph0tos of 19yrs old Ash@wo lady in Festac town from Delta exp0sed on BBM 5 leaked pictures... http://t.co/ixREhM05yq"
+1071,false positive,0.5268764264985518,0,bleeding,False,metaphor or idiom,@tammy_w1997 @ElijahMallari bleeding wild things running around the apartment while hes in work at the bar ????????
+1149,false positive,0.5004530704452358,0,blight,False,"report on a non-emergency (policy, business, crime, product)",City program to help turn blight into greenspace: The Tennessee Housing Development_x0089_Û_ http://t.co/ZZcbBQyJ1q  #news http://t.co/KKSgHsblFH
+1289,false positive,0.5156194707669518,0,bloody,False,"song, film, game, sport or fiction",A Nightmare On Elm Street' Is Getting Remade... Again - http://t.co/HvwkJQXXyT
+1488,false positive,0.427289524978403,0,body bags,False,"song, film, game, sport or fiction",The Body Bags has a show on 08/07/2015 at 07:30 PM @ Tremont Music Hall in Charlotte NC http://t.co/FpKiqbus9r #concert
+1726,false positive,0.7394806854228614,0,buildings burning,True,metaphor or idiom,kou is like [CASH REGISTER] [BUILDINGS BURNING]
+1747,false positive,0.47652233755220913,0,buildings burning,True,"hypothetical, warning, drill or forecast",Ever since Kelly's burned I keep having dreams about being inside burning buildings ??
+1763,false positive,0.8167764977811771,0,buildings burning,True,"song, film, game, sport or fiction",@RockBottomRadFM Is one of the challenges on Tough Enough rescuing people from burning buildings?
+1766,false positive,0.6855134690471205,0,buildings burning,True,sarcasm or humour,saving babies from burning buildings soaking cake in a shit tonne of alcohol mat is a man after my own heart ?? #GBBO
+1784,false positive,0.48651779689183505,0,buildings on fire,False,sarcasm or humour,square just let booty org write xv im sure we'd do just fine (buildings around me set on fire)
+1889,false positive,0.7603988429468261,0,burning,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",RT @HuffPostComedy: We should build a wall that keeps Burning Man attendees from coming home http://t.co/xwVW1sft4I http://t.co/j7HUKhWmal
+1897,false positive,0.44305483337842544,0,burning,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",the bar method _x0089_ÛÓ integrates the fat burning format of interval training the muscle shaping techniqu http://t.co/xuzee2BUdv
+1911,false positive,0.4403399995678883,0,burning,False,metaphor or idiom,Why put out a fire that's still burning?
+2046,false positive,0.5042531338315762,0,casualties,False,metaphor or idiom,_x0089_ÛÏThe road to power is paved with hypocrisy and casualties._x0089_Û_x009d_ #FrancisUnderwood #HoC https://t.co/zqO6NUvYTu
+2096,false positive,0.8319028003896086,0,casualty,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",Conning Builds Strong Case for Portfolio #Diversification for Property-Casualty Insurers http://t.co/33FbR25t1O
+2108,false positive,0.8023750057925895,0,casualty,True,"report on a non-emergency (policy, business, crime, product)",.@stavernise: France agreed to repay Russia for two warships which were never delivered after economic sanctions  http://t.co/K4H8cq7puo
+2227,false positive,0.8090303928271467,0,chemical emergency,True,"hypothetical, warning, drill or forecast",Google Alert: Emergency units simulate a chemical explosion at NU http://t.co/NDgpWYxu6H
+2230,false positive,0.5342710891142963,0,chemical emergency,True,"hypothetical, warning, drill or forecast",Do you have a plan in case of a pool chemical emergency? Learn more here: http://t.co/UePPjwvLcb #watersafety @CDC
+2349,false positive,0.7227646133687107,0,collapse,True,"report on a non-emergency (policy, business, crime, product)",#ROH3 #JFB #TFB #alrasyid448ItuRasya Correction: Tent Collapse Story http://t.co/iZJToojzKp #US ROH3 SmantiBatam #ROH3SmantiBatam
+2351,false positive,0.76874834731233,0,collapse,True,"report on a non-emergency (policy, business, crime, product)",åÈMGN-AFRICAå¨ pin:263789F4 åÈ Correction: Tent Collapse Story: Correction: Tent Collapse story åÈ http://t.co/fDJUYvZMrv @wizkidayo
+2454,false positive,0.49317093971948084,0,collided,True,news about past events,Cyclist who collided with runner on Roanoke greenway wins $300000 civil verdict http://t.co/WgasoeNCwc via @roanoketimes
+2465,false positive,0.43264263506742867,0,collided,True,"song, film, game, sport or fiction",Mind blown by @GlassAnimals slithering viscous Gold Mine (cover of Yeah Yeah Yeahs + Erykah Badu)_x0089_Û_ http://t.co/7Zb9gm5z0h
+2592,false positive,0.6759125396143987,0,crash,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",Kinetic Typography Crash Course (After Effects) (Video) http://t.co/fL8gCi84Aj #course http://t.co/dVONWIv3l1
+2603,false positive,0.4304731522494672,0,crashed,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",@spicybreads @coxytown i tried downloading it and it crashed after the tutorial
+2711,false positive,0.45821593113401926,0,crushed,False,metaphor or idiom,http://t.co/kG5pLkeDhr WRAPUP 2-U.S. cable TV companies' shares crushed after Disney disappoints http://t.co/QeIhvn3DNQ
+2734,false positive,0.5799937597407183,0,crushed,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",Oil prices falling but drivers could reap benefits http://t.co/QlTwhoJqYA
+2739,false positive,0.5038037863825235,0,crushed,False,slang or out-of-vocabulary words,Nick Williams just hit another bomb. Just crushed it
+2858,false positive,0.574640274000437,0,damage,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",#fitness Knee Damage Solution http://t.co/pUMbrNeBJE
+3048,false positive,0.5089553326998094,0,death,True,news about past events,53 years ago this week is the anniversary of Marilyn Monroe's death RIPRIPRIP
+3054,false positive,0.5035738851125665,0,deaths,True,"report on a non-emergency (policy, business, crime, product)",Bigamist and his _x0089_Û÷first_x0089_Ûª wife are charged in the deaths of his _x0089_Û÷second_x0089_Ûª pregnant wife her child 8 her mother her nephew 1 and their u_x0089_Û_
+3079,false positive,0.8329363313005681,0,deaths,True,context that lives in a link or image,Deaths 3 http://t.co/nApviyGKYK
+3255,false positive,0.4729666256898677,0,demolish,False,"report on a non-emergency (policy, business, crime, product)",Enugu Government to demolish illegal structures at International Conference Centre http://t.co/DaqszZuBUb
+3256,false positive,0.6113045887743593,0,demolish,False,"report on a non-emergency (policy, business, crime, product)",Enugu Government to demolish illegal structures at International Conference Centre: Enugu State government app... http://t.co/MsKn6D3eKH
+3262,false positive,0.6217460878707827,0,demolish,False,"report on a non-emergency (policy, business, crime, product)",Enugu State government appears set to recover some portion of the Enugu International Conference Ce... http://t.co/w56CF75mXE #badotweet
+3288,false positive,0.42254769042725754,0,demolish,False,"report on a non-emergency (policy, business, crime, product)",Postal Service agrees to sell not demolish downtown building http://t.co/7mEpKbF9E8
+3322,false positive,0.4910801463191785,0,demolished,True,news about past events,It was finally demolished in the spring of 2013 and the property has sat vacant since. The just_x0089_Û_: saddlebrooke... http://t.co/KbsTRXNhuP
+3575,false positive,0.5521847174084671,0,desolate,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",@CorleoneDaBoss there isn't anything there its desolate bc of its nature. The significance is that we were the first country to do it
+3700,false positive,0.5978850507641058,0,destroyed,False,metaphor or idiom,@justicemalala @nkeajresq Nkea destroyed lives in Gambia as a mercenary judge.
+3721,false positive,0.7409487567805803,0,destroyed,False,"report on a non-emergency (policy, business, crime, product)",Russian customs destroyed a total of 319 tons of food today phew! Some Italian meats were burned in an incinerator in Pulkovo airport.
+4012,false positive,0.43572627744124026,0,disaster,True,metaphor or idiom,beautiful disaster https://t.co/qm5Sz0fyU8
+4034,false positive,0.5360286081401525,0,disaster,True,"song, film, game, sport or fiction",RT @AmznFavorites THE DEVEREAUX DISASTER. 'Exciting scifi #thriller...' http://t.co/Mw9amBgAfq #SciFi #Kindle
+4262,false positive,0.6077101743680238,0,drowning,True,context that lives in a link or image,#ICYMI #Annoucement from Al Jackson... http://t.co/7BevuJE5eP
+4312,false positive,0.4848779980587244,0,dust storm,True,sarcasm or humour,I keep sneezing either someone placed a southern dust storm in my house or someone talkin smack
+4355,false positive,0.5254143232432904,0,earthquake,False,"song, film, game, sport or fiction",Posted a new song: 'Earthquake' http://t.co/RfTyyZ4GwJ http://t.co/lau0Ay7ahV
+4498,false positive,0.4689914135410551,0,emergency,True,"report on a non-emergency (policy, business, crime, product)","A whistleblower lawsuit accuses that supervisor of sleeping on the job more than once according to officials. 
+
+http://t.co/IPwySnik0G"
+4628,false positive,0.5077059397932647,0,emergency services,True,"report on a non-emergency (policy, business, crime, product)",#Healthcare #Job in #Kodiak AK: Emergency Services Supervisor - Emergency... at Providence Health &amp; Services http://t.co/8KJ1wDAiGj #Jobs
+4656,false positive,0.5356440174382405,0,engulfed,True,news about past events,He came to a land which was engulfed in tribal war and turned it into a land of peace i.e. Madinah. #ProphetMuhammad #islam
+4738,false positive,0.5934405197247187,0,evacuate,True,sarcasm or humour,No don't evacuate the students just throw them in the dungeon. That is stupid.
+4759,false positive,0.5087034508602682,0,evacuate,True,sarcasm or humour,Wow. #FIFA16 has Pre Season Tournaments in Career Mode. Bloody hell evacuate the building #whocares
+4798,false positive,0.6483977113291876,0,evacuated,False,"report on a non-emergency (policy, business, crime, product)",Ahrar Al Sham: In our negotiations with Iran over Al Zabadani they wanted all Sunnis evacuated out of Al Zabadani!
+4808,false positive,0.7685680380178797,0,evacuated,False,other,"I got evacuated from the cinema 30 mins through Inside Out
+Kill me please"
+4858,false positive,0.6336072754685907,0,evacuation,False,"hypothetical, warning, drill or forecast",Evacuation drill at work. The fire doors wouldn't open so i got to smash the emergency release glass #feelingmanly
+4981,false positive,0.5115238126775229,0,explosion,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",Aspiring musician &amp; song writer shares her talent at the GMMBC Youth Explosion on this past Saturday. http://t.co/OmjMTU9kFG
+5008,false positive,0.8665080355409289,0,explosion,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",For those that were interested in the gun powder art discussed at the end of 'Introduction to Theological Aesthetic' http://t.co/BZ3iR4GMWj
+5038,false positive,0.808164881979478,0,eyewitness,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",WFTV Eyewitness News: TN school psychologist arrested in Florida on child porn charges http://t.co/lgGLf5yrMe
+5056,false positive,0.4358364869660137,0,eyewitness,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",WFTV Eyewitness News: FBI: Man who stole US secrets 'married' Honduran minors for sex http://t.co/NdwEp6IZDQ
+5211,false positive,0.5217382851256539,0,fatality,True,"song, film, game, sport or fiction",@EBROINTHEAM jay....big L....pun....biggie...wrap over...zero question....fatality...flawless victory http://t.co/Y33QcKq7qD
+5332,false positive,0.5318302444934618,0,fire,True,metaphor or idiom,Dear @CanonUSAimaging I brought it ;) #CanonBringIt #Fire  #CanonTattoo #MN #TheresMoreWhereThatCameFrom http://t.co/tCXxHdJAs6
+5366,false positive,0.8724754436974883,0,fire truck,True,"report on a non-emergency (policy, business, crime, product)",#RFP: Fire Truck Service Body for F-450 (Fire fighting rescue &amp; safety equipment Transporta... http://t.co/8GtRvEcE1N
+5391,false positive,0.9128354346156285,0,fire truck,True,"report on a non-emergency (policy, business, crime, product)",Trident 90225 Chevy fire Truck w/ Pumper  IMS Fire Dept. Red HO 1:87  plastic http://t.co/FAQNFUpeGn http://t.co/mQfOfKXtyh
+5404,false positive,0.7877615026538983,0,fire truck,True,other,theres a fire truck in this parking lot
+5538,false positive,0.8373805637771253,0,flattened,False,"report on a non-emergency (policy, business, crime, product)",Fylde Building set to be flattened: One of Preston_x0089_Ûªs city centre iconic buildings is disappearing from the skyline. http://t.co/PdKHBdG9hO
+5561,false positive,0.4754020417076263,0,flood,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",when fizzy is sitting in the regular flood seats ...... and no one knows who she is.....
+5570,false positive,0.5971801662143164,0,flood,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",2pcs 18W CREE Led Work Light  Offroad Lamp Car Truck Boat Mining 4WD FLOOD BEAM - Full rea_x0089_Û_ http://t.co/VDeFmulx43 http://t.co/yqpAIjSa5g
+5619,false positive,0.5566233121463605,0,flooding,True,"hypothetical, warning, drill or forecast",Tips to prevent basement leaks - Create control joints to eliminate random cracking. #homeimprovement #Flooding http://t.co/Kx8cU4s8T1
+5837,false positive,0.5067939839258934,0,hailstorm,True,context that lives in a link or image,Nice job Calgary transit ! http://t.co/RGOGUyt0LF
+5962,false positive,0.5051028806429638,0,hazard,False,metaphor or idiom,"December 2011 court dismissed the group charge of rape victims saying 'getting raped was an occupational hazard..!'
+
+US military = ISIS!"
+5990,false positive,0.7752067505538216,0,hazardous,True,"hypothetical, warning, drill or forecast",JAX issues Hazardous Weather Outlook (HWO) http://t.co/fuCOQhcLAD
+6066,false positive,0.46245642489495326,0,heat wave,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",Chilli heat wave Doritos never fail!
+6162,false positive,0.632195211532372,0,hijack,True,"report on a non-emergency (policy, business, crime, product)",Jeep Cherokee Owners File Lawsuit Against Fiat Chrysler Harman After Hackers ... - The Consumerist http://t.co/2hocEP41kH #mcgsecure
+6301,false positive,0.6539816343256363,0,hostage,True,likely label noise,Who is Tomislav Salopek the Islamic State's Most Recent Hostage? - http://t.co/wiQJERUktF
+6334,false positive,0.5456691566266462,0,hostage,True,metaphor or idiom,Dysfunctional McConnell plans on holding Judicial Nominations hostage. Another example of how GOP can_x0089_Ûªt govern. http://t.co/VT2akY5MgK _x0089_Û_
+6422,false positive,0.6390548466661596,0,hurricane,True,sarcasm or humour,"Entertain this thought for a moment:
+
+diarrhea hurricane"
+6425,false positive,0.6208196987187865,0,hurricane,True,"song, film, game, sport or fiction",Stream HYPE HURRICANE
+6450,false positive,0.77503763536461,0,injured,True,"report on a non-emergency (policy, business, crime, product)",#WakeUpFlorida... #Floridians more likely to be killed/injured by a #TrophyHunt killer's gun than by ISIS.  https://t.co/j5In8meXAJ
+6546,false positive,0.49778307411105854,0,injury,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",Enter the world of extreme diving _x0089_ÛÓ 9 stories up and into the Volga River http://t.co/dMTZMgyRiK
+6565,false positive,0.6427311874418472,0,injury,True,"song, film, game, sport or fiction",@Patricia_Traina any update on the McClain injury from today's practice?#NYG
+6667,false positive,0.5776542550896008,0,landslide,True,metaphor or idiom,@awadgolf @GOP a capitalist would win biggest landslide in history people who haven't voted in years even OLD SCHOOL DEMS would elect him.
+6682,false positive,0.7614436473092324,0,landslide,True,metaphor or idiom,Since1970the 2 biggest depreciations in CAD:USD in yr b4federal election coincide w/landslide win for opposition' http://t.co/wgqKXmby3B
+6697,false positive,0.42327184230821935,0,landslide,True,metaphor or idiom,@Morning_Joe @Reince @PressSec Joe ur so smart u should run 4 president Ur perfect !The American people love assholes u'd win by a landslide
+6799,false positive,0.5060683686061788,0,loud bang,False,sarcasm or humour,kabwandi_: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6800,false positive,0.48125900179964765,0,loud bang,False,sarcasm or humour,tkyonly1fmk: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6804,false positive,0.5118778622944099,0,loud bang,False,sarcasm or humour,Ercjmnea: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6807,false positive,0.49893883339576384,0,loud bang,False,sarcasm or humour,kotolily_: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6808,false positive,0.4928417262862235,0,loud bang,False,sarcasm or humour,tarmineta3: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6809,false positive,0.4788852639798336,0,loud bang,False,sarcasm or humour,shawie17shawie: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6819,false positive,0.4819518806803608,0,loud bang,False,sarcasm or humour,nikoniko12022: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6824,false positive,0.49284385423837024,0,loud bang,False,sarcasm or humour,k_matako_bot: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6830,false positive,0.5155574601621354,0,loud bang,False,sarcasm or humour,Kijima_Matako: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6832,false positive,0.4986946632496995,0,loud bang,False,sarcasm or humour,matako_3: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6834,false positive,0.49967266577292496,0,loud bang,False,sarcasm or humour,ykelquiban: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6844,false positive,0.5075546829978186,0,loud bang,False,sarcasm or humour,matako_milk: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6847,false positive,0.4994012935834273,0,loud bang,False,sarcasm or humour,ColnHarun: Breaking news! Unconfirmed! I just heard a loud bang nearby. in what appears to be a blast of wind from my neighbour's ass.
+6915,false positive,0.5243653023448538,0,mass murderer,True,metaphor or idiom,.@LibertyGeek83 Something about kissing the ass of mass murderer doesn't sit right with me. @POTUS feels this is ok. http://t.co/LeJ5OnUs9Q
+6937,false positive,0.7206608762148715,0,mass murderer,True,metaphor or idiom,@BenignoVito @LibertyBell1000 HILLARYMASS MURDERER.
+7131,false positive,0.5750415150622984,0,military,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",@TeamHendrick @TeamHendrick @RIRInsider Fingers crossed that there will be a driver from Hendricks in Military Hospitality w/ @neanea2724!
+7195,false positive,0.4379698297061096,0,natural disaster,True,"song, film, game, sport or fiction",she's a natural disaster she's the last of the American girls ??
+7250,false positive,0.8421037703555038,0,nuclear disaster,False,metaphor or idiom,"Nuclear deal disaster.
+
+#IranDeal #NoNuclearIran #BadIranDeal @JebBush @BarackObama http://t.co/z7phPjtqud"
+7275,false positive,0.7538799098267117,0,nuclear disaster,False,metaphor or idiom,@drvox Trump can say nice things about nuclear power but 'drill baby drill!' + AGW denial = policy disaster for nuclear power.
+7297,false positive,0.6831118342101737,0,nuclear reactor,True,"report on a non-emergency (policy, business, crime, product)",Finnish Nuclear Plant to Move Ahead After Financing Secured-&gt; http://t.co/uHkXMXaB9l
+7311,false positive,0.4776097025686112,0,nuclear reactor,True,"hypothetical, warning, drill or forecast",Nuclear reactor railguns would be a great way to deliver t1000s.
+7330,false positive,0.6628693038349259,0,nuclear reactor,True,"report on a non-emergency (policy, business, crime, product)",Finnish nuclear plant to move ahead after financing secured http://t.co/D8aWX2okKe via @business
+7332,false positive,0.7120494070878899,0,nuclear reactor,True,"report on a non-emergency (policy, business, crime, product)",A little filming inside a Nuclear Reactor at #Chernobyl @SonyProUSA @LumixUSA @DJIGlobal @ProfBrianCox @RT_America https://t.co/2GLjhvEAD9
+7338,false positive,0.6414303690113399,0,nuclear reactor,True,"report on a non-emergency (policy, business, crime, product)",Finnish ministers: Fennovoima nuclear reactor will go ahead http://t.co/mqMCOLwBzc
+7340,false positive,0.845779184965706,0,nuclear reactor,True,"report on a non-emergency (policy, business, crime, product)",Aug. 5: The Fort Calhoun Nuclear Station is at 100% capacity today according to the NRC: http://t.co/pztbQImpuW
+7529,false positive,0.7310782225527248,0,oil spill,False,metaphor or idiom,@TroySlaby22 slicker than an oil spill
+7631,false positive,0.541343711628424,0,pandemonium,False,other,Exquisite asian in sto... http://t.co/Y9w0V6Te9O #cumshot #sex #porn #video #porno #free
+7765,false positive,0.7013934903484061,0,police,True,"report on a non-emergency (policy, business, crime, product)",UNWANTED PERSON at 200 BLOCK OF SE 12TH AVE PORTLAND OR [Portland Police #PP15000266818] 17:10 #pdx911
+7793,false positive,0.9189586533273593,0,police,True,"report on a non-emergency (policy, business, crime, product)",.@slosheriff: 2 South Gate police officers and 2 Huntington Park officers arrested after child abuse investigation at boot camp
+7864,false positive,0.4511715648902408,0,quarantined,True,metaphor or idiom,Are Users of this Sub to be Quarantined? http://t.co/9nLY2TovUD
+7895,false positive,0.7644549811015556,0,radiation emergency,False,context that lives in a link or image,http://t.co/X5XUMtoEkE Nuclear Emergency Current USA radiation levels monitoring site
+8015,false positive,0.6107395029635865,0,refugees,True,"report on a non-emergency (policy, business, crime, product)",Repulsive! Refugees-Victimiser-#Dutton Evangelical-Liar-#Abbott c/o #LNP on a dupe the press overdrive; #CHOPPERGATE!#BRONWYNBISHOP!#AUSPOL
+8021,false positive,0.6454054203666238,0,refugees,True,sarcasm or humour,imagine an entire aisle dedicated to making people look like serbian refugees.' - director of whole foods clothing section
+8023,false positive,0.4602391696539181,0,refugees,True,"report on a non-emergency (policy, business, crime, product)",@ViralSpell: 'Couple spend wedding day feeding 4000 Syrian refugees. http://t._x0089_Û_ http://t.co/I1VPkQ9yAg see more http://t.co/tY5GAvn7uk
+8025,false positive,0.4579517306293841,0,refugees,True,"report on a non-emergency (policy, business, crime, product)",Top story: @ViralSpell: 'Couple spend wedding day feeding 4000 Syrian refugees_x0089_Û_ http://t.co/a2TIIVNjDY see more http://t.co/fW2XIfJ6Ec
+8032,false positive,0.45015301993278145,0,refugees,True,"report on a non-emergency (policy, business, crime, product)",A Turkish couple spent their wedding day feeding 4000 Syrian refugees  ? A Turkish couple who got marrie _x0089_Û_ http://t.co/iGll3ph6O1
+8043,false positive,0.5744972430557304,0,refugees,True,"report on a non-emergency (policy, business, crime, product)",@KristinDavis @UN @Refugees Thank you @UN and @Refugees for helping so many people in need all over the world.... https://t.co/yPvJgzqqqB _x0089_Û_
+8068,false positive,0.54875252022632,0,rescue,False,"report on a non-emergency (policy, business, crime, product)",Coastal German Shepherd Rescue OC shared a link: 'Ecstatic Rescued Racco... http://t.co/t8Q6DzVgwX #animalrescue
+8070,false positive,0.5128587406756108,0,rescue,False,"report on a non-emergency (policy, business, crime, product)",Any lengths to rescue a cat in need! http://t.co/AMroX4Y4Nx
+8204,false positive,0.5309787758310446,0,riot,False,"song, film, game, sport or fiction",http://t.co/cxB55H37jn Rascal Flatts Riot Tour Atlantic City Beach Concert-August 20 2015-2 Tickets http://t.co/H6tyYSGR30
+8280,false positive,0.4346658051068704,0,rioting,True,"report on a non-emergency (policy, business, crime, product)",@Georgous__ what alternatives? Legal alternatives? Protesting? Rioting may not be the most peaceful thing but it's a demonstration of how
+8300,false positive,0.6086774678757124,0,rubble,True,"report on a non-emergency (policy, business, crime, product)","Turning rubble from disasters into 'Lego' bricks you can build houses with. This one belongs in #crazyideascollege 
+http://t.co/dh0s4bUuK7"
+8585,false positive,0.6083367957431495,0,screams,False,other,@wisdc &amp; obama supports  death2USA .. http://t.co/serARcNrbY
+8608,false positive,0.4809653358486295,0,seismic,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",Exploration takes seismic shift in Gabon to Somalia - WorldOil (subscription) http://t.co/kqVEVuutDJ #??????? #Somalia
+8613,false positive,0.5261005106015167,0,seismic,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",SEISMIC AUDIO SA-15T SA15T Padded Black Speaker COVERS (2) - Qty of 1 = 1 Pair! http://t.co/2jbIbeib9G http://t.co/p5KtaqW5QG
+8660,false positive,0.6576409402016758,0,sinkhole,True,context that lives in a link or image,@MoorlandsChmbr Loads of stuff going on recently. See the blog at http://t.co/XVcO7sLxhW #sinkhole #piling http://t.co/jbVmGeg522
+8688,false positive,0.4694168291331014,0,sinkhole,True,other,A random hole just broke out in the street ?? http://t.co/dWU8QqYs0v
+8785,false positive,0.5311311500752692,0,siren,False,"hypothetical, warning, drill or forecast",Outdoor Siren Test 2pm :: The FGCU Siren will be tested at 2pm today. Another message will be sent when the test is concluded.
+8864,false positive,0.5189968940638168,0,smoke,False,"keyword shortcut (the keyword is a name, brand, product or another sense)",[55436] 1950 LIONEL TRAINS SMOKE LOCOMOTIVES WITH MAGNE-TRACTION INSTRUCTIONS http://t.co/xEZBs3sq0y http://t.co/C2x0QoKGlY
+8967,false positive,0.44809084230885876,0,storm,True,"keyword shortcut (the keyword is a name, brand, product or another sense)",New item: Pillow Covers ANY SIZE Pillow Cover Grey Pillow Pillows Premier Prints Lulu Storm Grey by MyPillowStudio _x0089_Û_ http://t.co/M4pqkKeEVC
+8970,false positive,0.5606952044495577,0,storm,True,"song, film, game, sport or fiction",A Warcraft 3-inspired mode is likely coming to Heroes of the Storm http://t.co/wz55NBYAO3 http://t.co/L7pMDmeJs1 http://t.co/mDP2nI1pQU
+8978,false positive,0.5126393027725803,0,storm,True,"song, film, game, sport or fiction",ice cream + cupcake wars + storm = content sara
+9232,false positive,0.586316114785486,0,suicide bombing,False,metaphor or idiom,meek mill should join isis since he loves suicide-bombing his career for no good reason
+9268,false positive,0.4465282843108114,0,sunk,False,metaphor or idiom,#ArrestpastorNganga it so worrying 2 see how some police officers in Kenya have sunk to low to the point of collaborating with pick pockets
+9300,false positive,0.5955980302525973,0,survive,False,metaphor or idiom,How to Survive in the Markets http://t.co/LnzI7o166Y #oil #investing #money #trading #forex #gold #silver #business http://t.co/TmpFWjPI6I
+9434,false positive,0.8464963328032519,0,survivors,True,news about past events,People with netflix there's a really good documentary about Hiroshima narrated by John Hurt. 2 Parter that interviews Pilots + Survivors.
+9520,false positive,0.4712119740666876,0,terrorist,True,"song, film, game, sport or fiction",You May Know Me from Such Roles as Terrorist #4 http://t.co/xImPncZXtH
+9550,false positive,0.4565230857693643,0,threat,False,"report on a non-emergency (policy, business, crime, product)",WHITE AMERICANS ARE THE BIGGEST THREAT IN THE WORLD. DUH https://t.co/7PaOvYzTtw
+9552,false positive,0.7569290517317868,0,threat,False,"report on a non-emergency (policy, business, crime, product)","Generational _x0089_Û÷British schism_x0089_Ûª over privacy threat of drones http://t.co/dqtMTPqmBR
+  #drones #privacy http://t.co/dMsnYPtscY"
+9610,false positive,0.8663299254261242,0,thunderstorm,False,"hypothetical, warning, drill or forecast",Advice from Noah: Dont go running in a thunderstorm
+9654,false positive,0.557444736965148,0,thunderstorm,False,"hypothetical, warning, drill or forecast",Wed 20:30: Mainly cloudy. 60 percent chance of showers this evening with risk of a thunderstorm. Low 10.
+9835,false positive,0.45952775636260873,0,trauma,True,sarcasm or humour,Both kids got haircuts w minimal trauma. Clearly that calls for wine
+9842,false positive,0.5675974634717978,0,trauma,True,"report on a non-emergency (policy, business, crime, product)",What is the role of usg in paeds major trauma imaging decision tool? #FOAMed #FOAMcc
+10174,false positive,0.7805713632837706,0,violent storm,False,"report on a non-emergency (policy, business, crime, product)",@NASASolarSystem: Jupiter's Great Red Spot is a violent storm larger than the entire Earth. http://t.co/2lBTshXI3c http://t.co/0jmKdTcYmJ'
+10187,false positive,0.7890043177844227,0,violent storm,False,"report on a non-emergency (policy, business, crime, product)",RT '@NASASolarSystem: Jupiter's Red Spot is a violent storm larger than the entire Earth: http://t.co/i0Tvl15CoZ http://t.co/IgtXhapO0K
+10189,false positive,0.7970566395367281,0,violent storm,False,"song, film, game, sport or fiction",@TeaFrystlik -- causing the entire sky around their battle to darken to a violent storm as an ungodly powerful bolt of lightning struck at--
+10193,false positive,0.8256336118062965,0,violent storm,False,metaphor or idiom,I think that none of us know the impact we have on the lives of those around us. Even the slightest stirring can create a violent storm.
+10252,false positive,0.43968215418079487,0,war zone,True,metaphor or idiom,Bedroom clean  bathroom clean  laundry done .. Shit was looking like a war zone in here ??
+10263,false positive,0.5003367180918488,0,war zone,True,metaphor or idiom,Sundays during football seasonfrom about 9 am - 11 pm women shouldn't even log onshit be a complete war zone
+10308,false positive,0.6459981226836818,0,weapon,True,"song, film, game, sport or fiction",Pulse rifles after weapon tuning? http://t.co/UwObuUW2mK
+10402,false positive,0.7406641630199543,0,whirlwind,True,metaphor or idiom,PawSox owners public return from whirlwind trip to Durham - Knoxville News Sentinel http://t.co/9ckggGYvOU http://t.co/u0vdBrXfia
+10464,false positive,0.5788918509137781,0,wild fires,False,"hypothetical, warning, drill or forecast",They should just have load shedding permanently and we will all just live like we in the wild and have camp fires  cook with fire etc
+10650,false positive,0.5348290583395284,0,wounds,True,news about past events,RT @DianneG: Gunshot wound #9 is in the bicep. only 1 of the 10 wounds that is not in the chest/torso area.  #KerrickTrial #JonathanFerrell

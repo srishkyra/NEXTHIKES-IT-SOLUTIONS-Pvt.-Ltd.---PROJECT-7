@@ -1,0 +1,7 @@
+section,test,passed,detail
+9.7,"a perfectly calibrated simulation has ECE near 0, slope near 1 and intercept near 0",True,"ECE 0.0091, slope 1.00, intercept 0.04"
+9.7,sharpening the probabilities (over-confidence) lowers the slope below 1 and raises the ECE,True,slope 0.33
+9.7,a constant prediction equal to the base rate has a one-bin ECE of 0 and a Brier score equal to the variance of the outcome,True,
+9.7,no group of near-duplicate tweets appears on both sides of any inner calibration split,True,3 inner splits
+9.7,"every calibrated run has a prediction for every training row, probabilities inside [0, 1], and one registry line",True,
+9.7,recalibration leaves the ranking nearly intact (PR-AUC within 0.02 of the uncalibrated model for every run),True,largest change 0.0045

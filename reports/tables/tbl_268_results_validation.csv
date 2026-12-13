@@ -1,0 +1,8 @@
+check,passed,detail
+the document is valid against the JSON schema,True,valid
+TP + FN equals the positives of the test set and TN + FP equals its negatives,True,552 and 808
+"accuracy, precision, recall and F1 recomputed from the confusion matrix by scikit-learn equal the stored estimates to 1e-9",True,largest difference 0.0e+00
+training rows plus test rows equal the de-duplicated total,True,5436 + 1360 = 6796
+every interval satisfies low <= estimate <= high and the row-normalised matrix rows sum to one,True,
+"the model hash in the document is the hash of the model file, and the test set was opened exactly once",True,
+"the acceptance block has the 22 criteria once each, and none of them is NOT met",True,

@@ -1,0 +1,6 @@
+measure,raw text (exact),normalised text
+Rows,7613,7613
+Duplicate groups (size > 1),69,346
+Surplus rows (copies beyond the first),110,778
+Groups with conflicting labels,18,83
+  of which tied (equal votes),n/a,39

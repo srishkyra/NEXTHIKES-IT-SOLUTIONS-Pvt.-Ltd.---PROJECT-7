@@ -1,0 +1,6 @@
+measure,value
+mean SD of a tweet's probability across the three repeats,0.03321972229992373
+largest SD of any tweet's probability,0.19165907448364033
+share of tweets whose hard label changes between repeats,0.07910228108903605
+share of errors with probability above 0.9 or below 0.1 (confident errors),0.10103626943005181
+errors (repeat 0),1158.0

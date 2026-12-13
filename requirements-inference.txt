@@ -1,0 +1,6 @@
+# Lean runtime for scoring tweets: nothing else is imported by tweetclf.inference.
+# The exact, hash-locked versions are in requirements.lock (12.7); these ranges say what the code supports.
+numpy>=2.0,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+joblib>=1.4,<2

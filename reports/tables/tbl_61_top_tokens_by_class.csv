@@ -1,0 +1,51 @@
+side,ngram,count_disaster,count_non_disaster,z,echo
+disaster,num2,498,261,9.9321,False
+disaster,fire,146,55,6.7932,True
+disaster,california,72,6,6.2153,False
+disaster,suicide,71,6,6.1747,True
+disaster,news,111,39,6.1391,False
+disaster,killed,62,3,5.5626,False
+disaster,storm,70,18,5.5018,True
+disaster,fires,59,11,5.4209,True
+disaster,police,78,26,5.2718,True
+disaster,disaster,76,27,5.044,True
+disaster,bombing,50,2,4.9045,True
+disaster,train,50,11,4.8369,False
+disaster,wildfire,42,2,4.5697,True
+disaster,accident,51,15,4.4867,True
+disaster,thunderstorm,35,5,4.2982,True
+disaster,warning,36,2,4.2863,False
+disaster,hiroshima,63,0,4.2533,False
+disaster,earthquake,33,3,4.214,True
+disaster,japan,32,2,4.0764,False
+disaster,pm,31,4,4.0693,False
+disaster,buildings,57,23,4.0576,True
+disaster,nuclear,54,21,4.0398,True
+disaster,found,33,7,3.9579,False
+disaster,typhoon,34,1,3.9153,True
+disaster,homes,28,3,3.8861,False
+non-disaster,body bag,0,14,-3.6239,True
+non-disaster,full read,1,14,-3.64,False
+non-disaster,twister,3,30,-3.6588,True
+non-disaster,bags,1,34,-3.6648,True
+non-disaster,need,13,47,-3.7281,False
+non-disaster,harm,3,32,-3.7852,True
+non-disaster,best,7,38,-3.836,False
+non-disaster,got,27,72,-3.8373,False
+non-disaster,fan army,1,17,-4.0222,True
+non-disaster,fucking,4,37,-4.0511,False
+non-disaster,time,24,71,-4.1045,False
+non-disaster,body bags,1,18,-4.1415,True
+non-disaster,full,2,42,-4.2429,False
+non-disaster,know,24,74,-4.3016,False
+non-disaster,body bagging,3,21,-4.3722,True
+non-disaster,going,29,86,-4.5271,False
+non-disaster,cross body,0,23,-4.6573,True
+non-disaster,just,72,158,-4.7491,False
+non-disaster,new,41,110,-4.7731,False
+non-disaster,let,8,56,-4.8683,False
+non-disaster,want,16,74,-5.1396,False
+non-disaster,lol,9,67,-5.3651,False
+non-disaster,love,9,83,-6.074,False
+non-disaster,body,12,87,-6.0991,True
+non-disaster,like,75,198,-6.3464,False

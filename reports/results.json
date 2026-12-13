@@ -1,0 +1,1309 @@
+{
+  "acceptance_status": [
+    {
+      "evidence": "verify_manifest output (11.1)",
+      "id": "AC-01",
+      "limit": "exact match",
+      "measured": "42 manifest files checked, 0 problems; data hash equals the frozen hash",
+      "note": "",
+      "status": "met",
+      "title": "Data integrity"
+    },
+    {
+      "evidence": "row audit and split tables (11.11)",
+      "id": "AC-02",
+      "limit": "0 and 0",
+      "measured": "0 normalised texts in both train and test; 0 normalised texts with conflicting labels; 6796 kept rows all assigned to a split",
+      "note": "",
+      "status": "met",
+      "title": "Data integrity (duplicates and label conflicts)"
+    },
+    {
+      "evidence": "test guard and freeze record (11.1, 11.11)",
+      "id": "AC-03",
+      "limit": "0 violations",
+      "measured": "0 violations: test ids in training, split groups shared, test-set openings other than one, test-id hash mismatch",
+      "note": "the fit-time checks (assert_train_only) ran in Sections 7 to 10",
+      "status": "met",
+      "title": "Leakage"
+    },
+    {
+      "evidence": "executed-notebook log",
+      "id": "AC-04",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12",
+      "status": "pending (Section 12)",
+      "title": "Reproducibility (fresh run)"
+    },
+    {
+      "evidence": "double-run comparison",
+      "id": "AC-05",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12",
+      "status": "pending (Section 12)",
+      "title": "Reproducibility (same seed)"
+    },
+    {
+      "evidence": "11.4 tables",
+      "id": "AC-06",
+      "limit": "p below 0.05 after FDR",
+      "measured": "largest FDR-adjusted McNemar p against the four baselines 3.0e-11",
+      "note": "",
+      "status": "met",
+      "title": "Modelling (beats the baselines)"
+    },
+    {
+      "evidence": "11.2 table ac07_check",
+      "id": "AC-07",
+      "limit": "limits locked at Gate 9",
+      "measured": "F1 0.7347 (limit 0.71); precision 0.7088 (limit 0.69); recall 0.7627 (limit 0.71); coverage of automatic labels 0.4588 (limit 0.41); accuracy on automatic labels 0.8958 (limit 0.87)",
+      "note": "judged on the estimate, as locked; the lower interval end of F1 (0.7030) and precision (0.6614) is below its limit",
+      "status": "met",
+      "title": "Performance"
+    },
+    {
+      "evidence": "11.3 table generalisation_gaps",
+      "id": "AC-08",
+      "limit": "limits locked at Gate 9",
+      "measured": "PR-AUC: training minus cross-validation 0.0742 (limit 0.1); PR-AUC: cross-validation minus test 0.0019 (limit 0.04); F1: cross-validation minus test 0.0075 (limit 0.04)",
+      "note": "",
+      "status": "met",
+      "title": "Generalisation"
+    },
+    {
+      "evidence": "11.8 table ac09_status",
+      "id": "AC-09",
+      "limit": "limits locked at Gate 9",
+      "measured": "largest F1 drop under the four perturbations 0.0051 (limit 0.02); keyword removed 0.0511 (limit 0.07); unseen-keyword F1 0.6997 (limit 0.67)",
+      "note": "keyword-removal drop is met on the estimate; its interval reaches 0.0755 against the limit 0.07",
+      "status": "met",
+      "title": "Robustness"
+    },
+    {
+      "evidence": "11.10 table ac10_status",
+      "id": "AC-10",
+      "limit": "p95 at most 50 ms; at least 100 tweets/s",
+      "measured": "p95 10.39 ms; throughput 149 tweets/s or more",
+      "note": "this machine; repeated through the Predictor and in the container in Section 12",
+      "status": "met",
+      "title": "Scalability"
+    },
+    {
+      "evidence": "JUnit and coverage reports",
+      "id": "AC-11",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.4 to 12.5",
+      "status": "pending (Section 12)",
+      "title": "Testing"
+    },
+    {
+      "evidence": "reload_report.json",
+      "id": "AC-12",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.2 and 12.9 (the reference set is created in 11.11)",
+      "status": "pending (Section 12)",
+      "title": "Serialisation"
+    },
+    {
+      "evidence": "container verification log",
+      "id": "AC-13",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.6 to 12.7",
+      "status": "pending (Section 12)",
+      "title": "Deployment"
+    },
+    {
+      "evidence": "security scan reports",
+      "id": "AC-14",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.8",
+      "status": "pending (Section 12)",
+      "title": "Security"
+    },
+    {
+      "evidence": "README dry-run checklist",
+      "id": "AC-15",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.10",
+      "status": "pending (Section 12)",
+      "title": "Documentation"
+    },
+    {
+      "evidence": "consistency_audit report",
+      "id": "AC-16",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.12",
+      "status": "pending (Section 12)",
+      "title": "Consistency"
+    },
+    {
+      "evidence": "traceability matrix",
+      "id": "AC-17",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.12",
+      "status": "pending (Section 12)",
+      "title": "Traceability"
+    },
+    {
+      "evidence": "decision of the project owner",
+      "id": "AC-18",
+      "limit": "not applicable",
+      "measured": "no report or deck is produced",
+      "note": "the report and the deck were taken out of the project scope at the owner's request",
+      "status": "withdrawn",
+      "title": "Report and deck"
+    },
+    {
+      "evidence": "git verification output",
+      "id": "AC-19",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.9 and 12.14",
+      "status": "pending (Section 12)",
+      "title": "Repository"
+    },
+    {
+      "evidence": "validation list inside results.json",
+      "id": "AC-20",
+      "limit": "valid",
+      "measured": "results.json passed the schema, arithmetic and size checks before it was written",
+      "note": "",
+      "status": "met",
+      "title": "Results file"
+    },
+    {
+      "evidence": "smoke report",
+      "id": "AC-21",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.8 and 12.13",
+      "status": "pending (Section 12)",
+      "title": "Live deployment"
+    },
+    {
+      "evidence": "SUBMISSION_MANIFEST.csv",
+      "id": "AC-22",
+      "limit": "see the acceptance table of Section 1",
+      "measured": "not measured in the notebook",
+      "note": "decided in Section 12.13",
+      "status": "pending (Section 12)",
+      "title": "Submission"
+    }
+  ],
+  "baselines": {
+    "comparators": [
+      {
+        "accuracy": 0.7764705882352941,
+        "f1": 0.7347294938917975,
+        "model": "final model",
+        "pr_auc": 0.8365004287219556,
+        "precision": 0.7087542087542088,
+        "recall": 0.7626811594202898,
+        "roc_auc": 0.8534312670397475,
+        "threshold": 0.42
+      },
+      {
+        "accuracy": 0.5941176470588235,
+        "f1": 0.0,
+        "model": "Dummy most_frequent",
+        "pr_auc": 0.40588235294117647,
+        "precision": null,
+        "recall": 0.0,
+        "roc_auc": 0.5,
+        "threshold": 0.05
+      },
+      {
+        "accuracy": 0.5080882352941176,
+        "f1": 0.39783978397839787,
+        "model": "Dummy stratified",
+        "pr_auc": 0.4016651301572196,
+        "precision": 0.3953488372093023,
+        "recall": 0.4003623188405797,
+        "roc_auc": 0.49102274357870573,
+        "threshold": 0.05
+      },
+      {
+        "accuracy": 0.6808823529411765,
+        "f1": 0.6756352765321375,
+        "model": "Keyword lookup",
+        "pr_auc": 0.6969703169166552,
+        "precision": 0.5750636132315522,
+        "recall": 0.8188405797101449,
+        "roc_auc": 0.7817993076481561,
+        "threshold": 0.3
+      },
+      {
+        "accuracy": 0.6551470588235294,
+        "f1": 0.6280729579698651,
+        "model": "Meta-features LR",
+        "pr_auc": 0.5806340391302729,
+        "precision": 0.5585331452750353,
+        "recall": 0.717391304347826,
+        "roc_auc": 0.6967956306500215,
+        "threshold": 0.38
+      },
+      {
+        "accuracy": 0.7830882352941176,
+        "f1": 0.7373107747105967,
+        "model": "SGD-log tuned [A]",
+        "pr_auc": 0.8395622154054334,
+        "precision": 0.7250437828371279,
+        "recall": 0.75,
+        "roc_auc": 0.8566374300473525,
+        "threshold": 0.42
+      },
+      {
+        "accuracy": 0.7647058823529411,
+        "f1": 0.726962457337884,
+        "model": "MultinomialNB tuned [B]",
+        "pr_auc": 0.8330891369892937,
+        "precision": 0.6870967741935484,
+        "recall": 0.7717391304347826,
+        "roc_auc": 0.8484897402783756,
+        "threshold": 0.27
+      }
+    ],
+    "mcnemar_against_baselines_and_runners_up": [
+      {
+        "adjusted_p": 1.1646753259217943e-23,
+        "comparison": "The final model and Dummy most_frequent make errors on the test set at the same rate (discordant pairs are balanced)",
+        "effect_name": "difference in accuracy (final model minus comparator)",
+        "effect_size": 0.18235294117647058,
+        "raw_p": 3.882251086405981e-24,
+        "test_id": "11.4-mcnemar-1"
+      },
+      {
+        "adjusted_p": 1.4451496400953614e-43,
+        "comparison": "The final model and Dummy stratified make errors on the test set at the same rate (discordant pairs are balanced)",
+        "effect_name": "difference in accuracy (final model minus comparator)",
+        "effect_size": 0.26838235294117646,
+        "raw_p": 2.408582733492269e-44,
+        "test_id": "11.4-mcnemar-2"
+      },
+      {
+        "adjusted_p": 2.992458033298926e-11,
+        "comparison": "The final model and Keyword lookup make errors on the test set at the same rate (discordant pairs are balanced)",
+        "effect_name": "difference in accuracy (final model minus comparator)",
+        "effect_size": 0.09558823529411764,
+        "raw_p": 1.994972022199284e-11,
+        "test_id": "11.4-mcnemar-3"
+      },
+      {
+        "adjusted_p": 4.413860557984309e-16,
+        "comparison": "The final model and Meta-features LR make errors on the test set at the same rate (discordant pairs are balanced)",
+        "effect_name": "difference in accuracy (final model minus comparator)",
+        "effect_size": 0.1213235294117647,
+        "raw_p": 2.2069302789921543e-16,
+        "test_id": "11.4-mcnemar-4"
+      },
+      {
+        "adjusted_p": 0.19648122518950586,
+        "comparison": "The final model and SGD-log tuned [A] make errors on the test set at the same rate (discordant pairs are balanced)",
+        "effect_name": "difference in accuracy (final model minus comparator)",
+        "effect_size": -0.006617647058823529,
+        "raw_p": 0.16373435432458822,
+        "test_id": "11.4-mcnemar-5"
+      },
+      {
+        "adjusted_p": 0.20164292255914576,
+        "comparison": "The final model and MultinomialNB tuned [B] make errors on the test set at the same rate (discordant pairs are balanced)",
+        "effect_name": "difference in accuracy (final model minus comparator)",
+        "effect_size": 0.011764705882352941,
+        "raw_p": 0.20164292255914576,
+        "test_id": "11.4-mcnemar-6"
+      }
+    ]
+  },
+  "confusion_matrix": {
+    "counts": {
+      "fn": 131,
+      "fp": 173,
+      "tn": 635,
+      "tp": 421
+    },
+    "labels": [
+      "not a disaster",
+      "disaster"
+    ],
+    "negatives": 808,
+    "normalised_by_all": {
+      "fn": 0.09632352941176471,
+      "fp": 0.12720588235294117,
+      "tn": 0.46691176470588236,
+      "tp": 0.3095588235294118
+    },
+    "positives": 552,
+    "row_normalised": {
+      "fn": 0.23731884057971014,
+      "fp": 0.2141089108910891,
+      "tn": 0.7858910891089109,
+      "tp": 0.7626811594202898
+    }
+  },
+  "data": {
+    "data_hash": "4f4d5e9a57c3cf3e6658d6009f666633955c14c2d0b6a4bb19475f3400b5c01a",
+    "deduplicated_rows": 6796,
+    "raw_rows": 7613,
+    "split_hash": "1903f2552864066e2f5d0903c6ff5da60bb1c7bdf484a7435d9669776f2f31d2",
+    "test_disasters": 552,
+    "test_distinct_split_groups": 1302,
+    "test_ids_sha256": "4db526503e1e677372f911d9232596e8ec246a4733e904e383c7969161893814",
+    "test_rows": 1360,
+    "train_disasters": 2205,
+    "train_distinct_split_groups": 5207,
+    "train_rows": 5436
+  },
+  "experiment": {
+    "alpha": 0.05,
+    "cv_folds": 5,
+    "cv_repeats": 3,
+    "decisions_logged": 79,
+    "fast_mode": true,
+    "fdr_method": "Benjamini-Hochberg within a family of tests",
+    "n_bootstrap": 2000,
+    "n_permutations": 5000,
+    "random_streams_claimed": 87,
+    "seed": 42,
+    "software": {
+      "emoji": null,
+      "flask": "3.1.3",
+      "gensim": "4.4.0",
+      "joblib": "1.6.0",
+      "langdetect": null,
+      "lightgbm": "4.7.0",
+      "lime": "0.2.0.1",
+      "matplotlib": "3.11.2",
+      "nltk": "3.10.4",
+      "numpy": "2.5.5",
+      "openpyxl": "3.1.5",
+      "optuna": "5.1.0",
+      "pandas": "3.1.2",
+      "pytest": "9.2.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "seaborn": "0.13.2",
+      "shap": "0.54.1",
+      "spacy": "3.8.21",
+      "statsmodels": "0.15.0",
+      "tensorflow": null,
+      "torch": "2.15.0",
+      "transformers": null,
+      "umap-learn": "0.6.0",
+      "vaderSentiment": "3.3.2",
+      "wordcloud": null,
+      "xgboost": "3.4.1"
+    },
+    "test_size": 0.2,
+    "tests_registered": 3066
+  },
+  "generalisation": {
+    "gaps": [
+      {
+        "bootstrap_p": 0.0004997501249375312,
+        "ci95_high": 0.08004771055996603,
+        "ci95_low": 0.06784259053233078,
+        "compared_with": "upper end of the interval",
+        "estimate": 0.07416065207652855,
+        "gap": "PR-AUC: training minus cross-validation (AC-08)",
+        "locked_limit": 0.1,
+        "status": "met"
+      },
+      {
+        "bootstrap_p": 0.9524997501249375,
+        "ci95_high": 0.032670046328734124,
+        "ci95_low": -0.029127778867388203,
+        "compared_with": "estimate",
+        "estimate": 0.0019107540047121896,
+        "gap": "PR-AUC: cross-validation minus test (AC-08)",
+        "locked_limit": 0.04,
+        "status": "met"
+      },
+      {
+        "bootstrap_p": 0.7004997501249375,
+        "ci95_high": 0.04387533117603621,
+        "ci95_low": -0.030648835315352414,
+        "compared_with": "estimate",
+        "estimate": 0.007520701284815301,
+        "gap": "F1: cross-validation minus test (AC-08)",
+        "locked_limit": 0.04,
+        "status": "met"
+      }
+    ],
+    "scores": [
+      {
+        "ci95_high": 0.9217725339229085,
+        "ci95_low": 0.9037779983289115,
+        "estimate": 0.9125718348031964,
+        "metric": "PR-AUC",
+        "set": "training rows (in-sample)"
+      },
+      {
+        "ci95_high": 0.9300944951022283,
+        "ci95_low": 0.914956892093434,
+        "estimate": 0.9227851503750164,
+        "metric": "ROC-AUC",
+        "set": "training rows (in-sample)"
+      },
+      {
+        "ci95_high": 0.8346847134057314,
+        "ci95_low": 0.8083308203589971,
+        "estimate": 0.8215258855585831,
+        "metric": "F1",
+        "set": "training rows (in-sample)"
+      },
+      {
+        "ci95_high": 0.839513533678154,
+        "ci95_low": 0.8067580627073809,
+        "estimate": 0.8226466575716235,
+        "metric": "precision",
+        "set": "training rows (in-sample)"
+      },
+      {
+        "ci95_high": 0.836635619045066,
+        "ci95_low": 0.8039121515662367,
+        "estimate": 0.8204081632653061,
+        "metric": "recall",
+        "set": "training rows (in-sample)"
+      },
+      {
+        "ci95_high": 0.8652344368421703,
+        "ci95_low": 0.8454996899643986,
+        "estimate": 0.8554083885209713,
+        "metric": "accuracy",
+        "set": "training rows (in-sample)"
+      },
+      {
+        "ci95_high": 0.8534558097912324,
+        "ci95_low": 0.824555037915847,
+        "estimate": 0.8384111827266678,
+        "metric": "PR-AUC",
+        "set": "cross-validation (out-of-fold)"
+      },
+      {
+        "ci95_high": 0.8665300673263184,
+        "ci95_low": 0.844615562129865,
+        "estimate": 0.8560106376881369,
+        "metric": "ROC-AUC",
+        "set": "cross-validation (out-of-fold)"
+      },
+      {
+        "ci95_high": 0.7574730653671787,
+        "ci95_low": 0.7275285909043935,
+        "estimate": 0.7422501951766128,
+        "metric": "F1",
+        "set": "cross-validation (out-of-fold)"
+      },
+      {
+        "ci95_high": 0.7503758634764953,
+        "ci95_low": 0.7134903110032753,
+        "estimate": 0.732104202410504,
+        "metric": "precision",
+        "set": "cross-validation (out-of-fold)"
+      },
+      {
+        "ci95_high": 0.7700952015845632,
+        "ci95_low": 0.7346712195308663,
+        "estimate": 0.7526832955404382,
+        "metric": "recall",
+        "set": "cross-validation (out-of-fold)"
+      },
+      {
+        "ci95_high": 0.7988040468920592,
+        "ci95_low": 0.7770161452813505,
+        "estimate": 0.7879568310031887,
+        "metric": "accuracy",
+        "set": "cross-validation (out-of-fold)"
+      },
+      {
+        "ci95_high": 0.8644576308916814,
+        "ci95_low": 0.8103189227645602,
+        "estimate": 0.8365004287219556,
+        "metric": "PR-AUC",
+        "set": "sealed test set"
+      },
+      {
+        "ci95_high": 0.8747450287084431,
+        "ci95_low": 0.8324151737650373,
+        "estimate": 0.8534312670397475,
+        "metric": "ROC-AUC",
+        "set": "sealed test set"
+      },
+      {
+        "ci95_high": 0.7677810335061653,
+        "ci95_low": 0.7030278402934067,
+        "estimate": 0.7347294938917975,
+        "metric": "F1",
+        "set": "sealed test set"
+      },
+      {
+        "ci95_high": 0.7552133163477538,
+        "ci95_low": 0.6614348817326874,
+        "estimate": 0.7087542087542088,
+        "metric": "precision",
+        "set": "sealed test set"
+      },
+      {
+        "ci95_high": 0.7996542553191488,
+        "ci95_low": 0.7271024844720496,
+        "estimate": 0.7626811594202898,
+        "metric": "recall",
+        "set": "sealed test set"
+      },
+      {
+        "ci95_high": 0.8020857954545455,
+        "ci95_low": 0.7496337514417081,
+        "estimate": 0.7764705882352941,
+        "metric": "accuracy",
+        "set": "sealed test set"
+      }
+    ]
+  },
+  "identity": {
+    "acceptance_file_sha256": "b130ca6f9bd2cf1afb1a45d000c96068feeb2eba19d18ff8feb3f6a5d7df5be2",
+    "config_hash": "3cf87d08db0d43d2a4210e94761b9d784385001bd9f37f971b2a7b6a379826f8",
+    "environment_fingerprint": "313a45ce906610d8bda8ca0e235457e87ab5b015393381016ffcf9054c029446",
+    "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+    "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+    "predictions_sha256": "8dd108145cdde7f4f5613c75bcd1704b9b8faf24299d732a84ee263ecfda98d1",
+    "project": "NextHikes disaster-tweet classifier, notebook 2",
+    "run": "LR-L2 + sigmoid",
+    "test_set_opened_count": 1
+  },
+  "model": {
+    "C": 1.0,
+    "calibration": "sigmoid, three internal fits averaged",
+    "char_tfidf": {
+      "analyzer": "char_wb",
+      "lowercase": true,
+      "max_df": 1.0,
+      "min_df": 2,
+      "ngram_range": [
+        2,
+        5
+      ],
+      "sublinear_tf": true
+    },
+    "estimator": "logistic regression with L2 penalty",
+    "feature_view": "linear_A",
+    "input": "text_raw only (no keyword, no meta features, no location)",
+    "model_file_bytes": 2481453,
+    "selected_features": 10000,
+    "word_tfidf": {
+      "analyzer": "word",
+      "lowercase": true,
+      "max_df": 0.5,
+      "min_df": 5,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false
+    }
+  },
+  "performance": {
+    "ac10": [
+      {
+        "criterion": "p95 latency per tweet, one tweet per call (ms)",
+        "locked_limit": 50.0,
+        "measured": 10.385548249999998,
+        "status": "met"
+      },
+      {
+        "criterion": "batch throughput, lowest of the batch sizes 1, 32 and 256 (tweets per second, slowest repeat)",
+        "locked_limit": 100.0,
+        "measured": 149.39994704817389,
+        "status": "met"
+      }
+    ],
+    "hardware": {
+      "RAM (GB)": 8.0,
+      "cpu": "Apple M2",
+      "device": "cpu",
+      "logical cores": 8,
+      "numpy": "2.5.5",
+      "physical cores": 8,
+      "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+      "python": "3.13.18",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threads used by the notebook": 4
+    },
+    "latency_ms": [
+      {
+        "ci95_high": 7.022542,
+        "ci95_low": 6.9370626875,
+        "estimate": 6.9816875,
+        "statistic": "median latency, one tweet per call (ms)"
+      },
+      {
+        "ci95_high": 9.018104245,
+        "ci95_low": 8.555516700000002,
+        "estimate": 8.7755206,
+        "statistic": "p90 latency, one tweet per call (ms)"
+      },
+      {
+        "ci95_high": 11.39894359374999,
+        "ci95_low": 9.705673199999994,
+        "estimate": 10.385548249999998,
+        "statistic": "p95 latency, one tweet per call (ms)"
+      },
+      {
+        "ci95_high": 32.470378000000274,
+        "ci95_low": 16.064042,
+        "estimate": 24.051667060000078,
+        "statistic": "p99 latency, one tweet per call (ms)"
+      },
+      {
+        "ci95_high": null,
+        "ci95_low": null,
+        "estimate": 154.554625,
+        "statistic": "maximum latency (ms)"
+      },
+      {
+        "ci95_high": 9.382249998452608,
+        "ci95_low": 7.013916998403147,
+        "estimate": 7.403999999951338,
+        "statistic": "first call after loading (ms, median of 7 loads)"
+      }
+    ],
+    "note": "measured through the notebook scoring path on one machine; Section 12 repeats it through the Predictor and in the container",
+    "resources": [
+      {
+        "measure": "model file size (MB)",
+        "value": 2.3664979934692383
+      },
+      {
+        "measure": "load time with hash check (s, median of 7)",
+        "value": 0.059104166999532026
+      },
+      {
+        "measure": "load time, slowest of 7 (s)",
+        "value": 0.06665608299954329
+      },
+      {
+        "measure": "resident memory added by loading a second copy (MB, median of 7)",
+        "value": 0.0
+      },
+      {
+        "measure": "peak extra memory while scoring a batch of 256 (MB, tracemalloc)",
+        "value": 2.2379446029663086
+      },
+      {
+        "measure": "tweets per second per core at batch size 256",
+        "value": 8576.049891259432
+      },
+      {
+        "measure": "tweets per day per core at batch size 256",
+        "value": 740970710.6048149
+      }
+    ],
+    "throughput": [
+      {
+        "batch_size": 1.0,
+        "cores_in_use": 0.9823153014452392,
+        "fastest_repeat": 151.65266417347124,
+        "median_tweets_per_second": 149.39994704817389,
+        "slowest_repeat": 143.71544511451634
+      },
+      {
+        "batch_size": 32.0,
+        "cores_in_use": 0.9994985482013848,
+        "fastest_repeat": 3428.7579962313816,
+        "median_tweets_per_second": 3406.139216799332,
+        "slowest_repeat": 3340.558929540618
+      },
+      {
+        "batch_size": 256.0,
+        "cores_in_use": 0.9996584272854454,
+        "fastest_repeat": 8719.70244014073,
+        "median_tweets_per_second": 8576.049891259432,
+        "slowest_repeat": 8472.466707181557
+      }
+    ]
+  },
+  "robustness": {
+    "ac09": [
+      {
+        "criterion": "F1 drop under URL, hashtag, mention and typo perturbations (largest of four)",
+        "cross_validation": 0.007845226378817172,
+        "direction": "at most",
+        "locked_limit": 0.02,
+        "status": "met",
+        "test_set": 0.005070701240878828
+      },
+      {
+        "criterion": "F1 drop when the keyword is removed at test time",
+        "cross_validation": 0.04556380818933856,
+        "direction": "at most",
+        "locked_limit": 0.07,
+        "status": "met",
+        "test_set": 0.05106566008632074
+      },
+      {
+        "criterion": "F1 on unseen keyword families",
+        "cross_validation": 0.69968482665466,
+        "direction": "at least",
+        "locked_limit": 0.67,
+        "status": "met",
+        "test_set": null
+      }
+    ],
+    "checklist": [
+      {
+        "capability": "a real event is reported",
+        "cases": 100,
+        "ci95_high": 1.0000000000000002,
+        "ci95_low": 0.9630065012310038,
+        "kind": "minimum functionality",
+        "pass_rate": 1.0,
+        "passes": 100
+      },
+      {
+        "capability": "figurative use of a disaster word",
+        "cases": 100,
+        "ci95_high": 0.922428326043397,
+        "ci95_low": 0.7901964848675458,
+        "kind": "minimum functionality",
+        "pass_rate": 0.87,
+        "passes": 87
+      },
+      {
+        "capability": "hypothetical, documentary or drill",
+        "cases": 100,
+        "ci95_high": 0.3215438310092749,
+        "ci95_low": 0.15843265832598313,
+        "kind": "minimum functionality",
+        "pass_rate": 0.23,
+        "passes": 23
+      },
+      {
+        "capability": "negated event ('no ... reported')",
+        "cases": 100,
+        "ci95_high": 0.1499810776927723,
+        "ci95_low": 0.04109346127318457,
+        "kind": "minimum functionality",
+        "pass_rate": 0.08,
+        "passes": 8
+      },
+      {
+        "capability": "changing the city name",
+        "cases": 100,
+        "ci95_high": 1.0000000000000002,
+        "ci95_low": 0.9630065012310038,
+        "kind": "invariance",
+        "pass_rate": 1.0,
+        "passes": 100
+      },
+      {
+        "capability": "appending a URL",
+        "cases": 100,
+        "ci95_high": 1.0000000000000002,
+        "ci95_low": 0.9630065012310038,
+        "kind": "invariance",
+        "pass_rate": 1.0,
+        "passes": 100
+      },
+      {
+        "capability": "adding 'people dead'",
+        "cases": 100,
+        "ci95_high": 0.8073041590332216,
+        "ci95_low": 0.6356788315330401,
+        "kind": "directional",
+        "pass_rate": 0.73,
+        "passes": 73
+      },
+      {
+        "capability": "adding 'lol'",
+        "cases": 100,
+        "ci95_high": 1.0000000000000002,
+        "ci95_low": 0.9630065012310038,
+        "kind": "directional",
+        "pass_rate": 1.0,
+        "passes": 100
+      }
+    ],
+    "perturbations": [
+      {
+        "adjusted_p": 0.9271870314842579,
+        "ci95_high": 0.006777298993426406,
+        "ci95_low": -0.014221493497121106,
+        "f1_after": 0.738544474393531,
+        "f1_drop": -0.003814980501733456,
+        "group": "AC-09 perturbation",
+        "labels_flipped": 0.03308823529411765,
+        "locked_limit": 0.02,
+        "perturbation": "URLs removed",
+        "status": "met",
+        "tweets_changed": 656
+      },
+      {
+        "adjusted_p": 0.9271870314842579,
+        "ci95_high": 0.008453674198287863,
+        "ci95_low": -0.003546099290780094,
+        "f1_after": 0.7323452484742807,
+        "f1_drop": 0.002384245417516806,
+        "group": "AC-09 perturbation",
+        "labels_flipped": 0.0125,
+        "locked_limit": 0.02,
+        "perturbation": "hashtags removed",
+        "status": "met",
+        "tweets_changed": 318
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.0038770332767613753,
+        "ci95_low": -0.0066625407310495375,
+        "f1_after": 0.7358326068003487,
+        "f1_drop": -0.0011031129085511404,
+        "group": "AC-09 perturbation",
+        "labels_flipped": 0.008088235294117648,
+        "locked_limit": 0.02,
+        "perturbation": "mentions removed",
+        "status": "met",
+        "tweets_changed": 393
+      },
+      {
+        "adjusted_p": 0.8831240629685156,
+        "ci95_high": 0.014174013775959957,
+        "ci95_low": -0.0032632564524205042,
+        "f1_after": 0.7296587926509187,
+        "f1_drop": 0.005070701240878828,
+        "group": "AC-09 perturbation",
+        "labels_flipped": 0.019852941176470587,
+        "locked_limit": 0.02,
+        "perturbation": "10% of words with a typo",
+        "status": "met",
+        "tweets_changed": 658
+      },
+      {
+        "adjusted_p": 0.0037481259370314842,
+        "ci95_high": 0.07551109250726952,
+        "ci95_low": 0.027387624239104506,
+        "f1_after": 0.6836638338054768,
+        "f1_drop": 0.05106566008632074,
+        "group": "AC-09 keyword",
+        "labels_flipped": 0.1125,
+        "locked_limit": 0.07,
+        "perturbation": "keyword removed (test time only)",
+        "status": "met",
+        "tweets_changed": 1267
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.0052830503555467935,
+        "ci95_low": -0.00716114579100296,
+        "f1_after": 0.7358326068003487,
+        "f1_drop": -0.0011031129085511404,
+        "group": "additional",
+        "labels_flipped": 0.011029411764705883,
+        "locked_limit": null,
+        "perturbation": "5% of words with a typo",
+        "status": "not in AC-09",
+        "tweets_changed": 373
+      },
+      {
+        "adjusted_p": 0.9271870314842579,
+        "ci95_high": 0.007366758638713925,
+        "ci95_low": -0.018570904656383662,
+        "f1_after": 0.7402826855123675,
+        "f1_drop": -0.005553191620569997,
+        "group": "additional",
+        "labels_flipped": 0.03529411764705882,
+        "locked_limit": null,
+        "perturbation": "20% of words with a typo",
+        "status": "not in AC-09",
+        "tweets_changed": 972
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "f1_after": 0.7347294938917975,
+        "f1_drop": 0.0,
+        "group": "additional",
+        "labels_flipped": 0.0,
+        "locked_limit": null,
+        "perturbation": "all lower case",
+        "status": "not in AC-09",
+        "tweets_changed": 1321
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "f1_after": 0.7347294938917975,
+        "f1_drop": 0.0,
+        "group": "additional",
+        "labels_flipped": 0.0,
+        "locked_limit": null,
+        "perturbation": "ALL UPPER CASE",
+        "status": "not in AC-09",
+        "tweets_changed": 1352
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.009831631551455193,
+        "ci95_low": -0.015135106955308725,
+        "f1_after": 0.7373188405797102,
+        "f1_drop": -0.0025893466879126636,
+        "group": "additional",
+        "labels_flipped": 0.04852941176470588,
+        "locked_limit": null,
+        "perturbation": "URLs, hashtags and mentions all removed",
+        "status": "not in AC-09",
+        "tweets_changed": 1007
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "f1_after": 0.7347294938917975,
+        "f1_drop": 0.0,
+        "group": "additional",
+        "labels_flipped": 0.0,
+        "locked_limit": null,
+        "perturbation": "a smiling emoji appended",
+        "status": "not in AC-09",
+        "tweets_changed": 1360
+      },
+      {
+        "adjusted_p": 1.0,
+        "ci95_high": 0.0,
+        "ci95_low": 0.0,
+        "f1_after": 0.7347294938917975,
+        "f1_drop": 0.0,
+        "group": "additional",
+        "labels_flipped": 0.0,
+        "locked_limit": null,
+        "perturbation": "a fire emoji appended",
+        "status": "not in AC-09",
+        "tweets_changed": 1360
+      },
+      {
+        "adjusted_p": 0.8831240629685156,
+        "ci95_high": 0.012695184876168048,
+        "ci95_low": -0.0028680831616277936,
+        "f1_after": 0.7297762478485369,
+        "f1_drop": 0.0049532460432606396,
+        "group": "additional",
+        "labels_flipped": 0.016176470588235296,
+        "locked_limit": null,
+        "perturbation": "slang spellings (u, ur, cuz, gonna, ...)",
+        "status": "not in AC-09",
+        "tweets_changed": 360
+      },
+      {
+        "adjusted_p": 0.9271870314842579,
+        "ci95_high": 0.010694144565112303,
+        "ci95_low": -0.02608416523243144,
+        "f1_after": 0.7422303473491773,
+        "f1_drop": -0.007500853457379719,
+        "group": "additional",
+        "labels_flipped": 0.08235294117647059,
+        "locked_limit": null,
+        "perturbation": "truncated to the first 70% of the words",
+        "status": "not in AC-09",
+        "tweets_changed": 1337
+      },
+      {
+        "adjusted_p": 0.0037481259370314842,
+        "ci95_high": 0.07608091367295915,
+        "ci95_low": 0.022509522678120574,
+        "f1_after": 0.6859344894026975,
+        "f1_drop": 0.04879500448910001,
+        "group": "additional",
+        "labels_flipped": 0.14558823529411766,
+        "locked_limit": null,
+        "perturbation": "truncated to the first 50% of the words",
+        "status": "not in AC-09",
+        "tweets_changed": 1337
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "slices": {
+    "language": [
+      {
+        "ci95_high": 0.47088818505608376,
+        "ci95_low": 0.022417491199971912,
+        "data": "sealed test set",
+        "error_rate": 0.125,
+        "errors": 1,
+        "flagged_tweets": 8
+      },
+      {
+        "ci95_high": 0.3055899387659865,
+        "ci95_low": 0.054974399258594736,
+        "data": "out-of-fold training rows",
+        "error_rate": 0.13793103448275862,
+        "errors": 4,
+        "flagged_tweets": 29
+      }
+    ],
+    "note": "language is too sparse to test (8 flagged test tweets); region differences on the test set did not repeat on the out-of-fold training predictions",
+    "region_test": [
+      {
+        "ci95_high": 0.2882842595764933,
+        "ci95_low": 0.19399485137929876,
+        "error_rate": 0.2379421221864952,
+        "false_negative_rate": 0.24285714285714285,
+        "false_positive_rate": 0.23391812865497075,
+        "group": "USA",
+        "tweets": 311
+      },
+      {
+        "ci95_high": 0.24663521698357121,
+        "ci95_low": 0.08067095243498133,
+        "error_rate": 0.14492753623188406,
+        "false_negative_rate": 0.19047619047619047,
+        "false_positive_rate": 0.125,
+        "group": "UK and Ireland",
+        "tweets": 69
+      },
+      {
+        "ci95_high": 0.3493867176917355,
+        "ci95_low": 0.13195416512439617,
+        "error_rate": 0.2222222222222222,
+        "false_negative_rate": 0.16666666666666666,
+        "false_positive_rate": 0.2916666666666667,
+        "group": "Canada, Australia and NZ",
+        "tweets": 54
+      },
+      {
+        "ci95_high": 0.5671808076206852,
+        "ci95_low": 0.29513628252530144,
+        "error_rate": 0.425531914893617,
+        "false_negative_rate": 0.13043478260869565,
+        "false_positive_rate": 0.7083333333333334,
+        "group": "Africa and India",
+        "tweets": 47
+      },
+      {
+        "ci95_high": 0.22576519219817098,
+        "ci95_low": 0.05293030916779973,
+        "error_rate": 0.11320754716981132,
+        "false_negative_rate": 0.037037037037037035,
+        "false_positive_rate": 0.19230769230769232,
+        "group": "Other identified place",
+        "tweets": 53
+      },
+      {
+        "ci95_high": 0.4659232947267443,
+        "ci95_low": 0.16095800079274927,
+        "error_rate": 0.2903225806451613,
+        "false_negative_rate": 0.25,
+        "false_positive_rate": 0.3333333333333333,
+        "group": "Not a place, or coordinates",
+        "tweets": 31
+      },
+      {
+        "ci95_high": 0.23788337838749585,
+        "ci95_low": 0.15500479201523126,
+        "error_rate": 0.1930835734870317,
+        "false_negative_rate": 0.2845528455284553,
+        "false_positive_rate": 0.14285714285714285,
+        "group": "Text not resolved to a place",
+        "tweets": 347
+      },
+      {
+        "ci95_high": 0.2780974729182806,
+        "ci95_low": 0.1995954316144131,
+        "error_rate": 0.23660714285714285,
+        "false_negative_rate": 0.2616279069767442,
+        "false_positive_rate": 0.2210144927536232,
+        "group": "No location given",
+        "tweets": 448
+      }
+    ],
+    "united_states_gaps": [
+      {
+        "adjusted_p": 0.6354997501249375,
+        "ci95_high": 0.08063254643404662,
+        "ci95_low": -0.12168001451825476,
+        "gap": -0.022695485415194727,
+        "outside_usa": 0.21524663677130046,
+        "rate": "error rate",
+        "usa": 0.2379421221864952
+      },
+      {
+        "adjusted_p": 0.24099950024987504,
+        "ci95_high": 0.18828010302161513,
+        "ci95_low": -0.01917562715422453,
+        "gap": 0.08211613052066963,
+        "outside_usa": 0.5515695067264574,
+        "rate": "predicted-disaster rate",
+        "usa": 0.4694533762057878
+      },
+      {
+        "adjusted_p": 0.6354997501249375,
+        "ci95_high": 0.22999158740129197,
+        "ci95_low": -0.09956458918425122,
+        "gap": 0.05296711724666858,
+        "outside_usa": 0.28688524590163933,
+        "rate": "false-positive rate",
+        "usa": 0.23391812865497075
+      },
+      {
+        "adjusted_p": 0.07399900049975013,
+        "ci95_high": -0.01633383767541557,
+        "ci95_low": -0.21476790736127774,
+        "gap": -0.11414427157001414,
+        "outside_usa": 0.12871287128712872,
+        "rate": "false-negative rate",
+        "usa": 0.24285714285714285
+      }
+    ]
+  },
+  "test_metrics": {
+    "Brier": {
+      "bootstrap_se": 0.005946615520626982,
+      "ci95_high": 0.1584626894606142,
+      "ci95_low": 0.1353994373802214,
+      "estimate": 0.1468428206733081
+    },
+    "Cohen kappa": {
+      "bootstrap_se": 0.027411466046535694,
+      "ci95_high": 0.5947136932617811,
+      "ci95_low": 0.4904813065718261,
+      "estimate": 0.5420388487168581
+    },
+    "ECE (10 bins)": {
+      "bootstrap_se": 0.009212311257490453,
+      "ci95_high": 0.06529722605543531,
+      "ci95_low": 0.029110676773299506,
+      "estimate": 0.04080208464112119
+    },
+    "F1": {
+      "bootstrap_se": 0.016991212299082174,
+      "ci95_high": 0.7677810335061653,
+      "ci95_low": 0.7030278402934067,
+      "estimate": 0.7347294938917975
+    },
+    "F2": {
+      "bootstrap_se": 0.016579971345552485,
+      "ci95_high": 0.784520823232776,
+      "ci95_low": 0.7199812783357636,
+      "estimate": 0.7512491077801571
+    },
+    "MCC": {
+      "bootstrap_se": 0.02707918768086031,
+      "ci95_high": 0.5955350793912191,
+      "ci95_low": 0.492588196631607,
+      "estimate": 0.5431270655451547
+    },
+    "PR-AUC": {
+      "bootstrap_se": 0.014009384011671303,
+      "ci95_high": 0.8644576308916814,
+      "ci95_low": 0.8103189227645602,
+      "estimate": 0.8365004287219556
+    },
+    "ROC-AUC": {
+      "bootstrap_se": 0.011143168696826416,
+      "ci95_high": 0.8747450287084431,
+      "ci95_low": 0.8324151737650373,
+      "estimate": 0.8534312670397475
+    },
+    "accuracy": {
+      "bootstrap_se": 0.013586021870877141,
+      "ci95_high": 0.8020857954545455,
+      "ci95_low": 0.7496337514417081,
+      "estimate": 0.7764705882352941
+    },
+    "accuracy on automatic labels": {
+      "bootstrap_se": 0.012419902974435541,
+      "ci95_high": 0.9199372056514914,
+      "ci95_low": 0.8713786748730951,
+      "estimate": 0.8958333333333334
+    },
+    "coverage of automatic labels": {
+      "bootstrap_se": 0.015030692364338006,
+      "ci95_high": 0.4885129578878841,
+      "ci95_low": 0.4295200526146971,
+      "estimate": 0.4588235294117647
+    },
+    "false-positive rate": {
+      "bootstrap_se": 0.019207148002522025,
+      "ci95_high": 0.25498575262189677,
+      "ci95_low": 0.1776619925514572,
+      "estimate": 0.21410891089108908
+    },
+    "log-loss": {
+      "bootstrap_se": 0.015902372602296766,
+      "ci95_high": 0.48709135740839565,
+      "ci95_low": 0.424981185731296,
+      "estimate": 0.45658954927765244
+    },
+    "precision": {
+      "bootstrap_se": 0.02360648365851629,
+      "ci95_high": 0.7552133163477538,
+      "ci95_low": 0.6614348817326874,
+      "estimate": 0.7087542087542088
+    },
+    "recall": {
+      "bootstrap_se": 0.01867461774652455,
+      "ci95_high": 0.7996542553191488,
+      "ci95_low": 0.7271024844720496,
+      "estimate": 0.7626811594202898
+    },
+    "specificity": {
+      "bootstrap_se": 0.019207148002522025,
+      "ci95_high": 0.8223380074485428,
+      "ci95_low": 0.7450142473781032,
+      "estimate": 0.7858910891089109
+    }
+  },
+  "threshold": {
+    "band_target_accuracy": 0.9,
+    "cost_of_a_miss_over_a_false_alarm": 3.0,
+    "objective": "F1",
+    "threshold": 0.42,
+    "uncertain_band_high": 0.7366666666666667,
+    "uncertain_band_low": 0.10666666666666667
+  },
+  "validation": [
+    {
+      "check": "the document is valid against the JSON schema",
+      "detail": "valid",
+      "passed": true
+    },
+    {
+      "check": "TP + FN equals the positives of the test set and TN + FP equals its negatives",
+      "detail": "552 and 808",
+      "passed": true
+    },
+    {
+      "check": "accuracy, precision, recall and F1 recomputed from the confusion matrix by scikit-learn equal the stored estimates to 1e-9",
+      "detail": "largest difference 0.0e+00",
+      "passed": true
+    },
+    {
+      "check": "training rows plus test rows equal the de-duplicated total",
+      "detail": "5436 + 1360 = 6796",
+      "passed": true
+    },
+    {
+      "check": "every interval satisfies low <= estimate <= high and the row-normalised matrix rows sum to one",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "the model hash in the document is the hash of the model file, and the test set was opened exactly once",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "the acceptance block has the 22 criteria once each, and none of them is NOT met",
+      "detail": "",
+      "passed": true
+    }
+  ]
+}

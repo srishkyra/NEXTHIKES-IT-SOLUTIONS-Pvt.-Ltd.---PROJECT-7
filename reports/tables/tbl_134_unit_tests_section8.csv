@@ -1,0 +1,80 @@
+section,test,passed,detail
+8.2,"golden: MetaBlock standardises a hand-computed fixture (z-scores -1.2247, 0, 1.2247)",True,
+8.2,"golden: shape of the fixture output is (3 rows, 2 columns + 1 square)",True,
+8.2,"golden: extractor on a hand-checked tweet (1 hashtag, 1 mention, 3 exclamations, 1 url, retweet, 1 all-caps word, 1 elongated word)",True,"{'n_hashtags': 1, 'n_mentions': 1, 'n_exclamations': 3, 'n_urls': 1, 'is_retweet': 1, 'n_allcaps_words': 1, 'n_elongated_words': 1}"
+8.2,golden: n_chars equals the length of the encoding-fixed text,True,
+8.2,metamorphic: adding one hashtag raises n_hashtags by exactly 1 and changes no URL or mention count,True,
+8.2,metamorphic: adding one mention raises n_mentions by exactly 1,True,
+8.2,metamorphic: adding one '!' raises n_exclamations by exactly 1,True,
+8.2,metamorphic: trailing whitespace changes no feature at all,True,
+8.2,"missing keyword and location: the extractor returns every feature, with keyword_missing = 1 and keyword_in_text = 0",True,
+8.2,empty text: every feature is finite (no division by zero),True,
+8.2,"text None: handled like empty text, never raises",True,
+8.2,the extractor reproduces the stored meta table of all training rows (largest difference below 1e-9),True,4.95e-11
+8.2,"shape and dtype: rows equal the input rows, columns equal the number of names, values are float64",True,
+8.2,no NaN or Inf in the training or validation matrix,True,
+8.2,"column order: the meta block's names are the core columns then their squares, in that fixed order",True,
+8.2,column order is identical when the builder is fitted again on the same rows (names and matrix hash),True,
+8.2,order invariance: transforming shuffled rows gives the shuffled matrix,True,
+8.2,metamorphic: upper-casing the text does not change the TF-IDF matrix (lower-casing is part of the vectoriser),True,
+8.2,"graceful: a missing keyword gives the training prior (an encoded value of exactly 0), never NaN",True,
+8.2,graceful: an unseen keyword also falls back to the prior,True,
+8.2,"an empty or symbol-only tweet gives a zero text row, not NaN",True,
+8.2,trees ignore monotone rescaling: boosting on raw and on log1p values gives the same validation ROC-AUC,True,
+8.2,"outlier policy: no training row was removed (5,436 rows kept)",True,
+8.3,"IDF known answer on a toy corpus: idf = ln((1+n)/(1+df)) + 1 (a: df 3, b: df 1)",True,"{'a': np.float64(1.223144), 'b': np.float64(1.916291), 'c': np.float64(1.916291)}"
+8.3,every non-empty row has L2 norm 1 and the empty row has norm 0,True,[1. 1. 1. 0.]
+8.3,min_df and max_df are respected: every kept word appears in at least 5 and at most 2174 fit tweets,True,"(5, 2098)"
+8.3,no word with enough support is dropped by mistake (all words with df in range are in the vocabulary),True,
+8.3,order invariance: fitting on shuffled rows gives the same vocabulary and the same matrix,True,
+8.3,words that are not in the vocabulary transform to zeros,True,
+8.3,a saved and reloaded vectoriser gives an identical matrix hash,True,d2a2b7392f52
+8.3,the training matrix has no NaN or Inf and its columns match the names,True,
+8.4,"a row's own label never changes its own out-of-fold encoding (25 rows, label flipped, 0 changes)",True,changed: 0
+8.4,contrast: a whole-data encoding of the same rows does move when the own label is flipped,True,smallest move 0.0200
+8.4,an unseen keyword gets the prior (encoded value exactly 0 after centring),True,
+8.4,a missing keyword also gets the prior,True,
+8.4,golden value: the encoding of the commonest keyword equals the hand-computed smoothed rate,True,0.0785 vs 0.0785
+8.4,one-hot of a keyword not seen in the fit rows is an all-zero row,True,
+8.5,mean pooling equals the hand-computed average of the word vectors,True,
+8.5,TF-IDF-weighted pooling equals the hand-computed weighted average (weights from fit rows),True,
+8.5,"a tweet whose words are all unknown maps to the zero vector, never NaN",True,
+8.5,same seed and one worker give identical vectors on two fits,True,
+8.5,the Word2Vec vocabulary comes from the fit rows only: every word is a fit-row token and no validation-only word is present,True,1703 validation-only words absent
+8.5,"embedding matrix is finite, float64 and has 100 columns",True,
+8.6,binary mutual information matches scikit-learn's mutual_info_score on 40 random columns (max difference below 1e-10),True,1.88e-15
+8.6,chi-square ranks the perfectly informative column first (toy data),True,
+8.6,"selection is nested: the selected text sets differ between folds, so each was chosen on its own fit rows",True,
+8.6,RFE keeps exactly 10 of the 19 meta-features in every split,True,
+8.6,stability selection keeps only features with frequency at least 0.6 (and every kept feature meets it),True,
+8.6,"keeping 30,000 of the 52,975 chi-square-ranked columns stays within 0.01 F1 of keeping all of them",True,
+8.7,"feature counts add up: the full linear model has the sum of its families' columns, and each leave-one-out model has that sum minus the dropped family",True,
+8.7,every ablation table uses the same splits in the same order (paired comparison is valid),True,
+8.7,scalers come from the fit rows: the scaled fit columns have mean 0 while the validation columns do not,True,
+8.7,"the text family keeps exactly the top 10,000 chi-square columns of the fit rows",True,
+8.7,no NaN or Inf in any family block of the first split,True,
+8.8,every fit recorded by FIT_GUARD reports no violation,True,"1,613 fits, 0 violations"
+8.8,"no fit saw more rows than the training set, and fits inside a fold saw at most the largest fit part of any fold",True,"largest fit 4,370 rows; fold fits 1,476 of 1,613; largest fold fit part 4,370"
+8.8,every transformer refuses to fit on rows that include a test id (7 block types tried),True,7 of 7 refused
+8.8,"inside a fold, fitting on rows that include a validation row raises LeakageError",True,raised
+8.8,"after the deliberate probes above, the guard's only recorded violations are those probes themselves",True,"8 violations, 8 probes made"
+8.8,every word and character n-gram in the vocabulary occurs in the fit rows of its fold (3 folds),True,3 of 3 folds
+8.8,scaler statistics: the stored centre and scale equal the mean and standard deviation recomputed from the fit rows,True,15 columns compared
+8.8,encoder statistics: the stored prior and per-keyword counts equal the values recomputed from the fit rows,True,"prior 0.4056, 221 keywords"
+8.8,vectoriser statistics: stored idf equals ln((1+n)/(1+df))+1 recomputed from the fit rows,True,"1,787 terms"
+8.8,Word2Vec vocabulary comes from fit-row text only and holds no validation-only word (3 folds),True,3 of 3 folds
+8.8,single-feature scan: no feature in View-B-style matrix has an AUC above 0.95 on the fit rows (largest shown above),True,"10,155 features, largest AUC 0.749 (keyword:0)"
+8.8,"the file is ordered by keyword: at least 90% of neighbouring rows share a keyword, so id and row order are proxies for the keyword",True,95.9% of neighbouring rows share a keyword
+8.8,a model that sees only the row order is near chance once whole keyword families are held out (95% corrected interval contains 0.5),True,ROC-AUC 0.513 ± 0.078 on 5 keyword-family splits (standard folds: 0.727)
+8.8,"neither the id nor the row position is a feature in any view: no non-text feature name is an identifier or position (text n-grams are words, not columns)",True,"10,174 non-text names checked, 10,000 n-gram names"
+8.8,"label permutation, honest pipeline: with shuffled labels the in-fold pipeline scores near 0.5 (mean within 0.03)",True,honest 0.513
+8.8,"label permutation, deliberate leak: selecting on all labels inflates the shuffled-label score well above the honest pipeline (by at least 0.05)",True,leaky 0.672 vs honest 0.513; real labels 0.834
+8.9,linear_A: a reloaded builder gives an identical matrix hash on 500 rows,True,315092f99279
+8.9,"linear_A: column order equals feature_names.json, width equals the matrix, dtype float64, finite",True,"10,000 columns"
+8.9,linear_B: a reloaded builder gives an identical matrix hash on 500 rows,True,6810f6e4d73f
+8.9,"linear_B: column order equals feature_names.json, width equals the matrix, dtype float64, finite",True,"10,001 columns"
+8.9,tree_A: a reloaded builder gives an identical matrix hash on 500 rows,True,10adfa11d071
+8.9,"tree_A: column order equals feature_names.json, width equals the matrix, dtype float64, finite",True,554 columns
+8.9,tree_B: a reloaded builder gives an identical matrix hash on 500 rows,True,c6a38e0d9523
+8.9,"tree_B: column order equals feature_names.json, width equals the matrix, dtype float64, finite",True,555 columns
+8.9,the four views have the expected columns: B adds exactly one keyword column to A in each model type,True,"[10000, 10001, 554, 555]"

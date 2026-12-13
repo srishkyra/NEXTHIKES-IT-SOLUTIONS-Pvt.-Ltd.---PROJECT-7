@@ -1,0 +1,21 @@
+{
+  "max_len": 64,
+  "embed_dim": 100,
+  "min_count": 2,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 15,
+  "patience": 3,
+  "inner_validation_share": 0.1,
+  "early_stopping_metric": "PR-AUC on the inner validation rows",
+  "gradient_clip": 1.0,
+  "dropout": 0.5,
+  "init_std_embedding": 0.1,
+  "class_weights": "none (D-9.6: no imbalance treatment)",
+  "refit_on_all_fit_rows": false,
+  "device": "cpu",
+  "deterministic_algorithms": true,
+  "threads": 4,
+  "sha256_without_threads": "6ba4b6d6675ec05d808a971c89ec8dbf9c1581c98106e0e1e73e376061b5f17e"
+}
