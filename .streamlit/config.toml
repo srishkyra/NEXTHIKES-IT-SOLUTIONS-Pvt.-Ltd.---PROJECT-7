@@ -1,0 +1,15 @@
+# Theme of the public app: the project's alpine-lake palette (notebook 1, Section 2)
+[theme]
+base = "light"
+primaryColor = "#385E79"
+backgroundColor = "#F5F3EF"
+secondaryBackgroundColor = "#EAE4DA"
+textColor = "#192216"
+font = "sans serif"
+
+[server]
+# serves the pictures in ./static at app/static/<file>
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
