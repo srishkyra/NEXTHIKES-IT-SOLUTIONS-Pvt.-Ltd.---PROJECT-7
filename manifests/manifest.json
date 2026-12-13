@@ -504,12 +504,12 @@
       ]
     },
     "reports/drift_selftest.json": {
-      "bytes": 8384,
-      "created_utc": "2026-12-13T11:09:04+00:00",
-      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "bytes": 9752,
+      "created_utc": "2026-12-13T15:11:43+00:00",
+      "git_commit": "87553925af8c52d5fcb44866e859122040c2ca26",
       "producer": "notebook",
       "role": "report",
-      "sha256": "e45e02631f3685b50ef4b806657ad6ffa4d97fb96c92635504eac60f7af96bc4",
+      "sha256": "b6dce0491f13728f7dd890c3336e5a530a8bb2068f5ba5f5aa437fcf5b5102c4",
       "upstream": []
     },
     "reports/gate_log.json": {
@@ -757,6 +757,15 @@
       "producer": "notebook",
       "role": "container, lock and CI recipe (12.7)",
       "sha256": "e98c0efe0dc454ff4b091fe89d6edb1c25090765f651c9f156d585b4004a40f0",
+      "upstream": []
+    },
+    "reports/tests/junit_drift.xml": {
+      "bytes": 233,
+      "created_utc": "2026-12-13T15:11:43+00:00",
+      "git_commit": "87553925af8c52d5fcb44866e859122040c2ca26",
+      "producer": "notebook",
+      "role": "test report",
+      "sha256": "cdf37b9f54adaaa48d69b65977b68126ae4dd8ebe2a6c9cac05afc251bc575ef",
       "upstream": []
     },
     "reports/tests/junit_perf.xml": {
@@ -1077,12 +1086,12 @@
       "upstream": []
     },
     "scripts/drift_check.py": {
-      "bytes": 12310,
-      "created_utc": "2026-12-13T11:09:04+00:00",
-      "git_commit": "e35eb2dcff1eeb18a62cf3183ad1306640977d91",
+      "bytes": 7977,
+      "created_utc": "2026-12-13T15:11:43+00:00",
+      "git_commit": "87553925af8c52d5fcb44866e859122040c2ca26",
       "producer": "notebook",
       "role": "script",
-      "sha256": "47b53ac591da0912716617f51654bcb34024ca02e87265899facac4d46a524d2",
+      "sha256": "04a8a9ae623edf7ab609ef1767b466d2153602bf39a5ab9a8347a012c3cec08d",
       "upstream": []
     },
     "scripts/healthcheck.py": {
@@ -1146,6 +1155,15 @@
       "producer": "notebook",
       "role": "container, lock and CI recipe (12.7)",
       "sha256": "2fcfd2f9744bfcd8a61e26775d183f73b6e4038ef74c5e3a67e961475c281eeb",
+      "upstream": []
+    },
+    "src/tweetclf/drift.py": {
+      "bytes": 9503,
+      "created_utc": "2026-12-13T15:11:43+00:00",
+      "git_commit": "87553925af8c52d5fcb44866e859122040c2ca26",
+      "producer": "notebook",
+      "role": "package module",
+      "sha256": "88c30de8d5839fd62339fe4749665a4bfff2f56a0b71104ee17385dc42f80c0a",
       "upstream": []
     },
     "static/earthquake.jpg": {
@@ -1312,6 +1330,15 @@
       "producer": "notebook",
       "role": "test",
       "sha256": "bf9f9e24922e19dfe1784401d0db7fe201b199629f734b07f34ed710febcd878",
+      "upstream": []
+    },
+    "tests/test_drift.py": {
+      "bytes": 6867,
+      "created_utc": "2026-12-13T15:11:43+00:00",
+      "git_commit": "87553925af8c52d5fcb44866e859122040c2ca26",
+      "producer": "notebook",
+      "role": "test",
+      "sha256": "4498945796175d0ef2ad46f4b4906c505c1772ad34aeec5d83f80a3ffde9375f",
       "upstream": []
     }
   },

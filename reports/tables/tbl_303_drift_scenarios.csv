@@ -1,0 +1,6 @@
+scenario,expected,batch status,inputs,outputs,operational status,as expected
+clean batch (same distribution),no alert,stable,stable,stable,stable,True
+injected slang,alert,alert,alert,stable,alert: the tweets themselves have changed,True
+topic shift (sports tweets),alert,alert,alert,alert,alert: the tweets themselves have changed,True
+character noise,alert,alert,alert,stable,alert: the tweets themselves have changed,True
+output shift only (a possible real event),"watch, not alert",alert,stable,alert,"watch: possibly a real event (outputs moved, inputs stable)",True

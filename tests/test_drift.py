@@ -11,7 +11,7 @@ import pytest
 from conftest import ROOT
 from tweetclf import drift
 
-pytestmark = [pytest.mark.unit]
+pytestmark = [pytest.mark.unit, pytest.mark.req("R-17")]  # Scalable, real-time processing
 THRESHOLD, BAND = 0.42, (0.10666666666666667, 0.7366666666666667)
 
 
