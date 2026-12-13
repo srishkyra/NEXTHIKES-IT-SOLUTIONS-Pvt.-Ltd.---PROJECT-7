@@ -34,16 +34,17 @@
 
 | Measure | Value | Source |
 |---|---|---|
-| Accuracy | 0.776 | results.json (test set) |
-| Precision, disaster class | 0.709 | results.json (test set) |
-| Recall, disaster class | 0.763 | results.json (test set) |
-| F1, disaster class | 0.735 | results.json (test set) |
+| Accuracy | 0.776 (95% CI 0.750 to 0.802) | results.json (test set) |
+| Precision, disaster class | 0.709 (95% CI 0.661 to 0.755) | results.json (test set) |
+| Recall, disaster class | 0.763 (95% CI 0.727 to 0.800) | results.json (test set) |
+| F1, disaster class | 0.735 (95% CI 0.703 to 0.768) | results.json (test set) |
 | Specificity (ordinary tweets kept as ordinary) | 0.786 | results.json (test set) |
 | False alarms | 173 of 808 ordinary tweets (21.4%) | confusion matrix |
 | Missed disasters | 131 of 552 disaster tweets (23.7%) | confusion matrix |
 | Test tweets in the uncertainty band (0.107 to 0.737) | 54.1% | test predictions |
 | Accuracy outside the band (automatic decisions) | 0.896 | test predictions |
 | Accuracy inside the band (sent to a person) | 0.675 | test predictions |
+| Errors that fall inside the band | 239 of 304 (78.6%) | test predictions |
 | PR-AUC over 15 grouped splits | 0.841 (0.826 to 0.856) | notebook 2, Findings 10.9 |
 | PR-AUC on keyword families never seen in training | 0.794 (best network 0.773) | notebook 2, Findings 10.9 |
 | Latency under load, p95 | 188 ms at 80 requests/s, no errors | 12.7 container report |
