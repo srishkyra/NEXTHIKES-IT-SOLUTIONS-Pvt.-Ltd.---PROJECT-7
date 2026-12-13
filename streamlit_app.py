@@ -488,7 +488,7 @@ with tab_history:
 with tab_about:
     st.markdown('<div class="section-title">How it works, in plain English</div>', unsafe_allow_html=True)
     st.markdown(
-        "The model reads a tweet's words and character patterns, its tone (sentiment) and a few style signals, and turns them "
+        "The model reads only the text of a tweet, as word and character patterns (TF-IDF), and turns them "
         "into **one number: the probability that the tweet reports a real disaster**. "
         f"Above **{threshold:.2f}** the tweet is labelled a disaster. "
         + (
@@ -504,7 +504,7 @@ with tab_about:
         '<div class="arrow">➜</div>'
         '<div class="step"><div class="s-i">🧹</div><div class="s-t">Cleaning</div><div class="s-d">text normalised, duplicates and leaks checked</div></div>'
         '<div class="arrow">➜</div>'
-        '<div class="step"><div class="s-i">🔤</div><div class="s-t">Features</div><div class="s-d">word and character TF-IDF, VADER sentiment, linguistic and keyword signals</div></div>'
+        '<div class="step"><div class="s-i">🔤</div><div class="s-t">Features</div><div class="s-d">word TF-IDF and character 2- to 5-grams, 10,000 kept; sentiment, keyword, meta and embedding features were tested and dropped (§8.7)</div></div>'
         '<div class="arrow">➜</div>'
         '<div class="step"><div class="s-i">📈</div><div class="s-t">Model</div><div class="s-d">logistic regression (L2), chosen against the other models of Sections 9 and 10</div></div>'
         '<div class="arrow">➜</div>'
