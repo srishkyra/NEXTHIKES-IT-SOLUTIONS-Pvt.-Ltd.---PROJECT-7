@@ -1,11 +1,11 @@
 {
   "passed": true,
-  "commit": "e61f43c1338a72d4d049a270185832e20b3b4fdc",
-  "origin_main": "e61f43c1338a72d4d049a270185832e20b3b4fdc",
-  "readme_sha256": "dc5d4087f4f311b0166edc036a1ba1eb421bcf5c33895bc110a110a434827ff6",
+  "commit": "c5d0d72f0b6e00351e9d878839296ea189a03af1",
+  "origin_main": "c5d0d72f0b6e00351e9d878839296ea189a03af1",
+  "readme_sha256": "bf6add604cb0e370d2539a5f10ae8ad1858454ccc1aad60d09802b358b3e5d4b",
   "python": "3.13.18",
-  "started_utc": "2026-12-13T18:32:51+00:00",
-  "finished_utc": "2026-12-13T18:41:25+00:00",
+  "started_utc": "2026-12-13T18:59:24+00:00",
+  "finished_utc": "2026-12-13T19:05:43+00:00",
   "steps": 19,
   "steps_passed": 19,
   "skipped": [
@@ -17,21 +17,21 @@
       "step": "fresh clone of origin/main equals the local commit",
       "command": "git clone https://github.com/srishkyra/NEXTHIKES-IT-SOLUTIONS-Pvt.-Ltd.---PROJECT-7.git",
       "status": "passed",
-      "seconds": 204.4,
-      "detail": "clone e61f43c, origin/main e61f43c, local e61f43c"
+      "seconds": 182.4,
+      "detail": "clone c5d0d72, origin/main c5d0d72, local c5d0d72"
     },
     {
       "step": "the README in the clone equals the local README",
       "command": "sha256 README.md",
       "status": "passed",
       "seconds": 0.0,
-      "detail": "dc5d4087f4f3"
+      "detail": "bf6add604cb0"
     },
     {
       "step": "create and activate the virtual environment",
       "command": "python3.13 -m venv .venv && source .venv/bin/activate",
       "status": "passed",
-      "seconds": 1.7,
+      "seconds": 1.8,
       "detail": ""
     },
     {
@@ -45,28 +45,28 @@
       "step": "streamlit run starts the app and it reports healthy",
       "command": "streamlit run streamlit_app.py",
       "status": "passed",
-      "seconds": 2.8,
-      "detail": "health ok; output: 2026-12-14 00:06:39.788 Uvicorn server started on :::8501\n\n  You can now view your Streamlit app in your browser.\n\n  Local URL: http://localhost:8501\n  Network URL: http://192.168.31.105:8501\n  External URL: http://152.59.119.118:8501\n\n  For better performance, install the Watchdog module:\n\n  $ xcode-select --install\n  $ pip install watchdog\n            \n  Stopping...\n"
+      "seconds": 2.7,
+      "detail": "health ok; output: 2026-12-14 00:32:50.858 Uvicorn server started on :::8501\n\n  You can now view your Streamlit app in your browser.\n\n  Local URL: http://localhost:8501\n  Network URL: http://192.168.31.105:8501\n  External URL: http://152.59.119.118:8501\n\n  For better performance, install the Watchdog module:\n\n  $ xcode-select --install\n  $ pip install watchdog\n            \n  Stopping...\n"
     },
     {
       "step": "the app script runs once headlessly without an exception",
       "command": "AppTest.from_file('streamlit_app.py').run()",
       "status": "passed",
-      "seconds": 51.4,
-      "detail": "{\"event\": \"request\", \"method\": \"GET\", \"ms\": 0.1, \"request_id\": \"602bbe4ef41a\", \"route\": \"/health\", \"status\": 200}\n{\"event\": \"request\", \"method\": \"GET\", \"ms\": 0.1, \"request_id\": \"46c63a9633c3\", \"route\": \"/about\", \"status\": 200}\napp script ran without an exception\n2026-12-14 00:06:41.228 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n"
+      "seconds": 47.6,
+      "detail": "{\"event\": \"request\", \"method\": \"GET\", \"ms\": 0.1, \"request_id\": \"80cb3e9544f6\", \"route\": \"/health\", \"status\": 200}\n{\"event\": \"request\", \"method\": \"GET\", \"ms\": 0.1, \"request_id\": \"1784452cf3b5\", \"route\": \"/about\", \"status\": 200}\napp script ran without an exception\n2026-12-14 00:32:52.244 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n"
     },
     {
       "step": "install the service requirements",
       "command": "pip install --require-hashes -r requirements.lock",
       "status": "passed",
-      "seconds": 0.4,
+      "seconds": 0.5,
       "detail": "ts.lock (line 19)) (27.0.1)\nRequirement already satisfied: itsdangerous==2.2.0 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 23)) (2.2.0)\nRequirement already satisfied: jinja2==3.1.6 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 27)) (3.1.6)\nRequirement already satisfied: joblib==1.6.0 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 31)) (1.6.0)\nRequirement already satisfied: markupsafe==3.0.4 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 38)) (3.0.4)\nRequirement already satisfied: narwhals==2.31.0 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 194)) (2.31.0)\nRequirement already satisfied: numpy==2.5.5 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 198)) (2.5.5)\nRequirement already satisfied: scikit-learn==1.9.1 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 270)) (1.9.1)\nRequirement already satisfied: scipy==1.18.1 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 317)) (1.18.1)\nRequirement already satisfied: threadpoolctl==3.8.0 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 383)) (3.8.0)\nRequirement already satisfied: werkzeug==3.1.9 in ./.venv/lib/python3.13/site-packages (from -r requirements.lock (line 387)) (3.1.9)\n\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\n[notice] To update, run: python3.13 -m pip install --upgrade pip\n"
     },
     {
       "step": "start the service with gunicorn (README, without Docker)",
       "command": "PYTHONPATH=src TWEETCLF_MODEL_DIR=models/serving TWEETCLF_RESULTS_PATH=reports/results.json TWEETCLF_EXPECTED_SHA256=$MODEL_ARTIFACT_SHA256 gunicorn -c gunicorn.conf.py tweetclf.app.wsgi:app",
       "status": "passed",
-      "seconds": 3.1,
+      "seconds": 3.0,
       "detail": "{\"artifact_sha256\":\"2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3\",\"load_warnings\":[],\"model_matches_results\":true,\"model_sha256\":\"a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb\",\"model_version\":\"nb2-LR-L2-sigmoid-a0a9c6c396eb\",\"results_sha256\":\"88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e\",\"status\":\"ok\"}\n"
     },
     {
@@ -87,14 +87,14 @@
       "step": "POST /predict answers the README example",
       "command": "curl -s -X POST http://127.0.0.1:8000/predict -H 'Content-Type: application/json' -d '{\"text\": \"Forest fire near La Ronge Sask. Canada\"}'",
       "status": "passed",
-      "seconds": 0.1,
-      "detail": "{\"band\":\"confident\",\"decision\":\"automatic\",\"error\":null,\"label\":1,\"label_name\":\"disaster\",\"model_sha256\":\"a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb\",\"model_version\":\"nb2-LR-L2-sigmoid-a0a9c6c396eb\",\"probability\":0.9664246065550998,\"request_id\":\"14d47aa89128\",\"review_reasons\":["
+      "seconds": 0.0,
+      "detail": "{\"band\":\"confident\",\"decision\":\"automatic\",\"error\":null,\"label\":1,\"label_name\":\"disaster\",\"model_sha256\":\"a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb\",\"model_version\":\"nb2-LR-L2-sigmoid-a0a9c6c396eb\",\"probability\":0.9664246065550998,\"request_id\":\"90c3a396bdc2\",\"review_reasons\":["
     },
     {
       "step": "POST /predict_batch on the 50 golden tweets matches tests/data/golden.json",
       "command": "curl -s -X POST http://127.0.0.1:8000/predict_batch -F 'file=@tweets.csv' -o predictions.csv",
       "status": "passed",
-      "seconds": 0.1,
+      "seconds": 0.0,
       "detail": "50 rows, 0 labels differ, largest probability difference 0.0e+00"
     },
     {
@@ -108,43 +108,43 @@
       "step": "install the CI requirements",
       "command": "pip install --require-hashes --no-deps -r requirements-ci.lock",
       "status": "passed",
-      "seconds": 9.0,
+      "seconds": 18.4,
       "detail": "s: sortedcontainers, boolean-py, uv, tomli-w, tomli, stevedore, ruff, rich, pyyaml, pytokens, pytest-cov, pytest, pyparsing, pygments, py-serializable, pluggy, playwright, platformdirs, pip-requirements-parser, pip-audit, pip-api, pip, pathspec, packageurl-python, mypy-extensions, mypy, msgpack, mdurl, markdown-it-py, license-expression, librt, iniconfig, import-linter, grimp, greenlet, filelock, defusedxml, cyclonedx-python-lib, coverage, cachecontrol, black, bandit, ast-serialize\n  Attempting uninstall: pip\n    Found existing installation: pip 26.2.2\n    Uninstalling pip-26.2.2:\n      Successfully uninstalled pip-26.2.2\n\nSuccessfully installed ast-serialize-0.13.1 bandit-1.9.4 black-26.12.0 boolean-py-5.0 cachecontrol-0.15.0 coverage-7.18.0 cyclonedx-python-lib-11.14.0 defusedxml-0.7.1 filelock-4.5.3 greenlet-3.5.6 grimp-3.21 import-linter-2.17 iniconfig-2.3.1 librt-0.17.0 license-expression-30.4.4 markdown-it-py-4.3.0 mdurl-0.1.2 msgpack-1.2.4 mypy-2.4.1 mypy-extensions-1.2.0 packageurl-python-0.17.6 pathspec-1.1.1 pip-26.3.1 pip-api-0.0.35 pip-audit-2.10.1 pip-requirements-parser-32.0.1 platformdirs-4.14.10 playwright-1.66.0 pluggy-1.7.0 py-serializable-2.2.0 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 pytest-cov-7.1.0 pytokens-0.4.1 pyyaml-6.0.4 rich-15.0.0 ruff-0.17.7 sortedcontainers-2.4.0 stevedore-5.10.0 tomli-2.5.0 tomli-w-1.2.0 uv-0.13.15\n\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\n[notice] To update, run: python3.13 -m pip install --upgrade pip\n"
     },
     {
       "step": "install the browser for the UI tests",
       "command": "python -m playwright install chromium",
       "status": "passed",
-      "seconds": 120.2,
-      "detail": "aywright/chromium-1259\nDownloading Chrome Headless Shell 160.0.8195.19 (playwright chromium-headless-shell v1259)\u001b[2m from https://cdn.playwright.dev/builds/cft/160.0.8195.19/mac-arm64/chrome-headless-shell-mac-arm64.zip\u001b[22m\n|                                                                                |   0% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                                                                        |  10% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                                                                |  20% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                                                        |  30% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                                                |  40% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                                        |  50% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                                |  60% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                        |  70% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0                |  80% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0        |  90% of 102.6 MiB\n|\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0\u25a0| 100% of 102.6 MiB\nChrome Headless Shell 160.0.8195.19 (playwright chromium-headless-shell v1259) downloaded to /Users/kyra/Library/Caches/ms-playwright/chromium_headless_shell-1259\n"
+      "seconds": 3.6,
+      "detail": ""
     },
     {
       "step": "make test",
       "command": "make test",
       "status": "passed",
-      "seconds": 39.7,
-      "detail": " 9%]\ntests/test_consistency.py ......................                         [ 14%]\ntests/test_docker_recipe.py ...................                          [ 19%]\ntests/test_drift.py .................                                    [ 23%]\ntests/test_integration.py ..........................                     [ 30%]\ntests/test_regression.py ......................                          [ 35%]\ntests/test_security.py ..............................                    [ 43%]\ntests/test_serialization.py ...................                          [ 47%]\ntests/test_smoke.py .....                                                [ 49%]\ntests/test_ui.py ....................sss                                 [ 54%]\ntests/test_unit_core.py ................................................ [ 66%]\n...............                                                          [ 70%]\ntests/test_unit_preprocessing.py ....................................... [ 80%]\n.............................                                            [ 87%]\ntests/test_validation.py ............................................... [ 99%]\n...                                                                      [100%]\n\n=========================== short test summary info ============================\nSKIPPED [3] tests/test_ui.py:188: could not import 'axe_playwright_python.sync_playwright': No module named 'axe_playwright_python'\n================ 398 passed, 3 skipped, 14 deselected in 38.79s ================\n"
+      "seconds": 36.4,
+      "detail": " 9%]\ntests/test_consistency.py ......................                         [ 14%]\ntests/test_docker_recipe.py ...................                          [ 19%]\ntests/test_drift.py .................                                    [ 23%]\ntests/test_integration.py ..........................                     [ 30%]\ntests/test_regression.py ......................                          [ 35%]\ntests/test_security.py ..............................                    [ 43%]\ntests/test_serialization.py ...................                          [ 47%]\ntests/test_smoke.py .....                                                [ 49%]\ntests/test_ui.py ....................sss                                 [ 54%]\ntests/test_unit_core.py ................................................ [ 66%]\n...............                                                          [ 70%]\ntests/test_unit_preprocessing.py ....................................... [ 80%]\n.............................                                            [ 87%]\ntests/test_validation.py ............................................... [ 99%]\n...                                                                      [100%]\n\n=========================== short test summary info ============================\nSKIPPED [3] tests/test_ui.py:188: could not import 'axe_playwright_python.sync_playwright': No module named 'axe_playwright_python'\n================ 398 passed, 3 skipped, 14 deselected in 35.51s ================\n"
     },
     {
       "step": "make lint",
       "command": "make lint",
       "status": "passed",
-      "seconds": 10.3,
+      "seconds": 9.5,
       "detail": "ruff check src scripts tests\nAll checks passed!\nblack --check src scripts tests\nmypy\nSuccess: no issues found in 23 source files\nPYTHONPATH=src lint-imports\n\n\u2554\u2550\u2550\u2557\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25b6\u2554\u2557 \u2554\u2557      \u2554\u2557\u25c0\u2500\u2500\u2500\u2510\n\u255a\u2563\u2560\u255d\u25c0\u2500\u2500\u2500\u2500\u2500\u2510  \u2554\u255d\u255a\u2557\u2551\u2551\u2500\u2500\u2500\u2500\u25b6\u2554\u255d\u255a\u2557   \u2502\n \u2551\u2551   \u2554\u2550\u2550\u2566\u2550\u2550\u2566\u2569\u2557\u2554\u255d\u2551\u2551  \u2554\u2566\u2550\u2569\u2557\u2554\u255d\u2554\u2550\u2566\u2550\u2550\u2557\n \u2551\u2551\u2554\u2550\u2550\u2563\u2554\u2557\u2551\u2554\u2557\u2551\u2554\u2563\u2551 \u2551\u2551 \u2554\u256c\u2563\u2554\u2557\u2551\u2551 \u2551\u2502\u2551\u2554\u2550\u255d\n\u2554\u2563\u2560\u2563\u2551\u2551\u2551\u255a\u255d\u2551\u255a\u255d\u2551\u2551\u2551\u255a\u2557\u2551\u255a\u2550\u255d\u2551\u2551\u2551\u2551\u2551\u255a\u2557\u2551\u2550\u2563\u2551\n\u255a\u2550\u2550\u2569\u2569\u2569\u2563\u2554\u2550\u2569\u2550\u2550\u2569\u255d\u255a\u2550\u255d\u255a\u2550\u2550\u2550\u2569\u2569\u255d\u255a\u2569\u2550\u2569\u2569\u2550\u2569\u255d\n  \u2514\u2500\u2500\u25b6\u2551\u2551                    \u25b2 \n      \u255a\u255d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\n---------\nContracts\n---------\n\nAnalyzed 50 files, 143 dependencies.\n------------------------------------\n\nTraining code and inference code never import each other KEPT\nDependencies point downwards only KEPT\nShared modules and the service do not import training code KEPT\nInference and the service use only the lean dependencies KEPT\n\nContracts: 4 kept, 0 broken.\nAll done! \u2728 \ud83c\udf70 \u2728\n53 files would be left unchanged.\n"
     },
     {
       "step": "make security",
       "command": "make security",
       "status": "passed",
-      "seconds": 2.5,
+      "seconds": 7.7,
       "detail": "bandit -q -r src -ll\npip-audit --require-hashes --disable-pip -r requirements.lock\nNo known vulnerabilities found\n"
     },
     {
       "step": "make reload-check",
       "command": "make reload-check",
       "status": "passed",
-      "seconds": 43.3,
-      "detail": "python3 -m venv .venv-lean\npython3 scripts/reload_check.py --print-pins > .venv-lean/pins.txt\n.venv-lean/bin/pip install --quiet -r .venv-lean/pins.txt\npython3 scripts/reload_check.py --python .venv-lean/bin/python --report reports/reload_report.json\n{\"mode\": \"process\", \"passed\": true, \"failures\": [], \"warnings\": []}\n\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\n[notice] To update, run: /private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/readme-dryrun-n_cyh5dq/repo/.venv-lean/bin/python3.13 -m pip install --upgrade pip\n"
+      "seconds": 40.7,
+      "detail": "python3 -m venv .venv-lean\npython3 scripts/reload_check.py --print-pins > .venv-lean/pins.txt\n.venv-lean/bin/pip install --quiet -r .venv-lean/pins.txt\npython3 scripts/reload_check.py --python .venv-lean/bin/python --report reports/reload_report.json\n{\"mode\": \"process\", \"passed\": true, \"failures\": [], \"warnings\": []}\n\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\n[notice] To update, run: /private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/readme-dryrun-45ww_adp/repo/.venv-lean/bin/python3.13 -m pip install --upgrade pip\n"
     },
     {
       "step": "make docker-verify",
