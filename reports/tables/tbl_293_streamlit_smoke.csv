@@ -1,0 +1,5 @@
+check,local,live,live detail
+the sidebar reports the reference model and the pinned model file,True,True,"model a0a9c6c396eb, file 2906ef6ff775"
+the 50 golden tweets typed into the page give the same answers,True,True,"0 labels differ, largest probability difference 2.22e-16 (tolerance 1e-09)"
+a CSV batch of the golden tweets gives the same labels,True,True,"50 rows, labels equal: True"
+the About view shows the confusion matrix of results.json,True,True,"shown {'fn': 131, 'fp': 173, 'tn': 635, 'tp': 421}"
