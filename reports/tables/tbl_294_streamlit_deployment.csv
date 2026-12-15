@@ -5,6 +5,6 @@ app file,streamlit_app.py
 dependencies,"requirements.txt: 43 packages, every one with hashes"
 model reported live,1fe17ea1a1ee
 model file pinned,c2ae32936e16
-commit,main at dd152f2
+commit,main at 5033239
 golden tweets live,"50 of 50 labels equal, largest probability difference 2.22e-16"
 first load of the live page,12.1 s

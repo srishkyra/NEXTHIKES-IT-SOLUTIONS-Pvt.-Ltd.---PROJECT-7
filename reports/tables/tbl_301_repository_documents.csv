@@ -1,5 +1,5 @@
 document,bytes,sha256,check
-README.md,10008,7720135b06fb,13 of 13 sections; audit passed
-MODEL_CARD.md,6053,4b5a2bb86d47,audit passed
+README.md,10008,ab4cec1f1671,13 of 13 sections; audit passed
+MODEL_CARD.md,6053,b4ebe8b4fbcb,audit passed
 DATA_STATEMENT.md,2166,225fb52b902d,"7,613 rows; raw-file hash matches"
 LICENSE,489,8829e0a18dca,all rights reserved
