@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "the image builds from the Dockerfile (hash-locked install, model hash verified at build)",
-      "detail": "26 s",
+      "detail": "1 s",
       "status": "passed"
     },
     {
@@ -46,7 +46,7 @@
           "different_from_batch": 0
         },
         "tolerance": 1e-09,
-        "url": "http://127.0.0.1:50707",
+        "url": "http://127.0.0.1:52131",
         "warnings": []
       },
       "status": "passed"
@@ -77,14 +77,14 @@
     },
     {
       "check": "load test: no errors and no memory growth",
-      "detail": "2000 + 2000 requests, 8 threads, 77 requests/s, p95 190 ms, errors 0; memory 149 -> 152 -> 153 MiB (growth between the last two +0.6 MiB, limit 10.0 MiB)",
+      "detail": "2000 + 2000 requests, 8 threads, 78 requests/s, p95 188 ms, errors 0; memory 150 -> 153 -> 153 MiB (growth between the last two +0.3 MiB, limit 10.0 MiB)",
       "memory_mib": [
-        148.6,
-        152.0,
-        152.6
+        149.7,
+        152.8,
+        153.1
       ],
-      "p95_ms": 189.8,
-      "requests_per_second": 77.0,
+      "p95_ms": 187.9,
+      "requests_per_second": 77.9,
       "status": "passed"
     },
     {
@@ -93,7 +93,7 @@
       "exit_code": 0,
       "request_in_flight_at_stop": true,
       "status": "passed",
-      "stopped_seconds": 1.29
+      "stopped_seconds": 1.32
     },
     {
       "check": "the model hash is verified again at start: a wrong TWEETCLF_EXPECTED_SHA256 stops the container",
