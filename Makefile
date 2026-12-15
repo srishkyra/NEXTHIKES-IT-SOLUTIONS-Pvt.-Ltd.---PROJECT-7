@@ -5,6 +5,9 @@ REPRO_REQUIREMENTS ?= requirements-notebook.lock
 IMAGE    ?= tweetclf:local
 MODEL_ARTIFACT_SHA256 := $(shell $(PYTHON) -c "import json;print(json.load(open('models/serving/metadata.json'))['artifact_sha256'])")
 
+# bitwise on Linux; on macOS the reference and a Linux container use different numerical libraries (labels must still be equal)
+CONTAINER_TOL ?= $(if $(filter Linux,$(shell uname -s)),0,1e-9)
+
 .PHONY: help venv-lean reload-check reload-check-http reproduce reproduce-selftest traceability test smoke \
         format lint security lock lock-notebook pin-base docker-build docker-verify up down
 
@@ -85,7 +88,7 @@ docker-build:
 	docker build --build-arg MODEL_ARTIFACT_SHA256=$(MODEL_ARTIFACT_SHA256) -t $(IMAGE) .
 
 docker-verify:
-	$(PYTHON) scripts/container_verify.py --build --image $(IMAGE)
+	$(PYTHON) scripts/container_verify.py --build --image $(IMAGE) --tolerance $(CONTAINER_TOL)
 
 up:
 	MODEL_ARTIFACT_SHA256=$(MODEL_ARTIFACT_SHA256) docker compose up --build -d
