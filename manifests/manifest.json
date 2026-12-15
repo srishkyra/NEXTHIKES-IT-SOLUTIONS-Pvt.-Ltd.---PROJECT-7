@@ -474,18 +474,6 @@
         "becc01c5e6c93a3830fd61f953410774ab5aac5dd09a1dd581e3eedff82f64c0"
       ]
     },
-    "models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib": {
-      "bytes": 2480276,
-      "created_utc": "2026-12-14T12:34:56+00:00",
-      "git_commit": "89b4ec15e98cb061fc2fc01bbe189297a8b0a605",
-      "producer": "notebook",
-      "role": "serving model (joblib)",
-      "sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
-      "upstream": [
-        "88d03826b7773d5d592c772afc88575e7b47cab4e9ff7f717e738e12e6339f4e",
-        "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb"
-      ]
-    },
     "reports/consistency_docs.json": {
       "bytes": 575,
       "created_utc": "2026-12-14T12:40:58+00:00",
