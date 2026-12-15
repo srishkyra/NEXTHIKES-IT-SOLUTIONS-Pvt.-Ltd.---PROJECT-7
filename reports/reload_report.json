@@ -3,7 +3,7 @@
   "command": "python -I scripts/reload_check.py --child ...",
   "executable": "/Users/kyra/Downloads/Project - 7/.venv-lean/bin/python",
   "failures": [],
-  "hash_probe": -2948369711539830633,
+  "hash_probe": 7199151984273059718,
   "libraries": {
     "joblib": "1.6.0",
     "numpy": "2.5.5",
@@ -45,7 +45,7 @@
       "tolerance": 0.0
     }
   },
-  "seconds": 2.37,
+  "seconds": 2.49,
   "thread_pools": [
     {
       "api": "openmp",
@@ -54,5 +54,5 @@
   ],
   "tolerance": 0.0,
   "warnings": [],
-  "working_folder": "/private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/reload-check-cghbr16_"
+  "working_folder": "/private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/reload-check-t_zw7mx9"
 }

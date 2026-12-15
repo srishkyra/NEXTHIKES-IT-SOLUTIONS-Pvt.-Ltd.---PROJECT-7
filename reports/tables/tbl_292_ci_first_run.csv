@@ -1,8 +1,8 @@
 name,status,conclusion
-security,completed,success
-reload,completed,failure
+docker,completed,success
+consistency,completed,success
+test,completed,success
+reload,completed,success
 lint,completed,success
-consistency,completed,failure
-test,completed,failure
-docker,completed,failure
+security,completed,success
 notebook,completed,skipped

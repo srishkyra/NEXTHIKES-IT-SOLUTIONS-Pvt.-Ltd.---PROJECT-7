@@ -4,7 +4,7 @@ platform,"Streamlit Community Cloud (public, deploys from GitHub main)"
 app file,streamlit_app.py
 dependencies,"requirements.txt: 43 packages, every one with hashes"
 model reported live,a0a9c6c396eb
-model file pinned,2906ef6ff775
-commit,main at 89b4ec1
+model file pinned,c2ae32936e16
+commit,main at 2b55d9c
 golden tweets live,"50 of 50 labels equal, largest probability difference 2.22e-16"
 first load of the live page,12.7 s
