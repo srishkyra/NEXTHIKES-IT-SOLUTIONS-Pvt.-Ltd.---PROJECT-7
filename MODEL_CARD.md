@@ -2,8 +2,8 @@
 
 ## Model details
 
-- **Name and version:** `nb2-LR-L2-sigmoid-a0a9c6c396eb`; model hash `a0a9c6c396eb` (full: `a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb`).
-- **Model file:** `models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib`, SHA-256 `2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3`; the service refuses any other file.
+- **Name and version:** `nb2-LR-L2-sigmoid-1fe17ea1a1ee`; model hash `1fe17ea1a1ee` (full: `1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd`).
+- **Model file:** `models/serving/tweetclf-nb2-LR-L2-sigmoid-1fe17ea1a1ee.joblib`, SHA-256 `c2ae32936e16176e7d44838c5702bc99548938e45bf5f4646cf9d2a25071c62f`; the service refuses any other file.
 - **Input:** the tweet text only (no keyword, location or metadata).
 - **Features:** word TF-IDF (unigrams) and character 2- to 5-gram TF-IDF, 10000 features kept.
 - **Classifier:** logistic regression with L2 penalty (C = 1.0), sigmoid, three internal fits averaged.

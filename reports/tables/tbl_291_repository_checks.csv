@@ -1,13 +1,13 @@
 check,value
-tracked files,783
+tracked files,785
 "tracked local, cache or secret files",0
 tracked files over 50 MB,0
 manifest artifacts not tracked (and not kept local on purpose),0
 manifest artifacts kept local by .gitignore,0
 frozen notebooks identical in git,2 of 2
-local commit equals origin/main,True
-"changes outside notebook 3, manifests and reports",2
+local commit equals origin/main,False
+"changes outside notebook 3, manifests and reports",1
 gitleaks findings in the history,0
 reviewed allow-rules,1
-CI push jobs passed,6 of 6
+CI push jobs passed,2 of 6
 CI notebook job,skipped

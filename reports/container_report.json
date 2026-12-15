@@ -1,9 +1,9 @@
 {
-  "artifact_sha256": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+  "artifact_sha256": "c2ae32936e16176e7d44838c5702bc99548938e45bf5f4646cf9d2a25071c62f",
   "checks": [
     {
       "check": "the image builds from the Dockerfile (hash-locked install, model hash verified at build)",
-      "detail": "0 s",
+      "detail": "26 s",
       "status": "passed"
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "check": "/health reports the reference model hash, the pinned file hash, no load warnings and a match with results.json",
-      "detail": "/health reports model a0a9c6c396eb, file 2906ef6ff775",
+      "detail": "/health reports model 1fe17ea1a1ee, file c2ae32936e16",
       "status": "passed"
     },
     {
@@ -35,8 +35,8 @@
         "failures": [],
         "health": {
           "model_matches_results": true,
-          "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
-          "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+          "model_sha256": "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
+          "model_version": "nb2-LR-L2-sigmoid-1fe17ea1a1ee",
           "status": "ok"
         },
         "mode": "http",
@@ -46,7 +46,7 @@
           "different_from_batch": 0
         },
         "tolerance": 1e-09,
-        "url": "http://127.0.0.1:63525",
+        "url": "http://127.0.0.1:50707",
         "warnings": []
       },
       "status": "passed"
@@ -77,23 +77,23 @@
     },
     {
       "check": "load test: no errors and no memory growth",
-      "detail": "2000 + 2000 requests, 8 threads, 80 requests/s, p95 188 ms, errors 0; memory 150 -> 153 -> 154 MiB (growth between the last two +1.2 MiB, limit 10.0 MiB)",
+      "detail": "2000 + 2000 requests, 8 threads, 77 requests/s, p95 190 ms, errors 0; memory 149 -> 152 -> 153 MiB (growth between the last two +0.6 MiB, limit 10.0 MiB)",
       "memory_mib": [
-        150.1,
-        152.8,
-        154.0
+        148.6,
+        152.0,
+        152.6
       ],
-      "p95_ms": 187.9,
-      "requests_per_second": 80.4,
+      "p95_ms": 189.8,
+      "requests_per_second": 77.0,
       "status": "passed"
     },
     {
       "check": "graceful SIGTERM: an uploaded batch is still answered, the container stops within the grace period with exit code 0",
-      "detail": "batch of 1860 rows answered (200) while the stop was requested (in flight at the time: True); stopped in 1.5 s with exit code 0",
+      "detail": "batch of 1860 rows answered (200) while the stop was requested (in flight at the time: True); stopped in 1.3 s with exit code 0",
       "exit_code": 0,
       "request_in_flight_at_stop": true,
       "status": "passed",
-      "stopped_seconds": 1.54
+      "stopped_seconds": 1.29
     },
     {
       "check": "the model hash is verified again at start: a wrong TWEETCLF_EXPECTED_SHA256 stops the container",
@@ -102,16 +102,16 @@
     },
     {
       "check": "the image holds no repository history, notebook, test data, credentials or other reports",
-      "detail": "12,462 files checked, none of the forbidden kinds",
+      "detail": "12,463 files checked, none of the forbidden kinds",
       "status": "passed"
     },
     {
       "check": "the image holds exactly one model file",
-      "detail": "app/models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib",
+      "detail": "app/models/serving/tweetclf-nb2-LR-L2-sigmoid-1fe17ea1a1ee.joblib",
       "status": "passed"
     },
     {
-      "check": "no secrets in the layers: no credential pattern in the build history or in 146 text files of the image",
+      "check": "no secrets in the layers: no credential pattern in the build history or in 147 text files of the image",
       "detail": "no match",
       "status": "passed"
     },
@@ -131,7 +131,7 @@
   "docker_version": "29.10.1",
   "dockerfile": "/Users/kyra/Downloads/Project - 7/Dockerfile",
   "image": "tweetclf:local",
-  "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+  "model_sha256": "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
   "not_executed": [],
   "passed": true
 }

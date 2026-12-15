@@ -64,7 +64,7 @@ All numbers come from `reports/results.json`, the one authoritative results file
 - **Features:** word TF-IDF (unigrams) and character 2- to 5-gram TF-IDF, 10000 features kept.
 - **Classifier:** logistic regression with L2 penalty (C = 1.0), sigmoid, three internal fits averaged.
 - **Decision rule:** disaster when the probability is above the threshold 0.42; probabilities between 0.107 and 0.737 are flagged as unsure.
-- **Version:** `nb2-LR-L2-sigmoid-a0a9c6c396eb`, model hash `a0a9c6c396eb`.
+- **Version:** `nb2-LR-L2-sigmoid-1fe17ea1a1ee`, model hash `1fe17ea1a1ee`.
 
 Sentiment, keyword, metadata, part-of-speech and Word2Vec features were tested and removed because none improved F1 significantly (notebook 2, §8.7); TextCNN and BiLSTM networks stayed below this model in all 15 splits (§10.9). See [MODEL_CARD.md](MODEL_CARD.md).
 

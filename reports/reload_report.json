@@ -1,9 +1,9 @@
 {
-  "artifact_sha256_of_file": "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3",
+  "artifact_sha256_of_file": "c2ae32936e16176e7d44838c5702bc99548938e45bf5f4646cf9d2a25071c62f",
   "command": "python -I scripts/reload_check.py --child ...",
   "executable": "/Users/kyra/Downloads/Project - 7/.venv-lean/bin/python",
   "failures": [],
-  "hash_probe": 7503794975553464243,
+  "hash_probe": -2948369711539830633,
   "libraries": {
     "joblib": "1.6.0",
     "numpy": "2.5.5",
@@ -12,7 +12,7 @@
     "scipy": "1.18.1"
   },
   "mode": "process",
-  "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+  "model_sha256": "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
   "parent_hash_probe": 4924856221073885031,
   "passed": true,
   "policy_path": {
@@ -45,7 +45,7 @@
       "tolerance": 0.0
     }
   },
-  "seconds": 3.44,
+  "seconds": 2.37,
   "thread_pools": [
     {
       "api": "openmp",
@@ -54,5 +54,5 @@
   ],
   "tolerance": 0.0,
   "warnings": [],
-  "working_folder": "/private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/reload-check-ix65k1z4"
+  "working_folder": "/private/var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/reload-check-cghbr16_"
 }

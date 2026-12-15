@@ -25,7 +25,7 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
-PINNED_ARTIFACT_SHA256 = "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3"
+PINNED_ARTIFACT_SHA256 = "c2ae32936e16176e7d44838c5702bc99548938e45bf5f4646cf9d2a25071c62f"
 REPO_URL = "https://github.com/srishkyra/NEXTHIKES-IT-SOLUTIONS-Pvt.-Ltd.---PROJECT-7"
 IMG = "app/static/"
 for key, value in {

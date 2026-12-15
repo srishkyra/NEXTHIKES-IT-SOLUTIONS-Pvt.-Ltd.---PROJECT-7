@@ -4,7 +4,7 @@ one flipped byte in the model file,refused,refused,True,"the child process did n
 one reference label flipped,refused,refused,True,test set: 1 labels differ from the reference
 reference run used another numpy version,refused,refused,True,"library versions differ from the reference run: {'numpy': ('2.5.5', '0.0.1')}"
 "the same, declared as a different environment",pass,pass,True,"library versions differ from the reference run: {'numpy': ('2.5.5', '0.0.1')}"
-reference identity is another model,refused,refused,True,the model identity a0a9c6c396eb is not the reference identity 000000000000
+reference identity is another model,refused,refused,True,the model identity 1fe17ea1a1ee is not the reference identity 000000000000
 one probability differs by 1e-12 (bitwise),refused,refused,True,test set: 1 or more rows differ from the reference beyond the tolerance 0.0
 "the same, with tolerance 1e-9",pass,pass,True,
 HTTP check against a port with no service,refused,refused,True,URLError: <urlopen error [Errno 61] Connection refused>

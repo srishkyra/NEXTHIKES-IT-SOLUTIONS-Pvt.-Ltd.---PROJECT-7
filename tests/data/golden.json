@@ -7,7 +7,7 @@
     "rows": 50,
     "structure_sha256": "fb1c4217a5d40e21ca9778f50b7e74ee3ed12397efc81b894c1ee7462983a3b5"
   },
-  "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
+  "model_sha256": "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
   "source": "probabilities of the locked notebook model (11.1) for every k-th tweet of the test set",
   "threshold": 0.42,
   "tweets": [

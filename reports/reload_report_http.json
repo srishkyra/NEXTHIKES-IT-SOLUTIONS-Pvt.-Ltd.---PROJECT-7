@@ -9,8 +9,8 @@
   "failures": [],
   "health": {
     "model_matches_results": true,
-    "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
-    "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+    "model_sha256": "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
+    "model_version": "nb2-LR-L2-sigmoid-1fe17ea1a1ee",
     "status": "ok"
   },
   "mode": "http",
@@ -20,6 +20,6 @@
     "different_from_batch": 0
   },
   "tolerance": 0.0,
-  "url": "http://127.0.0.1:50593",
+  "url": "http://127.0.0.1:55613",
   "warnings": []
 }
