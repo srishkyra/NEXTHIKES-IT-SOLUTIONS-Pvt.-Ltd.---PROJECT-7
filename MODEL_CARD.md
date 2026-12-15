@@ -47,7 +47,7 @@
 | Errors that fall inside the band | 239 of 304 (78.6%) | test predictions |
 | PR-AUC over 15 grouped splits | 0.841 (0.826 to 0.856) | notebook 2, Findings 10.9 |
 | PR-AUC on keyword families never seen in training | 0.794 (best network 0.773) | notebook 2, Findings 10.9 |
-| Latency under load, p95 | 188 ms at 80 requests/s, no errors | 12.7 container report |
+| Latency under load, p95 | 188 ms at 78 requests/s, no errors | 12.7 container report |
 
 Test metrics with bootstrap intervals:
 

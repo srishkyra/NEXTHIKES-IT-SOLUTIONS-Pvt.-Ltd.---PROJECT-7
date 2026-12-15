@@ -33,7 +33,7 @@ The test set (1,360 tweets) was sealed before any modelling and opened once, for
 | Errors that fall inside the band | 239 of 304 (78.6%) | test predictions |
 | PR-AUC over 15 grouped splits | 0.841 (0.826 to 0.856) | notebook 2, Findings 10.9 |
 | PR-AUC on keyword families never seen in training | 0.794 (best network 0.773) | notebook 2, Findings 10.9 |
-| Latency under load, p95 | 188 ms at 80 requests/s, no errors | 12.7 container report |
+| Latency under load, p95 | 188 ms at 78 requests/s, no errors | 12.7 container report |
 
 Every test metric with its bootstrap interval:
 
@@ -147,7 +147,7 @@ make docker-verify   # builds the container and runs its 14 checks (needs Docker
 ## Quality assurance
 
 - 95 QA gates passed across the three notebooks; each gate checks its Findings against the computed numbers.
-- Acceptance criteria: 15 of 22 met, 4 pending with what is missing stated, none failed (`reports/scorecard.json`).
+- Acceptance criteria: 19 of 22 met, 3 pending with what is missing stated, none failed (`reports/scorecard.json`).
 - CI on every push: lint, security scans, tests with a coverage floor, reload checks, container verification and consistency checks.
 - The live app gives the same answers as the tested model: a browser smoke test types 50 golden tweets into the deployed page.
 
