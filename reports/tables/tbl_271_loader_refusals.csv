@@ -4,5 +4,5 @@ the pinned hash does not match,refused: the model file does not match the pinned
 the metadata has another schema version,"refused: metadata schema '9.9', this code reads '1.0'",True
 the metadata misses a required field,refused: metadata.json is incomplete: ['threshold'],True
 the metadata points outside the folder,refused: artifact_file must be a plain file name,True
-the model file is missing,refused: /var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/tmp7u2oa48b/m/tweetclf-nb2-LR-L2-sigmoid-1fe17ea1a1ee.joblib not found,True
+the model file is missing,refused: /var/folders/jb/87zlf28x7xq0tw37g7vps_vr0000gn/T/tmphwqbtnng/m/tweetclf-nb2-LR-L2-sigmoid-1fe17ea1a1ee.joblib not found,True
 a library version differs (strict mode),"refused: scikit-learn: model exported with 0.0.1, running 1.9.1",True
