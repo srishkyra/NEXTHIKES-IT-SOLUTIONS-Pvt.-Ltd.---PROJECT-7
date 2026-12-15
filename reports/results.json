@@ -4,7 +4,7 @@
       "evidence": "verify_manifest output (11.1)",
       "id": "AC-01",
       "limit": "exact match",
-      "measured": "42 manifest files checked, 0 problems; data hash equals the frozen hash",
+      "measured": "131 manifest files checked, 0 problems; data hash equals the frozen hash",
       "note": "",
       "status": "met",
       "title": "Data integrity"
@@ -85,7 +85,7 @@
       "evidence": "11.10 table ac10_status",
       "id": "AC-10",
       "limit": "p95 at most 50 ms; at least 100 tweets/s",
-      "measured": "p95 10.39 ms; throughput 149 tweets/s or more",
+      "measured": "p95 6.70 ms; throughput 152 tweets/s or more",
       "note": "this machine; repeated through the Predictor and in the container in Section 12",
       "status": "met",
       "title": "Scalability"
@@ -571,8 +571,8 @@
     "acceptance_file_sha256": "b130ca6f9bd2cf1afb1a45d000c96068feeb2eba19d18ff8feb3f6a5d7df5be2",
     "config_hash": "3cf87d08db0d43d2a4210e94761b9d784385001bd9f37f971b2a7b6a379826f8",
     "environment_fingerprint": "313a45ce906610d8bda8ca0e235457e87ab5b015393381016ffcf9054c029446",
-    "model_sha256": "a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb",
-    "model_version": "nb2-LR-L2-sigmoid-a0a9c6c396eb",
+    "model_sha256": "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
+    "model_version": "nb2-LR-L2-sigmoid-1fe17ea1a1ee",
     "predictions_sha256": "8dd108145cdde7f4f5613c75bcd1704b9b8faf24299d732a84ee263ecfda98d1",
     "project": "NextHikes disaster-tweet classifier, notebook 2",
     "run": "LR-L2 + sigmoid",
@@ -614,13 +614,13 @@
       {
         "criterion": "p95 latency per tweet, one tweet per call (ms)",
         "locked_limit": 50.0,
-        "measured": 10.385548249999998,
+        "measured": 6.69612915,
         "status": "met"
       },
       {
         "criterion": "batch throughput, lowest of the batch sizes 1, 32 and 256 (tweets per second, slowest repeat)",
         "locked_limit": 100.0,
-        "measured": 149.39994704817389,
+        "measured": 152.03028622157908,
         "status": "met"
       }
     ],
@@ -639,39 +639,39 @@
     },
     "latency_ms": [
       {
-        "ci95_high": 7.022542,
-        "ci95_low": 6.9370626875,
-        "estimate": 6.9816875,
+        "ci95_high": 6.5626665,
+        "ci95_low": 6.5498339875,
+        "estimate": 6.5570835,
         "statistic": "median latency, one tweet per call (ms)"
       },
       {
-        "ci95_high": 9.018104245,
-        "ci95_low": 8.555516700000002,
-        "estimate": 8.7755206,
+        "ci95_high": 6.674291,
+        "ci95_low": 6.6546086,
+        "estimate": 6.6635792,
         "statistic": "p90 latency, one tweet per call (ms)"
       },
       {
-        "ci95_high": 11.39894359374999,
-        "ci95_low": 9.705673199999994,
-        "estimate": 10.385548249999998,
+        "ci95_high": 6.712649202500001,
+        "ci95_low": 6.685875,
+        "estimate": 6.69612915,
         "statistic": "p95 latency, one tweet per call (ms)"
       },
       {
-        "ci95_high": 32.470378000000274,
-        "ci95_low": 16.064042,
-        "estimate": 24.051667060000078,
+        "ci95_high": 7.386006470000013,
+        "ci95_low": 6.771114250000001,
+        "estimate": 6.859111030000003,
         "statistic": "p99 latency, one tweet per call (ms)"
       },
       {
         "ci95_high": null,
         "ci95_low": null,
-        "estimate": 154.554625,
+        "estimate": 34.475208,
         "statistic": "maximum latency (ms)"
       },
       {
-        "ci95_high": 9.382249998452608,
-        "ci95_low": 7.013916998403147,
-        "estimate": 7.403999999951338,
+        "ci95_high": 7.831458002328873,
+        "ci95_low": 7.033207999484148,
+        "estimate": 7.2722920012893155,
         "statistic": "first call after loading (ms, median of 7 loads)"
       }
     ],
@@ -683,11 +683,11 @@
       },
       {
         "measure": "load time with hash check (s, median of 7)",
-        "value": 0.059104166999532026
+        "value": 0.058428707998245955
       },
       {
         "measure": "load time, slowest of 7 (s)",
-        "value": 0.06665608299954329
+        "value": 0.05927825000253506
       },
       {
         "measure": "resident memory added by loading a second copy (MB, median of 7)",
@@ -695,38 +695,38 @@
       },
       {
         "measure": "peak extra memory while scoring a batch of 256 (MB, tracemalloc)",
-        "value": 2.2379446029663086
+        "value": 2.2380237579345703
       },
       {
         "measure": "tweets per second per core at batch size 256",
-        "value": 8576.049891259432
+        "value": 8521.830532853262
       },
       {
         "measure": "tweets per day per core at batch size 256",
-        "value": 740970710.6048149
+        "value": 736286158.0385219
       }
     ],
     "throughput": [
       {
         "batch_size": 1.0,
-        "cores_in_use": 0.9823153014452392,
-        "fastest_repeat": 151.65266417347124,
-        "median_tweets_per_second": 149.39994704817389,
-        "slowest_repeat": 143.71544511451634
+        "cores_in_use": 0.9969143441244254,
+        "fastest_repeat": 152.9056507685517,
+        "median_tweets_per_second": 152.03028622157908,
+        "slowest_repeat": 151.4997416149863
       },
       {
         "batch_size": 32.0,
-        "cores_in_use": 0.9994985482013848,
-        "fastest_repeat": 3428.7579962313816,
-        "median_tweets_per_second": 3406.139216799332,
-        "slowest_repeat": 3340.558929540618
+        "cores_in_use": 0.9998565618011661,
+        "fastest_repeat": 3349.556722474451,
+        "median_tweets_per_second": 3347.471205700475,
+        "slowest_repeat": 3340.746983094234
       },
       {
         "batch_size": 256.0,
-        "cores_in_use": 0.9996584272854454,
-        "fastest_repeat": 8719.70244014073,
-        "median_tweets_per_second": 8576.049891259432,
-        "slowest_repeat": 8472.466707181557
+        "cores_in_use": 0.9998975367389911,
+        "fastest_repeat": 8532.581609526273,
+        "median_tweets_per_second": 8521.830532853262,
+        "slowest_repeat": 8467.007353146017
       }
     ]
   },

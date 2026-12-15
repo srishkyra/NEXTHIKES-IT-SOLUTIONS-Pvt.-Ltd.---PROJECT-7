@@ -55,16 +55,16 @@ robustness,CheckList: changing the city name,1.0,0.9630065012310038,1.0000000000
 robustness,CheckList: appending a URL,1.0,0.9630065012310038,1.0000000000000002,,100 of 100
 robustness,CheckList: adding 'people dead',0.73,0.6356788315330401,0.8073041590332216,,73 of 100
 robustness,CheckList: adding 'lol',1.0,0.9630065012310038,1.0000000000000002,,100 of 100
-performance,"median latency, one tweet per call (ms)",6.9816875,6.9370626875,7.022542,,
-performance,"p90 latency, one tweet per call (ms)",8.7755206,8.555516700000002,9.018104245,,
-performance,"p95 latency, one tweet per call (ms)",10.385548249999998,9.705673199999994,11.39894359374999,,
-performance,"p99 latency, one tweet per call (ms)",24.051667060000078,16.064042,32.470378000000274,,
-performance,maximum latency (ms),154.554625,,,,
-performance,"first call after loading (ms, median of 7 loads)",7.403999999951338,7.013916998403147,9.382249998452608,,
-performance,"throughput, batch size 1.0 (tweets/s)",149.39994704817389,143.71544511451634,151.65266417347124,,
-performance,"throughput, batch size 32.0 (tweets/s)",3406.139216799332,3340.558929540618,3428.7579962313816,,
-performance,"throughput, batch size 256.0 (tweets/s)",8576.049891259432,8472.466707181557,8719.70244014073,,
-acceptance,AC-01 Data integrity,"42 manifest files checked, 0 problems; data hash equals the frozen hash",,,exact match,met
+performance,"median latency, one tweet per call (ms)",6.5570835,6.5498339875,6.5626665,,
+performance,"p90 latency, one tweet per call (ms)",6.6635792,6.6546086,6.674291,,
+performance,"p95 latency, one tweet per call (ms)",6.69612915,6.685875,6.712649202500001,,
+performance,"p99 latency, one tweet per call (ms)",6.859111030000003,6.771114250000001,7.386006470000013,,
+performance,maximum latency (ms),34.475208,,,,
+performance,"first call after loading (ms, median of 7 loads)",7.2722920012893155,7.033207999484148,7.831458002328873,,
+performance,"throughput, batch size 1.0 (tweets/s)",152.03028622157908,151.4997416149863,152.9056507685517,,
+performance,"throughput, batch size 32.0 (tweets/s)",3347.471205700475,3340.746983094234,3349.556722474451,,
+performance,"throughput, batch size 256.0 (tweets/s)",8521.830532853262,8467.007353146017,8532.581609526273,,
+acceptance,AC-01 Data integrity,"131 manifest files checked, 0 problems; data hash equals the frozen hash",,,exact match,met
 acceptance,AC-02 Data integrity (duplicates and label conflicts),0 normalised texts in both train and test; 0 normalised texts with conflicting labels; 6796 kept rows all assigned to a split,,,0 and 0,met
 acceptance,AC-03 Leakage,"0 violations: test ids in training, split groups shared, test-set openings other than one, test-id hash mismatch",,,0 violations,met
 acceptance,AC-04 Reproducibility (fresh run),not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
@@ -73,7 +73,7 @@ acceptance,AC-06 Modelling (beats the baselines),largest FDR-adjusted McNemar p 
 acceptance,AC-07 Performance,F1 0.7347 (limit 0.71); precision 0.7088 (limit 0.69); recall 0.7627 (limit 0.71); coverage of automatic labels 0.4588 (limit 0.41); accuracy on automatic labels 0.8958 (limit 0.87),,,limits locked at Gate 9,met
 acceptance,AC-08 Generalisation,PR-AUC: training minus cross-validation 0.0742 (limit 0.1); PR-AUC: cross-validation minus test 0.0019 (limit 0.04); F1: cross-validation minus test 0.0075 (limit 0.04),,,limits locked at Gate 9,met
 acceptance,AC-09 Robustness,largest F1 drop under the four perturbations 0.0051 (limit 0.02); keyword removed 0.0511 (limit 0.07); unseen-keyword F1 0.6997 (limit 0.67),,,limits locked at Gate 9,met
-acceptance,AC-10 Scalability,p95 10.39 ms; throughput 149 tweets/s or more,,,p95 at most 50 ms; at least 100 tweets/s,met
+acceptance,AC-10 Scalability,p95 6.70 ms; throughput 152 tweets/s or more,,,p95 at most 50 ms; at least 100 tweets/s,met
 acceptance,AC-11 Testing,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
 acceptance,AC-12 Serialisation,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)
 acceptance,AC-13 Deployment,not measured in the notebook,,,see the acceptance table of Section 1,pending (Section 12)

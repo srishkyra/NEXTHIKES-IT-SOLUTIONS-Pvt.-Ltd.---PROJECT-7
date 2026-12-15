@@ -1,5 +1,5 @@
 view,families,columns,rows,builder file,matrix SHA-256 (first 12),builder SHA-256 (first 12),goes to
-linear_A,text,10000,5436,models/artifacts/feature_builder_linear_A.joblib,d49ae52eed8a,15a973d0dab0,"logistic regression, linear SVM, naive Bayes (primary)"
-linear_B,text + keyword (family-level encoding),10001,5436,models/artifacts/feature_builder_linear_B.joblib,decdfc3cde21,b58ac14da2da,"same models, comparison only"
-tree_A,meta + text_top + lsa + embeddings + sentiment + pos_entity,554,5436,models/artifacts/feature_builder_tree_A.joblib,2b12580ae9a3,ff128fdee726,"random forest, gradient boosting (primary)"
-tree_B,meta + text_top + lsa + embeddings + sentiment + pos_entity + keyword (family-level encoding),555,5436,models/artifacts/feature_builder_tree_B.joblib,7730af4f2ee0,49b1f007539a,"same models, comparison only"
+linear_A,text,10000,5436,models/artifacts/feature_builder_linear_A.joblib,d49ae52eed8a,ffe6989f2309,"logistic regression, linear SVM, naive Bayes (primary)"
+linear_B,text + keyword (family-level encoding),10001,5436,models/artifacts/feature_builder_linear_B.joblib,decdfc3cde21,fe176ffd15b3,"same models, comparison only"
+tree_A,meta + text_top + lsa + embeddings + sentiment + pos_entity,554,5436,models/artifacts/feature_builder_tree_A.joblib,2b12580ae9a3,ecd42a7d9b57,"random forest, gradient boosting (primary)"
+tree_B,meta + text_top + lsa + embeddings + sentiment + pos_entity + keyword (family-level encoding),555,5436,models/artifacts/feature_builder_tree_B.joblib,7730af4f2ee0,d3054df86de1,"same models, comparison only"

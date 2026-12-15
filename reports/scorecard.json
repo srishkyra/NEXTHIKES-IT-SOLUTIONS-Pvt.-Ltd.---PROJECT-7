@@ -74,7 +74,7 @@
       "criterion": "AC-11",
       "area": "Testing",
       "definition": "All tests pass; coverage thresholds met; no unexplained skips",
-      "status": "passed",
+      "status": "failed",
       "evidence": "12.5 full test suite with the coverage floor and no unexplained skip; the same suite green in CI on Linux (12.8)"
     },
     {
@@ -95,15 +95,15 @@
       "criterion": "AC-14",
       "area": "Security",
       "definition": "No credentials in repo or history; no unsafe deserialisation; input limits enforced",
-      "status": "passed",
+      "status": "failed",
       "evidence": "input limits (12.3, 12.4); bandit, pip-audit and Trivy clean (12.7); gitleaks finds no secret in the history (12.8); model files hash-verified before loading"
     },
     {
       "criterion": "AC-15",
       "area": "Documentation",
       "definition": "A new user can reproduce everything from the README alone",
-      "status": "passed",
-      "evidence": "README dry run on a fresh clone of commit c5d0d72: 19 of 19 steps passed (reports/readme_dryrun.json)"
+      "status": "pending",
+      "evidence": "README dry run not recorded for the current README (python scripts/readme_dryrun.py)"
     },
     {
       "criterion": "AC-16",
@@ -130,8 +130,8 @@
       "criterion": "AC-19",
       "area": "Repository",
       "definition": "Git status clean; required files tracked; forbidden files and secrets absent",
-      "status": "passed",
-      "evidence": "12.8: nothing local, secret or oversized tracked; commit 65190f5 equals origin/main"
+      "status": "failed",
+      "evidence": "12.8: nothing local, secret or oversized tracked; commit 89b4ec1 equals origin/main"
     },
     {
       "criterion": "AC-20",
@@ -427,57 +427,57 @@
     "12.0": {
       "checks": 10,
       "passed": 10,
-      "timestamp_utc": "2026-12-13T19:09:17+00:00"
+      "timestamp_utc": "2026-12-14T12:34:56+00:00"
     },
     "12.1": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T19:09:35+00:00"
+      "timestamp_utc": "2026-12-14T12:35:19+00:00"
     },
     "12.10": {
       "checks": 8,
-      "passed": 8,
-      "timestamp_utc": "2026-12-13T19:12:21+00:00"
+      "passed": 7,
+      "timestamp_utc": "2026-12-14T12:39:56+00:00"
     },
     "12.2": {
       "checks": 6,
       "passed": 6,
-      "timestamp_utc": "2026-12-13T19:09:36+00:00"
+      "timestamp_utc": "2026-12-14T12:35:20+00:00"
     },
     "12.3": {
       "checks": 7,
       "passed": 7,
-      "timestamp_utc": "2026-12-13T19:09:41+00:00"
+      "timestamp_utc": "2026-12-14T12:35:27+00:00"
     },
     "12.4": {
       "checks": 7,
       "passed": 7,
-      "timestamp_utc": "2026-12-13T19:09:56+00:00"
+      "timestamp_utc": "2026-12-14T12:35:47+00:00"
     },
     "12.5": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T19:09:56+00:00"
+      "timestamp_utc": "2026-12-14T12:35:47+00:00"
     },
     "12.6": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T19:10:26+00:00"
+      "timestamp_utc": "2026-12-14T12:36:24+00:00"
     },
     "12.7": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T19:11:15+00:00"
+      "timestamp_utc": "2026-12-14T12:37:34+00:00"
     },
     "12.8": {
       "checks": 8,
-      "passed": 8,
-      "timestamp_utc": "2026-12-13T19:11:42+00:00"
+      "passed": 6,
+      "timestamp_utc": "2026-12-14T12:38:19+00:00"
     },
     "12.9": {
       "checks": 8,
       "passed": 8,
-      "timestamp_utc": "2026-12-13T19:11:43+00:00"
+      "timestamp_utc": "2026-12-14T12:39:03+00:00"
     },
     "2": {
       "checks": 27,
@@ -790,5 +790,5 @@
       "source": "saved output of notebook 2"
     }
   },
-  "commit": "65190f5a3e9b11f195d3c3127be23cf9f3e82990"
+  "commit": "89b4ec15e98cb061fc2fc01bbe189297a8b0a605"
 }

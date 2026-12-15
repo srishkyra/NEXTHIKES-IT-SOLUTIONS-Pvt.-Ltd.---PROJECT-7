@@ -1,5 +1,5 @@
 id,title,status,measured,limit,evidence,note
-AC-01,Data integrity,met,"42 manifest files checked, 0 problems; data hash equals the frozen hash",exact match,verify_manifest output (11.1),
+AC-01,Data integrity,met,"131 manifest files checked, 0 problems; data hash equals the frozen hash",exact match,verify_manifest output (11.1),
 AC-02,Data integrity (duplicates and label conflicts),met,0 normalised texts in both train and test; 0 normalised texts with conflicting labels; 6796 kept rows all assigned to a split,0 and 0,row audit and split tables (11.11),
 AC-03,Leakage,met,"0 violations: test ids in training, split groups shared, test-set openings other than one, test-id hash mismatch",0 violations,"test guard and freeze record (11.1, 11.11)",the fit-time checks (assert_train_only) ran in Sections 7 to 10
 AC-04,Reproducibility (fresh run),pending (Section 12),not measured in the notebook,see the acceptance table of Section 1,executed-notebook log,decided in Section 12
@@ -8,7 +8,7 @@ AC-06,Modelling (beats the baselines),met,largest FDR-adjusted McNemar p against
 AC-07,Performance,met,F1 0.7347 (limit 0.71); precision 0.7088 (limit 0.69); recall 0.7627 (limit 0.71); coverage of automatic labels 0.4588 (limit 0.41); accuracy on automatic labels 0.8958 (limit 0.87),limits locked at Gate 9,11.2 table ac07_check,"judged on the estimate, as locked; the lower interval end of F1 (0.7030) and precision (0.6614) is below its limit"
 AC-08,Generalisation,met,PR-AUC: training minus cross-validation 0.0742 (limit 0.1); PR-AUC: cross-validation minus test 0.0019 (limit 0.04); F1: cross-validation minus test 0.0075 (limit 0.04),limits locked at Gate 9,11.3 table generalisation_gaps,
 AC-09,Robustness,met,largest F1 drop under the four perturbations 0.0051 (limit 0.02); keyword removed 0.0511 (limit 0.07); unseen-keyword F1 0.6997 (limit 0.67),limits locked at Gate 9,11.8 table ac09_status,keyword-removal drop is met on the estimate; its interval reaches 0.0755 against the limit 0.07
-AC-10,Scalability,met,p95 10.39 ms; throughput 149 tweets/s or more,p95 at most 50 ms; at least 100 tweets/s,11.10 table ac10_status,this machine; repeated through the Predictor and in the container in Section 12
+AC-10,Scalability,met,p95 6.70 ms; throughput 152 tweets/s or more,p95 at most 50 ms; at least 100 tweets/s,11.10 table ac10_status,this machine; repeated through the Predictor and in the container in Section 12
 AC-11,Testing,pending (Section 12),not measured in the notebook,see the acceptance table of Section 1,JUnit and coverage reports,decided in Section 12.4 to 12.5
 AC-12,Serialisation,pending (Section 12),not measured in the notebook,see the acceptance table of Section 1,reload_report.json,decided in Section 12.2 and 12.9 (the reference set is created in 11.11)
 AC-13,Deployment,pending (Section 12),not measured in the notebook,see the acceptance table of Section 1,container verification log,decided in Section 12.6 to 12.7

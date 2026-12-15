@@ -1,9 +1,9 @@
 tokeniser,mean_tokens,median,p95,p99,max,vocabulary,empty_pct,tweets_per_second
-whitespace on text_embed,17.93,18.0,29.0,35.0,54.0,13427.0,0.0,435978.0
-whitespace on text_classical,8.49,8.0,15.0,18.0,23.0,10639.0,0.0,777469.0
-TweetTokenizer on text_light,16.81,17.0,28.0,31.0,42.0,14048.0,0.0,8435.0
-TweetTokenizer on text_embed,18.22,18.0,30.0,35.0,55.0,12790.0,0.0,7926.0
-spaCy on text_light,17.63,18.0,29.0,32.0,60.0,13314.0,0.0,9488.0
-spaCy on text_embed,23.88,23.0,42.0,60.0,104.0,12511.0,0.0,7005.0
-vinai/bertweet-base on text_light,20.06,20.0,33.0,38.0,60.0,18353.0,0.0,6154.0
-distilbert-base-uncased on text_light,22.43,23.0,36.0,41.0,65.0,10822.0,0.0,9504.0
+whitespace on text_embed,17.93,18.0,29.0,35.0,54.0,13427.0,0.0,347994.0
+whitespace on text_classical,8.49,8.0,15.0,18.0,23.0,10639.0,0.0,760683.0
+TweetTokenizer on text_light,16.81,17.0,28.0,31.0,42.0,14048.0,0.0,8350.0
+TweetTokenizer on text_embed,18.22,18.0,30.0,35.0,55.0,12790.0,0.0,7945.0
+spaCy on text_light,17.63,18.0,29.0,32.0,60.0,13314.0,0.0,9684.0
+spaCy on text_embed,23.88,23.0,42.0,60.0,104.0,12511.0,0.0,10353.0
+vinai/bertweet-base on text_light,20.06,20.0,33.0,38.0,60.0,18353.0,0.0,8955.0
+distilbert-base-uncased on text_light,22.43,23.0,36.0,41.0,65.0,10822.0,0.0,16453.0

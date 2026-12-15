@@ -59,14 +59,14 @@
   },
   "latency_on_development_machine": {
     "LR-L2": {
-      "single tweet median (ms)": 6.4,
-      "single tweet p95 (ms)": 7.29,
-      "batch throughput (tweets per second)": 9466.13
+      "single tweet median (ms)": 6.01,
+      "single tweet p95 (ms)": 6.18,
+      "batch throughput (tweets per second)": 10487.39
     },
     "TextCNN (word2vec init) (untrained, same shape)": {
-      "single tweet median (ms)": 0.19,
-      "single tweet p95 (ms)": 0.26,
-      "batch throughput (tweets per second)": 800.92
+      "single tweet median (ms)": 0.18,
+      "single tweet p95 (ms)": 0.21,
+      "batch throughput (tweets per second)": 819.06
     }
   },
   "ac10_status": "limits unchanged and still proposed; to be confirmed on the serving machine in Section 12",

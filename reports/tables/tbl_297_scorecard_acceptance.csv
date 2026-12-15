@@ -9,15 +9,15 @@ AC-07,Performance,Test F1 and precision meet the pre-registered targets at the c
 AC-08,Generalisation,"Train-to-CV and CV-to-test gaps within the pre-registered limit, with bootstrap CIs",passed,12 QA gates of Sections 11 all passed
 AC-09,Robustness,"Maximum F1 drop under perturbations, and unseen-keyword F1, within limits",passed,12 QA gates of Sections 11 all passed
 AC-10,Scalability,p95 latency per tweet and batch throughput within limits,passed,"12.5 performance tests; 12.7 container load test, p95 187.9 ms, no errors"
-AC-11,Testing,All tests pass; coverage thresholds met; no unexplained skips,passed,12.5 full test suite with the coverage floor and no unexplained skip; the same suite green in CI on Linux (12.8)
+AC-11,Testing,All tests pass; coverage thresholds met; no unexplained skips,failed,12.5 full test suite with the coverage floor and no unexplained skip; the same suite green in CI on Linux (12.8)
 AC-12,Serialisation,A separate Python process reloads the model and reproduces predictions,passed,"12.6: a fresh process in the lean environment reproduces all 1,860 reference predictions bitwise"
 AC-13,Deployment,"Docker image builds, starts, passes health check and golden predictions",passed,"12.7: image builds, starts, healthy, golden predictions; container report {'failed': 0, 'not_executed': 0, 'passed': 14}"
-AC-14,Security,No credentials in repo or history; no unsafe deserialisation; input limits enforced,passed,"input limits (12.3, 12.4); bandit, pip-audit and Trivy clean (12.7); gitleaks finds no secret in the history (12.8); model files hash-verified before loading"
-AC-15,Documentation,A new user can reproduce everything from the README alone,passed,README dry run on a fresh clone of commit c5d0d72: 19 of 19 steps passed (reports/readme_dryrun.json)
+AC-14,Security,No credentials in repo or history; no unsafe deserialisation; input limits enforced,failed,"input limits (12.3, 12.4); bandit, pip-audit and Trivy clean (12.7); gitleaks finds no secret in the history (12.8); model files hash-verified before loading"
+AC-15,Documentation,A new user can reproduce everything from the README alone,pending,README dry run not recorded for the current README (python scripts/readme_dryrun.py)
 AC-16,Consistency,"Dataset statistics, settings, model, threshold, metrics and confusion matrix identical across notebook, report, deck, app",pending,"README and the live app agree with results.json (12.9, 12.10); the report and the deck are audited once they exist"
 AC-17,Traceability,"Every requirement maps to a deliverable, a test and an evidence file",passed,24 of 24 in-scope requirements verified by tests or gates (table below)
 AC-18,Report and deck,Report and presentation pass the quality rubric and proofreading,pending,"withdrawn in results.json when it was locked (11.11); reinstated here because the report and deck are deliverables (notebook 1, title cell); report and deck not written yet"
-AC-19,Repository,Git status clean; required files tracked; forbidden files and secrets absent,passed,"12.8: nothing local, secret or oversized tracked; commit 65190f5 equals origin/main"
+AC-19,Repository,Git status clean; required files tracked; forbidden files and secrets absent,failed,"12.8: nothing local, secret or oversized tracked; commit 89b4ec1 equals origin/main"
 AC-20,Results file,"results.json is schema-valid, arithmetically consistent and hashed",passed,"results.json hash unchanged since Section 11; confusion counts add up to the 1,360 test predictions (P_TEST 1,360, y_test 1,360); every Section 12 gate re-checked its hash"
 AC-21,Live deployment,Smoke suite passes against the deployed URL,passed,12.9: browser smoke suite passes on https://nexthikes-disaster-tweets.streamlit.app
 AC-22,Submission,"Filenames, structure, formats and completeness verified; every file opens",pending,every current file opens and both links answer (12.10); completeness waits on the report and the deck

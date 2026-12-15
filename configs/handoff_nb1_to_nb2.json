@@ -13,7 +13,7 @@
     "configs/state_nb1.json": {
       "bytes": 59475,
       "role": "in-memory state of notebook 1 (audit, open items, gate log, decisions)",
-      "sha256": "0455bb4327a8a9c33f8d1154fbdcaf2e3e8ae5a6b4915920bd4c6bcb05a8e2aa"
+      "sha256": "cb0ea35f340bab311ca4b984077df69904a9951e18ceb60ebbffb1e9ee5312ca"
     },
     "configs/stream_ledger.json": {
       "bytes": 3290,
@@ -63,7 +63,7 @@
     "reports/tables/artifact_registry.json": {
       "bytes": 60135,
       "role": "figure and table registry",
-      "sha256": "9f2c8981cec4ee8794d7d477f8677bf74b1ad79874831a65a10d0fa85c3df6a7"
+      "sha256": "98525c7473d314dd711229d44f469ad0b4381791c3107e07ad78312dcea7d5ed"
     },
     "reports/tables/decision_log.csv": {
       "bytes": 43424,

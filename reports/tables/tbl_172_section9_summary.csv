@@ -8,4 +8,4 @@ Threshold and uncertain band,0.42; 0.11 to 0.74
 F1 on unseen keyword families,0.700
 F1 with the keyword removed (refitted),0.701
 Train-to-validation PR-AUC gap,0.087
-Single-tweet p95 latency on this machine (ms),11.2
+Single-tweet p95 latency on this machine (ms),6.6

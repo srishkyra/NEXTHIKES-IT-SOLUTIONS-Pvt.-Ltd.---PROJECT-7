@@ -1,7 +1,7 @@
 # Model card: disaster-tweet classifier
 
 ## Model details
-LR-L2 + sigmoid; a logistic regression with L2 penalty on text only (word TF-IDF and character n-grams within words, 10,000 features kept by a chi-squared selection), with sigmoid calibration. Model file hash a0a9c6c396ebbd1c643e208cbf878ead9a403740bb8d6d5bd78873fb12ea63cb. Decision threshold 0.42; probabilities between 0.1067 and 0.7367 are reported as uncertain and should go to a person.
+LR-L2 + sigmoid; a logistic regression with L2 penalty on text only (word TF-IDF and character n-grams within words, 10,000 features kept by a chi-squared selection), with sigmoid calibration. Model file hash 1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd. Decision threshold 0.42; probabilities between 0.1067 and 0.7367 are reported as uncertain and should go to a person.
 
 ## Intended use
 To flag English-language tweets that report a real disaster, so that a person can look at them first. The uncertain band exists so that the model labels automatically only when it is confident. It is not meant to decide anything about a person, and it is not a replacement for official warnings.

@@ -610,7 +610,7 @@
       "caption": "Tokenisers compared on the training text",
       "section": "4.5",
       "rows": 8,
-      "sha256": "6347d2110897cbf253d696ebc217b56d37305eabd4164d1576efff5f55a3ebca"
+      "sha256": "91b475e4dacd477c8d07fffacb15ef3b7178c706e2549366859aa29eaafd72f9"
     },
     {
       "no": 19,
@@ -1357,7 +1357,7 @@
       "caption": "Gap statistic for K-Means with uniform reference data (10 references).",
       "section": "7.6",
       "rows": 15,
-      "sha256": "b8632eaae84ad0a6135c14b4b200881bc827759cdeac6bb712a76445168a00dc"
+      "sha256": "1ee8841888602eae38782c161d5605241f19e324e9f0a25217fcf56f9501966d"
     },
     {
       "no": 102,
