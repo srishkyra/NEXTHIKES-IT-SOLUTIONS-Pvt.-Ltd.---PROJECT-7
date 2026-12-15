@@ -453,13 +453,25 @@
     },
     "models/serving/metadata.json": {
       "bytes": 4183,
-      "created_utc": "2026-12-14T12:34:56+00:00",
-      "git_commit": "89b4ec15e98cb061fc2fc01bbe189297a8b0a605",
+      "created_utc": "2026-12-15T07:14:15+00:00",
+      "git_commit": "ec5055713bb3477fc3ccebbd6c01e20e44d110ad",
       "producer": "notebook",
       "role": "serving model metadata",
-      "sha256": "c2690a2074b71f8492edad99e9550bf2ef80ac915ddeea7420c6fd70bacab33a",
+      "sha256": "998577e5091f1f9c43ad53992ed65a58ac7fb09242773869d379d3d39f7ffd5a",
       "upstream": [
-        "2906ef6ff775a9a1a3519912e53ef3ca2a0d5476d2ec75f9d808f6ff4190b8a3"
+        "c2ae32936e16176e7d44838c5702bc99548938e45bf5f4646cf9d2a25071c62f"
+      ]
+    },
+    "models/serving/tweetclf-nb2-LR-L2-sigmoid-1fe17ea1a1ee.joblib": {
+      "bytes": 2480276,
+      "created_utc": "2026-12-15T07:14:15+00:00",
+      "git_commit": "ec5055713bb3477fc3ccebbd6c01e20e44d110ad",
+      "producer": "notebook",
+      "role": "serving model (joblib)",
+      "sha256": "c2ae32936e16176e7d44838c5702bc99548938e45bf5f4646cf9d2a25071c62f",
+      "upstream": [
+        "1fe17ea1a1eec816d7844727b78388e2ce7df9e144b9e78fcd4f3de536ee68fd",
+        "becc01c5e6c93a3830fd61f953410774ab5aac5dd09a1dd581e3eedff82f64c0"
       ]
     },
     "models/serving/tweetclf-nb2-LR-L2-sigmoid-a0a9c6c396eb.joblib": {
